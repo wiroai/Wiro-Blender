@@ -101,12 +101,12 @@ def test_real_models():
     assert pricing.quote(trellis, {"pipeline_type": "512"}).label == "$0.25"
     assert pricing.quote(trellis, {"pipeline_type": "1536_cascade"}).label == "$0.35"
     hunyuan = catalog.schema("tencent/hunyuan3d-2-1")
-    assert pricing.quote(hunyuan, {"generate_texture": "false"}).label == "$0.30"
-    assert pricing.quote(hunyuan, {"generate_texture": True}).label == "$0.90"
+    assert pricing.quote(hunyuan, {"generate_texture": "false"}).label == "$0.15"
+    assert pricing.quote(hunyuan, {"generate_texture": True}).label == "$0.29"
     nano = catalog.schema("google/nano-banana-2-1")
     assert pricing.quote(nano, {"resolution": "1K"}).label == "$0.0336"
     cutout = catalog.schema("wiro/remove-background")
-    assert pricing.quote(cutout, {}).approximate
+    assert pricing.quote(cutout, {}).label == "$0.01"
 
 
 def test_total():

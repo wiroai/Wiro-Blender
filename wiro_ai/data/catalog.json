@@ -7,7 +7,8 @@
      "persistent",
      "3d-generation",
      "price-list",
-     "H200"
+     "RTX-PRO-6000",
+     "image-to-3d"
     ],
     "description": "Pixal3D converts a single image into a textured 3D GLB mesh. It uses pixel-to-3D back-projection so geometry stays aligned to the input view.",
     "estimated_cost": null,
@@ -29,7 +30,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 789,
+    "runs": 724,
     "slug": "tencentarc/pixal3d",
     "title": "Pixal3D Image-to-3D GLB Generator"
    },
@@ -39,7 +40,8 @@
      "persistent",
      "3d-generation",
      "price-list",
-     "H200"
+     "RTX-PRO-6000",
+     "image-to-3d"
     ],
     "description": "Convert a single image into a detailed, textured 3D mesh with Microsoft's Trellis-2. It exports a GLB with PBR materials at 512, 1024 or 1536 voxel resolution.",
     "estimated_cost": null,
@@ -69,7 +71,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 979,
+    "runs": 1504,
     "slug": "microsoft/trellis-2",
     "title": "Trellis-2 3D Mesh Generator"
    },
@@ -78,7 +80,8 @@
      "tool",
      "persistent",
      "price-list",
-     "3d-generation"
+     "3d-generation",
+     "image-to-3d"
     ],
     "description": "Hunyuan3D-2.1 is Tencent's open image-to-3D model: one picture in, a GLB mesh out, with optional PBR materials (base color, metallic, roughness) for game engines and 3D tools.",
     "estimated_cost": null,
@@ -87,22 +90,73 @@
       "inputs": {
        "generate_texture": "true"
       },
-      "note": "$0.9 for textured mesh",
-      "price": 0.9,
+      "note": "$0.29 for a textured mesh",
+      "price": 0.29,
       "priceMethod": "per-run"
      },
      {
       "inputs": {
        "generate_texture": "false"
       },
-      "note": "$0.30 for untextured white mesh.",
-      "price": 0.3,
+      "note": "$0.15 for an untextured mesh",
+      "price": 0.15,
       "priceMethod": "per-run"
      }
     ],
-    "runs": 992,
+    "runs": 856,
     "slug": "tencent/hunyuan3d-2-1",
     "title": "Hunyuan3D-2.1 3D Model Generator"
+   },
+   {
+    "categories": [
+     "model",
+     "persistent",
+     "3d-generation",
+     "image-to-3d",
+     "image-compare"
+    ],
+    "description": "SAM 3D Body by Meta turns one photo into 3D bodies of the people in it, in the pose the photo caught. You get a rigged GLB, the photo with the bodies drawn on it, and 70 keypoints per person as JSON.",
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {},
+      "price": 0.01,
+      "priceMethod": "per-run"
+     }
+    ],
+    "runs": 214,
+    "slug": "facebook/sam-3d-body",
+    "title": "SAM 3D Body: Photo to 3D Human Mesh"
+   },
+   {
+    "categories": [
+     "model",
+     "persistent",
+     "3d-generation",
+     "image-to-3d",
+     "splat-3d"
+    ],
+    "description": "Idol by Sperid Labs turns one picture of an object into a 3D Gaussian splat you can turn and zoom, saved as a standard PLY file, with an optional turntable video. Quality and Fast modes, from 32K to 1M Gaussians.",
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {
+       "mode": "quality"
+      },
+      "price": 0.08,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "mode": "fast"
+      },
+      "price": 0.04,
+      "priceMethod": "per-run"
+     }
+    ],
+    "runs": 144,
+    "slug": "speridlabs/idol",
+    "title": "Idol: Image to 3D Gaussian Splat"
    },
    {
     "categories": [
@@ -113,9 +167,15 @@
      "splat-3d"
     ],
     "description": "Reconstruct a 3D scene from multi-view photos or a short video. Produces 3D Gaussian splats with depth maps and cameras, plus a colored point cloud.",
-    "estimated_cost": 0.04212,
-    "price_rows": [],
-    "runs": 355,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {},
+      "price": 0.02,
+      "priceMethod": "per-run"
+     }
+    ],
+    "runs": 247,
     "slug": "tencent/hy-world-2-0-world-reconstruction",
     "title": "HY-World 2.0 World Reconstruction"
    }
@@ -142,7 +202,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 1583,
+    "runs": 1652,
     "slug": "ideogram/remove-background",
     "title": "Ideogram Remove Background (Transparent PNG)"
    },
@@ -159,9 +219,15 @@
      "cutout"
     ],
     "description": "Cuts the main subject out of a photo and returns it on a transparent background at the original size. BiRefNet is a high-resolution segmentation model that uses gradient maps to keep fine edges.",
-    "estimated_cost": 0.005390545454545454,
-    "price_rows": [],
-    "runs": 2565,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {},
+      "price": 0.01,
+      "priceMethod": "per-run"
+     }
+    ],
+    "runs": 2691,
     "slug": "zhengpeng7/birefnet",
     "title": "Image Background Remover"
    },
@@ -175,14 +241,68 @@
      "persistent",
      "wiro-models",
      "background-removal",
-     "cutout"
+     "cutout",
+     "utils"
     ],
     "description": "Removes the background from photos and returns each subject as a PNG cutout with transparency. One run takes up to 30 images.",
-    "estimated_cost": 0.0012088667285792855,
-    "price_rows": [],
-    "runs": 111206,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {},
+      "price": 0.01,
+      "priceMethod": "per-output-file"
+     }
+    ],
+    "runs": 111402,
     "slug": "wiro/remove-background",
     "title": "Remove Background AI Tool"
+   },
+   {
+    "categories": [
+     "model",
+     "persistent",
+     "checkpoint-folder",
+     "video-to-video",
+     "background-removal",
+     "video-compare",
+     "quick-showcase"
+    ],
+    "description": "BEN3 Video removes the background from a video, frame by frame, and returns a transparent WebM, the subject on a solid color as an MP4, or the black and white mask. The sound and frame rate are kept; up to 2 minutes per video.",
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {},
+      "maxSeconds": 120,
+      "price": 0.02,
+      "priceMethod": "per-input-video-second"
+     }
+    ],
+    "runs": 232,
+    "slug": "pramallc/ben3-video",
+    "title": "BEN3 Video Background Removal"
+   },
+   {
+    "categories": [
+     "model",
+     "persistent",
+     "checkpoint-folder",
+     "image-to-image",
+     "background-removal",
+     "cutout",
+     "quick-showcase"
+    ],
+    "description": "BEN3 removes the background from photos and returns each subject as a PNG cutout at the photo's own size, on a transparent background, a solid color or as a black and white mask. Up to 100 images per run.",
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {},
+      "price": 0.01,
+      "priceMethod": "per-output-file"
+     }
+    ],
+    "runs": 383,
+    "slug": "pramallc/ben3",
+    "title": "BEN3 Image Background Removal"
    },
    {
     "categories": [
@@ -196,9 +316,15 @@
      "cutout"
     ],
     "description": "RMBG-2.0 removes image backgrounds with an 8-bit alpha matte for smooth edges. Built by BRIA AI for production cutouts trained on licensed data.",
-    "estimated_cost": 0.0018292747252747251,
-    "price_rows": [],
-    "runs": 4643,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {},
+      "price": 0.01,
+      "priceMethod": "per-run"
+     }
+    ],
+    "runs": 4675,
     "slug": "briaai/rmbg-2-0",
     "title": "RMBG 2.0 Image Background Removal (BRIA AI)"
    }
@@ -244,7 +370,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 190921,
+    "runs": 203413,
     "slug": "google/nano-banana-pro",
     "title": "Nano Banana Pro API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -295,620 +421,9 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 147576,
+    "runs": 154053,
     "slug": "google/nano-banana-2",
     "title": "Nano-Banana-2 Image Editing Tool"
-   },
-   {
-    "categories": [
-     "tool",
-     "partner",
-     "openai",
-     "text-to-image",
-     "image-to-image",
-     "image-editing",
-     "nogpu-pipeline",
-     "image-compare"
-    ],
-    "description": "Generate or edit images with GPT Image 2 from OpenAI. It delivers strong instruction following, sharp text rendering, and flexible sizing up to 4K.",
-    "estimated_cost": null,
-    "price_rows": [
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "1:1",
-       "resolution": "1k"
-      },
-      "price": 0.006,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "3:2",
-       "resolution": "1k"
-      },
-      "price": 0.005,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "2:3",
-       "resolution": "1k"
-      },
-      "price": 0.005,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "4:3",
-       "resolution": "1k"
-      },
-      "price": 0.005,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "3:4",
-       "resolution": "1k"
-      },
-      "price": 0.005,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "16:9",
-       "resolution": "1k"
-      },
-      "price": 0.003,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "9:16",
-       "resolution": "1k"
-      },
-      "price": 0.003,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "1:1",
-       "resolution": "1k"
-      },
-      "price": 0.053,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "3:2",
-       "resolution": "1k"
-      },
-      "price": 0.041,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "2:3",
-       "resolution": "1k"
-      },
-      "price": 0.041,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "4:3",
-       "resolution": "1k"
-      },
-      "price": 0.042,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "3:4",
-       "resolution": "1k"
-      },
-      "price": 0.042,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "16:9",
-       "resolution": "1k"
-      },
-      "price": 0.028,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "9:16",
-       "resolution": "1k"
-      },
-      "price": 0.028,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "1:1",
-       "resolution": "1k"
-      },
-      "price": 0.211,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "3:2",
-       "resolution": "1k"
-      },
-      "price": 0.165,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "2:3",
-       "resolution": "1k"
-      },
-      "price": 0.165,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "4:3",
-       "resolution": "1k"
-      },
-      "price": 0.167,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "3:4",
-       "resolution": "1k"
-      },
-      "price": 0.167,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "16:9",
-       "resolution": "1k"
-      },
-      "price": 0.114,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "9:16",
-       "resolution": "1k"
-      },
-      "price": 0.114,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "1:1",
-       "resolution": "2k"
-      },
-      "price": 0.012,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "3:2",
-       "resolution": "2k"
-      },
-      "price": 0.008,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "2:3",
-       "resolution": "2k"
-      },
-      "price": 0.008,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "4:3",
-       "resolution": "2k"
-      },
-      "price": 0.007,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "3:4",
-       "resolution": "2k"
-      },
-      "price": 0.007,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "16:9",
-       "resolution": "2k"
-      },
-      "price": 0.005,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "9:16",
-       "resolution": "2k"
-      },
-      "price": 0.005,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "1:1",
-       "resolution": "2k"
-      },
-      "price": 0.107,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "3:2",
-       "resolution": "2k"
-      },
-      "price": 0.067,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "2:3",
-       "resolution": "2k"
-      },
-      "price": 0.067,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "4:3",
-       "resolution": "2k"
-      },
-      "price": 0.067,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "3:4",
-       "resolution": "2k"
-      },
-      "price": 0.067,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "16:9",
-       "resolution": "2k"
-      },
-      "price": 0.042,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "9:16",
-       "resolution": "2k"
-      },
-      "price": 0.042,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "1:1",
-       "resolution": "2k"
-      },
-      "price": 0.428,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "3:2",
-       "resolution": "2k"
-      },
-      "price": 0.269,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "2:3",
-       "resolution": "2k"
-      },
-      "price": 0.269,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "4:3",
-       "resolution": "2k"
-      },
-      "price": 0.267,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "3:4",
-       "resolution": "2k"
-      },
-      "price": 0.267,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "16:9",
-       "resolution": "2k"
-      },
-      "price": 0.17,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "9:16",
-       "resolution": "2k"
-      },
-      "price": 0.17,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "1:1",
-       "resolution": "4k"
-      },
-      "price": 0.02,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "3:2",
-       "resolution": "4k"
-      },
-      "price": 0.013,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "2:3",
-       "resolution": "4k"
-      },
-      "price": 0.013,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "4:3",
-       "resolution": "4k"
-      },
-      "price": 0.014,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "3:4",
-       "resolution": "4k"
-      },
-      "price": 0.014,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "16:9",
-       "resolution": "4k"
-      },
-      "price": 0.011,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "9:16",
-       "resolution": "4k"
-      },
-      "price": 0.011,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "1:1",
-       "resolution": "4k"
-      },
-      "price": 0.178,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "3:2",
-       "resolution": "4k"
-      },
-      "price": 0.115,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "2:3",
-       "resolution": "4k"
-      },
-      "price": 0.115,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "4:3",
-       "resolution": "4k"
-      },
-      "price": 0.125,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "3:4",
-       "resolution": "4k"
-      },
-      "price": 0.125,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "16:9",
-       "resolution": "4k"
-      },
-      "price": 0.1,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "9:16",
-       "resolution": "4k"
-      },
-      "price": 0.1,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "1:1",
-       "resolution": "4k"
-      },
-      "price": 0.712,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "3:2",
-       "resolution": "4k"
-      },
-      "price": 0.459,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "2:3",
-       "resolution": "4k"
-      },
-      "price": 0.459,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "4:3",
-       "resolution": "4k"
-      },
-      "price": 0.502,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "3:4",
-       "resolution": "4k"
-      },
-      "price": 0.502,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "16:9",
-       "resolution": "4k"
-      },
-      "price": 0.4,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "9:16",
-       "resolution": "4k"
-      },
-      "price": 0.4,
-      "priceMethod": "per-run"
-     }
-    ],
-    "runs": 189110,
-    "slug": "openai/gpt-image-2",
-    "title": "OpenAI GPT Image 2: Generation and Edits"
-   },
-   {
-    "categories": [
-     "tool",
-     "partner",
-     "openai",
-     "text-to-image",
-     "image-to-image",
-     "image-editing",
-     "nogpu-pipeline",
-     "image-compare"
-    ],
-    "description": "Create or edit images with OpenAI GPT Image 2 using custom pixel sizes, quality tiers, and format controls. Add optional masks to target specific edits.",
-    "estimated_cost": null,
-    "price_rows": [
-     {
-      "inputs": {},
-      "note": "Pricing is calculated from input and output tokens reported by OpenAI: text input $5 / 1M tokens, image input $8 / 1M tokens, image output $30 / 1M tokens. The final price is computed when the task finishes.",
-      "price": 0,
-      "priceMethod": "reported-price"
-     }
-    ],
-    "runs": 5486,
-    "slug": "openai/gpt-image-2-custom",
-    "title": "GPT Image 2 Custom by OpenAI"
    },
    {
     "categories": [
@@ -934,7 +449,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 542176,
+    "runs": 543732,
     "slug": "google/nano-banana",
     "title": "Nano Banana API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -960,7 +475,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 4517,
+    "runs": 4585,
     "slug": "bytedance/seedream-v4",
     "title": "Seedream 4.0"
    },
@@ -983,13 +498,79 @@
     "estimated_cost": null,
     "price_rows": [
      {
+      "estimate": {
+       "max": {
+        "queries": 3,
+        "thinking": {
+         "by": "thinkingLevel",
+         "table": {
+          "high": 0.05,
+          "low": 0.015,
+          "medium": 0.04
+         }
+        }
+       },
+       "parts": [
+        {
+         "quantity": "imageTokens",
+         "rate": 3e-05
+        },
+        {
+         "quantity": "thinking",
+         "rate": 1
+        },
+        {
+         "quantity": "n.inputImage",
+         "rate": 0.0015
+        },
+        {
+         "quantity": "max(web, images) * queries",
+         "rate": 0.014
+        }
+       ],
+       "typical": {
+        "queries": 1,
+        "thinking": {
+         "by": "thinkingLevel",
+         "table": {
+          "high": 0.014,
+          "low": 0.0035,
+          "medium": 0.0095
+         }
+        }
+       },
+       "values": {
+        "imageTokens": {
+         "by": "resolution",
+         "table": {
+          "1K": 1120,
+          "2K": 1680,
+          "4K": 3780
+         }
+        },
+        "images": {
+         "by": "imageSearch",
+         "table": {
+          "false": 0,
+          "true": 1
+         }
+        },
+        "web": {
+         "by": "webSearch",
+         "table": {
+          "false": 0,
+          "true": 1
+         }
+        }
+       }
+      },
       "inputs": {},
       "note": "input (text/image/video/PDF) $1.50 per 1M tokens, text and thinking output $7.50 per 1M tokens, image output $30 per 1M tokens. Google Web/Image Search $0.014 per query. Higher thinking levels use more thinking tokens and cost more.",
       "price": 0,
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 7884,
+    "runs": 9861,
     "slug": "google/nano-banana-2-1-advanced",
     "title": "Nano Banana 2.1 Advanced (Google)"
    },
@@ -997,35 +578,36 @@
     "categories": [
      "tool",
      "partner",
-     "nogpu-pipeline",
-     "alibaba",
-     "quick-showcase",
-     "text-to-image",
+     "ByteDance",
      "image-to-image",
+     "text-to-image",
+     "quick-showcase",
+     "price-list",
+     "nogpu-pipeline",
      "image-editing",
      "image-compare"
     ],
-    "description": "Alibaba’s Qwen Image 3.0 Pro generates and edits PNG images from long prompts and up to 3 reference images, built for dense layouts and small text.",
+    "description": "ByteDance Seedream V5 Pro generates images from text and edits a base image using up to 10 references. It’s tuned for infographics, layouts, and clear typography.",
     "estimated_cost": null,
     "price_rows": [
      {
       "inputs": {
-       "size": "1K"
+       "resolution": "1k"
       },
-      "price": 0.05,
-      "priceMethod": "per-output-file"
+      "price": 0.045,
+      "priceMethod": "per-run"
      },
      {
       "inputs": {
-       "size": "2K"
+       "resolution": "2k"
       },
-      "price": 0.085,
-      "priceMethod": "per-output-file"
+      "price": 0.09,
+      "priceMethod": "per-run"
      }
     ],
-    "runs": 4153,
-    "slug": "alibaba/qwen-image-3-0-pro",
-    "title": "Alibaba Qwen Image 3.0 Pro"
+    "runs": 18602,
+    "slug": "bytedance/seedream-v5-pro",
+    "title": "Seedream V5 Pro by ByteDance (Image)"
    },
    {
     "categories": [
@@ -1067,7 +649,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 42902,
+    "runs": 62921,
     "slug": "google/nano-banana-2-1",
     "title": "Nano Banana 2.1 Image Generator (Google)"
    },
@@ -1075,36 +657,35 @@
     "categories": [
      "tool",
      "partner",
-     "ByteDance",
-     "image-to-image",
-     "text-to-image",
-     "quick-showcase",
-     "price-list",
      "nogpu-pipeline",
+     "alibaba",
+     "quick-showcase",
+     "text-to-image",
+     "image-to-image",
      "image-editing",
      "image-compare"
     ],
-    "description": "ByteDance Seedream V5 Pro generates images from text and edits a base image using up to 10 references. It’s tuned for infographics, layouts, and clear typography.",
+    "description": "Alibaba’s Qwen Image 3.0 Pro generates and edits PNG images from long prompts and up to 3 reference images, built for dense layouts and small text.",
     "estimated_cost": null,
     "price_rows": [
      {
       "inputs": {
-       "resolution": "1k"
+       "size": "1K"
       },
-      "price": 0.045,
-      "priceMethod": "per-run"
+      "price": 0.05,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
-       "resolution": "2k"
+       "size": "2K"
       },
-      "price": 0.09,
-      "priceMethod": "per-run"
+      "price": 0.085,
+      "priceMethod": "per-output-file"
      }
     ],
-    "runs": 14691,
-    "slug": "bytedance/seedream-v5-pro",
-    "title": "Seedream V5 Pro by ByteDance (Image)"
+    "runs": 4578,
+    "slug": "alibaba/qwen-image-3-0-pro",
+    "title": "Alibaba Qwen Image 3.0 Pro"
    },
    {
     "categories": [
@@ -1126,7 +707,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 5044,
+    "runs": 5691,
     "slug": "xai/grok-imagine-image",
     "title": "Grok Imagine Image by xAI"
    },
@@ -1152,7 +733,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 36400,
+    "runs": 38191,
     "slug": "bytedance/seedream-v4-5",
     "title": "Seedream 4.5"
    },
@@ -1190,7 +771,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 914,
+    "runs": 807,
     "slug": "black-forest-labs/flux-2-flex",
     "title": "FLUX.2 Flex"
    },
@@ -1228,7 +809,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 6900,
+    "runs": 7905,
     "slug": "black-forest-labs/flux-2-pro",
     "title": "FLUX.2 Pro"
    },
@@ -1251,7 +832,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 253,
+    "runs": 247,
     "slug": "wiro/store-image-generator",
     "title": "Store Image Generator for App Listings"
    },
@@ -1295,7 +876,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 1429,
+    "runs": 1448,
     "slug": "wiro/virtual-try-on",
     "title": "Virtual Try-on"
    },
@@ -1303,116 +884,46 @@
     "categories": [
      "tool",
      "partner",
-     "openai",
-     "text-to-image",
+     "ByteDance",
      "image-to-image",
-     "image-editing",
+     "text-to-image",
+     "quick-showcase",
+     "price-list",
      "nogpu-pipeline",
+     "image-editing",
      "image-compare"
     ],
-    "description": "Generate or edit images using text prompts or image edits with GPT Image 1.5. Supports multiple sizes, formats, and quality settings.",
+    "description": "Seedream 5.5 Advanced by ByteDance generates or edits images from a text prompt and up to 10 reference images, with RGBA transparency and stable multi-turn changes.",
     "estimated_cost": null,
     "price_rows": [
      {
-      "inputs": {
-       "quality": "low",
-       "size": "1:1"
+      "estimate": {
+       "parts": [
+        {
+         "quantity": "n.inputImage",
+         "rate": 0.008
+        },
+        {
+         "quantity": 1,
+         "rate": 0.02,
+         "when": "width * height <= 2601123"
+        },
+        {
+         "quantity": 1,
+         "rate": 0.035,
+         "when": "width * height > 2601123"
+        }
+       ]
       },
-      "price": 0.009,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "size": "3:2"
-      },
-      "price": 0.013,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "size": "2:3"
-      },
-      "price": 0.013,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "size": "auto"
-      },
-      "price": 0.013,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "size": "1:1"
-      },
-      "price": 0.034,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "size": "3:2"
-      },
-      "price": 0.05,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "size": "2:3"
-      },
-      "price": 0.05,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "size": "auto"
-      },
-      "price": 0.05,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "size": "1:1"
-      },
-      "price": 0.133,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "size": "3:2"
-      },
-      "price": 0.2,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "size": "2:3"
-      },
-      "price": 0.2,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "size": "auto"
-      },
-      "price": 0.2,
-      "priceMethod": "per-run"
+      "inputs": {},
+      "note": "$0.008 per input image, plus $0.020 per output image up to 2,601,123 pixels (for example 1536x1536) and $0.035 per output image above that, up to 4,624,220 pixels.",
+      "price": 0,
+      "priceMethod": "reported-price"
      }
     ],
-    "runs": 3030,
-    "slug": "openai/gpt-image-1-5",
-    "title": "GPT Image 1.5 - Text-to-Image & Image Editing"
+    "runs": 12757,
+    "slug": "bytedance/seedream-5-5-advanced",
+    "title": "Seedream 5.5 Advanced (ByteDance)"
    },
    {
     "categories": [
@@ -1438,7 +949,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 4885,
+    "runs": 4897,
     "slug": "wiro/shopify-template",
     "title": "Shopify Template Generator"
    },
@@ -1484,7 +995,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 27106,
+    "runs": 28509,
     "slug": "wiro/virtual-try-on-v2",
     "title": "Virtual Try-On V2"
    },
@@ -1510,7 +1021,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 9881,
+    "runs": 10066,
     "slug": "wiro/flux-2-dev",
     "title": "FLUX.2 Dev"
    },
@@ -1536,7 +1047,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 803,
+    "runs": 999,
     "slug": "pruna/p-image-edit",
     "title": "Pruna P-Image Edit Image-to-Image API, Pricing and Docs"
    },
@@ -1579,7 +1090,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 2053,
+    "runs": 2074,
     "slug": "wiro/product-photoshoot",
     "title": "Product Photoshoot"
    },
@@ -1598,13 +1109,86 @@
     "estimated_cost": null,
     "price_rows": [
      {
+      "estimate": {
+       "max": {
+        "chars.prompt": 32000,
+        "gifShape": 1,
+        "perImage": 0.05,
+        "slack": 1.03,
+        "svgExtra": 0.1,
+        "textTokensPerChar": 0.6
+       },
+       "parts": [
+        {
+         "quantity": "(tokens * samples) * slack",
+         "rate": 3e-05,
+         "when": "outputFormat != \"gif\" and width * height >= 655360 and width * height <= 8294400 and max(width, height) <= 3 * min(width, height)"
+        },
+        {
+         "quantity": "fallbackTokens * samples",
+         "rate": 3e-05,
+         "when": "outputFormat != \"gif\" and width * height < 655360"
+        },
+        {
+         "quantity": "fallbackTokens * samples",
+         "rate": 3e-05,
+         "when": "outputFormat != \"gif\" and width * height > 8294400"
+        },
+        {
+         "quantity": "fallbackTokens * samples",
+         "rate": 3e-05,
+         "when": "outputFormat != \"gif\" and width * height >= 655360 and width * height <= 8294400 and max(width, height) > 3 * min(width, height)"
+        },
+        {
+         "quantity": "gifTokens",
+         "rate": 3e-05,
+         "when": "outputFormat == \"gif\""
+        },
+        {
+         "quantity": "svgExtra",
+         "rate": 1,
+         "when": "outputFormat == \"svg\""
+        },
+        {
+         "quantity": "perImage * (n.inputImage + n.inputImageMask + n.inputImageMarkup) * samples",
+         "rate": 1
+        },
+        {
+         "quantity": "chars.prompt * textTokensPerChar * samples",
+         "rate": 5e-06
+        }
+       ],
+       "typical": {
+        "chars.prompt": 600,
+        "gifShape": 0.75,
+        "perImage": 0.0117,
+        "slack": 1,
+        "svgExtra": 0.01,
+        "textTokensPerChar": 0.25
+       },
+       "values": {
+        "fallbackTokens": "ceil(q * q * 3048576 / 4000000)",
+        "gifTokens": "ceil(q * round(q * gifShape) * (2000000 + min(frameCount * width * height, 8294400)) / 4000000)",
+        "q": {
+         "by": "quality",
+         "table": {
+          "high": 48,
+          "low": 33,
+          "max": 96,
+          "medium": 44,
+          "xhigh": 64
+         }
+        },
+        "tokens": "ceil(q * round(q * min(width, height) / max(width, height)) * (2000000 + width * height) / 4000000)"
+       }
+      },
       "inputs": {},
       "note": "Pricing is calculated from input and output tokens reported by OpenAI: text input $5 / 1M tokens, image input $8 / 1M tokens, image output $30 / 1M tokens. SVG output also bills the gpt-6.1-terra tokens that write the SVG: $1 / 1M input, $5 / 1M output. The final price is computed when the task finishes.",
       "price": 0,
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 2856,
+    "runs": 3915,
     "slug": "openai/gpt-image-2-6-sunburst-custom",
     "title": "GPT Image 2.6 Sunburst Custom"
    },
@@ -1615,15 +1199,152 @@
      "persistent",
      "qwen",
      "model",
-     "H200",
      "image-to-image",
      "image-editing",
-     "image-compare"
+     "image-compare",
+     "RTX-PRO-6000"
     ],
     "description": "Qwen-Image-2.1 is Qwen’s open-weight 7B model for text-to-image and image editing. It supports 2K PNG output, including native RGBA transparency.",
-    "estimated_cost": 0.05542658798283262,
-    "price_rows": [],
-    "runs": 2427,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "inputImage": "QUANTITY:1",
+       "samples": "1"
+      },
+      "price": 0.05,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "inputImage": "QUANTITY:1",
+       "samples": "2"
+      },
+      "price": 0.1,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "inputImage": "QUANTITY:1",
+       "samples": "3"
+      },
+      "price": 0.15,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "inputImage": "QUANTITY:1",
+       "samples": "4"
+      },
+      "price": 0.2,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:1",
+       "samples": "1"
+      },
+      "price": 0.13,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:1",
+       "samples": "2"
+      },
+      "price": 0.26,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:1",
+       "samples": "3"
+      },
+      "price": 0.39,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:1",
+       "samples": "4"
+      },
+      "price": 0.52,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "height": "0",
+       "samples": "1",
+       "width": "0"
+      },
+      "price": 0.03,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "height": "0",
+       "samples": "2",
+       "width": "0"
+      },
+      "price": 0.06,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "height": "0",
+       "samples": "3",
+       "width": "0"
+      },
+      "price": 0.09,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "height": "0",
+       "samples": "4",
+       "width": "0"
+      },
+      "price": 0.12,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "samples": "1"
+      },
+      "price": 0.04,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "samples": "2"
+      },
+      "price": 0.08,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "samples": "3"
+      },
+      "price": 0.12,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "samples": "4"
+      },
+      "price": 0.16,
+      "priceMethod": "per-run"
+     }
+    ],
+    "runs": 3129,
     "slug": "qwen/qwen-image-2-1",
     "title": "Qwen Image 2.1"
    },
@@ -1642,13 +1363,71 @@
     "estimated_cost": null,
     "price_rows": [
      {
+      "estimate": {
+       "max": {
+        "chars.prompt": 32000,
+        "perImage": 0.1,
+        "slack": 1.03,
+        "textTokensPerChar": 0.6
+       },
+       "parts": [
+        {
+         "quantity": "(tokens * samples) * slack",
+         "rate": 3e-05,
+         "when": "width * height >= 655360 and width * height <= 8294400 and max(width, height) <= 3 * min(width, height)"
+        },
+        {
+         "quantity": "fallbackTokens * samples",
+         "rate": 3e-05,
+         "when": "width * height < 655360"
+        },
+        {
+         "quantity": "fallbackTokens * samples",
+         "rate": 3e-05,
+         "when": "width * height > 8294400"
+        },
+        {
+         "quantity": "fallbackTokens * samples",
+         "rate": 3e-05,
+         "when": "width * height >= 655360 and width * height <= 8294400 and max(width, height) > 3 * min(width, height)"
+        },
+        {
+         "quantity": "perImage * n.inputImage * samples",
+         "rate": 1
+        },
+        {
+         "quantity": "chars.prompt * textTokensPerChar * samples",
+         "rate": 5e-06
+        }
+       ],
+       "typical": {
+        "chars.prompt": 600,
+        "perImage": 0.0115,
+        "slack": 1,
+        "textTokensPerChar": 0.25
+       },
+       "values": {
+        "fallbackTokens": "ceil(q * q * 3048576 / 4000000)",
+        "q": {
+         "by": "quality",
+         "table": {
+          "high": 48,
+          "low": 16,
+          "max": 96,
+          "medium": 24,
+          "xhigh": 64
+         }
+        },
+        "tokens": "ceil(q * round(q * min(width, height) / max(width, height)) * (2000000 + width * height) / 4000000)"
+       }
+      },
       "inputs": {},
       "note": "Pricing is calculated from input and output tokens reported by OpenAI: text input $5 / 1M tokens, image input $8 / 1M tokens, image output $30 / 1M tokens. The final price is computed when the task finishes.",
       "price": 0,
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 15466,
+    "runs": 17924,
     "slug": "openai/gpt-image-2-5-sunburst-custom",
     "title": "GPT Image 2.5 Sunburst (Custom)"
    },
@@ -2612,7 +2391,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 45144,
+    "runs": 51372,
     "slug": "openai/gpt-image-2-5-sunburst",
     "title": "GPT Image 2.5 Sunburst (OpenAI)"
    },
@@ -3576,7 +3355,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 36867,
+    "runs": 40090,
     "slug": "openai/gpt-image-2-5-flare",
     "title": "GPT Image 2.5 Flare Image Generator"
    },
@@ -3588,9 +3367,9 @@
      "fast-inference",
      "price-list",
      "image-to-image",
-     "H200",
      "image-editing",
-     "image-compare"
+     "image-compare",
+     "RTX-PRO-6000"
     ],
     "description": "FireRed Image Edit is a general-purpose, instruction-based image editor from FireRedTeam. It changes a photo from a written prompt, edits printed text in place and can draw on several reference images at once.",
     "estimated_cost": null,
@@ -3601,7 +3380,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 786,
+    "runs": 866,
     "slug": "fireredteam/firered-image-edit",
     "title": "FireRed Image Edit"
    },
@@ -3626,7 +3405,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 524,
+    "runs": 645,
     "slug": "zai-org/glm-image",
     "title": "GLM-Image"
    },
@@ -3640,9 +3419,9 @@
      "price-list",
      "model",
      "image-to-image",
-     "H200",
      "image-editing",
-     "image-compare"
+     "image-compare",
+     "RTX-PRO-6000"
     ],
     "description": "The undistilled 9B base model of FLUX.2 [klein], for text-to-image and editing with up to 4 reference images, aimed at research and fine-tuning under a non-commercial license.",
     "estimated_cost": null,
@@ -3666,7 +3445,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 3107,
+    "runs": 3424,
     "slug": "black-forest-labs/flux-2-klein-base-9b",
     "title": "FLUX.2 Klein Base 9B"
    },
@@ -3689,19 +3468,19 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 275,
+    "runs": 391,
     "slug": "meituan-longcat/longcat-image-edit",
     "title": "LongCat-Image-Edit"
    },
    {
     "categories": [
      "persistent",
-     "H200",
      "checkpoint-folder",
      "image-to-image",
      "model",
      "image-editing",
-     "image-compare"
+     "image-compare",
+     "RTX-PRO-6000"
     ],
     "description": "DreamOmni2 edits or composes images from a text instruction plus up to four input pictures. A reference can supply a subject, like a jacket or a pet, or an abstract trait such as a print or a painting style.",
     "estimated_cost": null,
@@ -3712,7 +3491,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 306,
+    "runs": 370,
     "slug": "xiabs/dreamomni2",
     "title": "DreamOmni2"
    },
@@ -3726,9 +3505,17 @@
      "panorama-360"
     ],
     "description": "Builds a full 360-degree equirectangular panorama around a single photo, generating the parts of the scene the camera never captured. You set the field of view the photo covers on the sphere.",
-    "estimated_cost": 0.07182127659574468,
-    "price_rows": [],
-    "runs": 223,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {},
+      "price": 0.02,
+      "priceExtra": 0.02,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     }
+    ],
+    "runs": 188,
     "slug": "tencent/hunyuanworld-image-to-panorama",
     "title": "HunyuanWorld-1.0 Image to Panorama"
    },
@@ -3752,7 +3539,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 1180,
+    "runs": 1200,
     "slug": "wiro/image-edit-general",
     "title": "Image Edit General"
    },
@@ -3776,7 +3563,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 476,
+    "runs": 611,
     "slug": "wiro/restore-image",
     "title": "Restore Image"
    },
@@ -3800,7 +3587,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 543,
+    "runs": 504,
     "slug": "wiro/professional-headshot",
     "title": "Professional Headshot"
    }
@@ -3846,7 +3633,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 190921,
+    "runs": 203413,
     "slug": "google/nano-banana-pro",
     "title": "Nano Banana Pro API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -3897,620 +3684,9 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 147576,
+    "runs": 154053,
     "slug": "google/nano-banana-2",
     "title": "Nano-Banana-2 Image Editing Tool"
-   },
-   {
-    "categories": [
-     "tool",
-     "partner",
-     "openai",
-     "text-to-image",
-     "image-to-image",
-     "image-editing",
-     "nogpu-pipeline",
-     "image-compare"
-    ],
-    "description": "Generate or edit images with GPT Image 2 from OpenAI. It delivers strong instruction following, sharp text rendering, and flexible sizing up to 4K.",
-    "estimated_cost": null,
-    "price_rows": [
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "1:1",
-       "resolution": "1k"
-      },
-      "price": 0.006,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "3:2",
-       "resolution": "1k"
-      },
-      "price": 0.005,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "2:3",
-       "resolution": "1k"
-      },
-      "price": 0.005,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "4:3",
-       "resolution": "1k"
-      },
-      "price": 0.005,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "3:4",
-       "resolution": "1k"
-      },
-      "price": 0.005,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "16:9",
-       "resolution": "1k"
-      },
-      "price": 0.003,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "9:16",
-       "resolution": "1k"
-      },
-      "price": 0.003,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "1:1",
-       "resolution": "1k"
-      },
-      "price": 0.053,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "3:2",
-       "resolution": "1k"
-      },
-      "price": 0.041,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "2:3",
-       "resolution": "1k"
-      },
-      "price": 0.041,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "4:3",
-       "resolution": "1k"
-      },
-      "price": 0.042,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "3:4",
-       "resolution": "1k"
-      },
-      "price": 0.042,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "16:9",
-       "resolution": "1k"
-      },
-      "price": 0.028,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "9:16",
-       "resolution": "1k"
-      },
-      "price": 0.028,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "1:1",
-       "resolution": "1k"
-      },
-      "price": 0.211,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "3:2",
-       "resolution": "1k"
-      },
-      "price": 0.165,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "2:3",
-       "resolution": "1k"
-      },
-      "price": 0.165,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "4:3",
-       "resolution": "1k"
-      },
-      "price": 0.167,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "3:4",
-       "resolution": "1k"
-      },
-      "price": 0.167,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "16:9",
-       "resolution": "1k"
-      },
-      "price": 0.114,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "9:16",
-       "resolution": "1k"
-      },
-      "price": 0.114,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "1:1",
-       "resolution": "2k"
-      },
-      "price": 0.012,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "3:2",
-       "resolution": "2k"
-      },
-      "price": 0.008,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "2:3",
-       "resolution": "2k"
-      },
-      "price": 0.008,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "4:3",
-       "resolution": "2k"
-      },
-      "price": 0.007,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "3:4",
-       "resolution": "2k"
-      },
-      "price": 0.007,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "16:9",
-       "resolution": "2k"
-      },
-      "price": 0.005,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "9:16",
-       "resolution": "2k"
-      },
-      "price": 0.005,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "1:1",
-       "resolution": "2k"
-      },
-      "price": 0.107,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "3:2",
-       "resolution": "2k"
-      },
-      "price": 0.067,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "2:3",
-       "resolution": "2k"
-      },
-      "price": 0.067,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "4:3",
-       "resolution": "2k"
-      },
-      "price": 0.067,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "3:4",
-       "resolution": "2k"
-      },
-      "price": 0.067,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "16:9",
-       "resolution": "2k"
-      },
-      "price": 0.042,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "9:16",
-       "resolution": "2k"
-      },
-      "price": 0.042,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "1:1",
-       "resolution": "2k"
-      },
-      "price": 0.428,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "3:2",
-       "resolution": "2k"
-      },
-      "price": 0.269,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "2:3",
-       "resolution": "2k"
-      },
-      "price": 0.269,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "4:3",
-       "resolution": "2k"
-      },
-      "price": 0.267,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "3:4",
-       "resolution": "2k"
-      },
-      "price": 0.267,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "16:9",
-       "resolution": "2k"
-      },
-      "price": 0.17,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "9:16",
-       "resolution": "2k"
-      },
-      "price": 0.17,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "1:1",
-       "resolution": "4k"
-      },
-      "price": 0.02,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "3:2",
-       "resolution": "4k"
-      },
-      "price": 0.013,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "2:3",
-       "resolution": "4k"
-      },
-      "price": 0.013,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "4:3",
-       "resolution": "4k"
-      },
-      "price": 0.014,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "3:4",
-       "resolution": "4k"
-      },
-      "price": 0.014,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "16:9",
-       "resolution": "4k"
-      },
-      "price": 0.011,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "ratio": "9:16",
-       "resolution": "4k"
-      },
-      "price": 0.011,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "1:1",
-       "resolution": "4k"
-      },
-      "price": 0.178,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "3:2",
-       "resolution": "4k"
-      },
-      "price": 0.115,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "2:3",
-       "resolution": "4k"
-      },
-      "price": 0.115,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "4:3",
-       "resolution": "4k"
-      },
-      "price": 0.125,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "3:4",
-       "resolution": "4k"
-      },
-      "price": 0.125,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "16:9",
-       "resolution": "4k"
-      },
-      "price": 0.1,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "ratio": "9:16",
-       "resolution": "4k"
-      },
-      "price": 0.1,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "1:1",
-       "resolution": "4k"
-      },
-      "price": 0.712,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "3:2",
-       "resolution": "4k"
-      },
-      "price": 0.459,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "2:3",
-       "resolution": "4k"
-      },
-      "price": 0.459,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "4:3",
-       "resolution": "4k"
-      },
-      "price": 0.502,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "3:4",
-       "resolution": "4k"
-      },
-      "price": 0.502,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "16:9",
-       "resolution": "4k"
-      },
-      "price": 0.4,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "ratio": "9:16",
-       "resolution": "4k"
-      },
-      "price": 0.4,
-      "priceMethod": "per-run"
-     }
-    ],
-    "runs": 189110,
-    "slug": "openai/gpt-image-2",
-    "title": "OpenAI GPT Image 2: Generation and Edits"
-   },
-   {
-    "categories": [
-     "tool",
-     "partner",
-     "openai",
-     "text-to-image",
-     "image-to-image",
-     "image-editing",
-     "nogpu-pipeline",
-     "image-compare"
-    ],
-    "description": "Create or edit images with OpenAI GPT Image 2 using custom pixel sizes, quality tiers, and format controls. Add optional masks to target specific edits.",
-    "estimated_cost": null,
-    "price_rows": [
-     {
-      "inputs": {},
-      "note": "Pricing is calculated from input and output tokens reported by OpenAI: text input $5 / 1M tokens, image input $8 / 1M tokens, image output $30 / 1M tokens. The final price is computed when the task finishes.",
-      "price": 0,
-      "priceMethod": "reported-price"
-     }
-    ],
-    "runs": 5486,
-    "slug": "openai/gpt-image-2-custom",
-    "title": "GPT Image 2 Custom by OpenAI"
    },
    {
     "categories": [
@@ -4536,7 +3712,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 542176,
+    "runs": 543732,
     "slug": "google/nano-banana",
     "title": "Nano Banana API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -4562,7 +3738,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 4517,
+    "runs": 4585,
     "slug": "bytedance/seedream-v4",
     "title": "Seedream 4.0"
    },
@@ -4585,13 +3761,79 @@
     "estimated_cost": null,
     "price_rows": [
      {
+      "estimate": {
+       "max": {
+        "queries": 3,
+        "thinking": {
+         "by": "thinkingLevel",
+         "table": {
+          "high": 0.05,
+          "low": 0.015,
+          "medium": 0.04
+         }
+        }
+       },
+       "parts": [
+        {
+         "quantity": "imageTokens",
+         "rate": 3e-05
+        },
+        {
+         "quantity": "thinking",
+         "rate": 1
+        },
+        {
+         "quantity": "n.inputImage",
+         "rate": 0.0015
+        },
+        {
+         "quantity": "max(web, images) * queries",
+         "rate": 0.014
+        }
+       ],
+       "typical": {
+        "queries": 1,
+        "thinking": {
+         "by": "thinkingLevel",
+         "table": {
+          "high": 0.014,
+          "low": 0.0035,
+          "medium": 0.0095
+         }
+        }
+       },
+       "values": {
+        "imageTokens": {
+         "by": "resolution",
+         "table": {
+          "1K": 1120,
+          "2K": 1680,
+          "4K": 3780
+         }
+        },
+        "images": {
+         "by": "imageSearch",
+         "table": {
+          "false": 0,
+          "true": 1
+         }
+        },
+        "web": {
+         "by": "webSearch",
+         "table": {
+          "false": 0,
+          "true": 1
+         }
+        }
+       }
+      },
       "inputs": {},
       "note": "input (text/image/video/PDF) $1.50 per 1M tokens, text and thinking output $7.50 per 1M tokens, image output $30 per 1M tokens. Google Web/Image Search $0.014 per query. Higher thinking levels use more thinking tokens and cost more.",
       "price": 0,
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 7884,
+    "runs": 9861,
     "slug": "google/nano-banana-2-1-advanced",
     "title": "Nano Banana 2.1 Advanced (Google)"
    },
@@ -4605,9 +3847,82 @@
      "fast-inference"
     ],
     "description": "Hunyuan Flux SRPO is FLUX.1 dev (12B) fine-tuned by Tencent Hunyuan with SRPO, a human-preference training method aimed at realism and aesthetic quality without oversaturated color.",
-    "estimated_cost": 0.039457458563535906,
-    "price_rows": [],
-    "runs": 640,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {
+       "samples": "1"
+      },
+      "price": 0.02,
+      "priceExtra": 0.02,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "2"
+      },
+      "price": 0.04,
+      "priceExtra": 0.04,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "3"
+      },
+      "price": 0.06,
+      "priceExtra": 0.06,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "4"
+      },
+      "price": 0.08,
+      "priceExtra": 0.08,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "5"
+      },
+      "price": 0.1,
+      "priceExtra": 0.1,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "6"
+      },
+      "price": 0.12,
+      "priceExtra": 0.12,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "7"
+      },
+      "price": 0.14,
+      "priceExtra": 0.14,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "8"
+      },
+      "price": 0.16,
+      "priceExtra": 0.16,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     }
+    ],
+    "runs": 510,
     "slug": "tencent/hunyuan-flux-srpo",
     "title": "Hunyuan Flux SRPO"
    },
@@ -4615,35 +3930,36 @@
     "categories": [
      "tool",
      "partner",
-     "nogpu-pipeline",
-     "alibaba",
-     "quick-showcase",
-     "text-to-image",
+     "ByteDance",
      "image-to-image",
+     "text-to-image",
+     "quick-showcase",
+     "price-list",
+     "nogpu-pipeline",
      "image-editing",
      "image-compare"
     ],
-    "description": "Alibaba’s Qwen Image 3.0 Pro generates and edits PNG images from long prompts and up to 3 reference images, built for dense layouts and small text.",
+    "description": "ByteDance Seedream V5 Pro generates images from text and edits a base image using up to 10 references. It’s tuned for infographics, layouts, and clear typography.",
     "estimated_cost": null,
     "price_rows": [
      {
       "inputs": {
-       "size": "1K"
+       "resolution": "1k"
       },
-      "price": 0.05,
-      "priceMethod": "per-output-file"
+      "price": 0.045,
+      "priceMethod": "per-run"
      },
      {
       "inputs": {
-       "size": "2K"
+       "resolution": "2k"
       },
-      "price": 0.085,
-      "priceMethod": "per-output-file"
+      "price": 0.09,
+      "priceMethod": "per-run"
      }
     ],
-    "runs": 4153,
-    "slug": "alibaba/qwen-image-3-0-pro",
-    "title": "Alibaba Qwen Image 3.0 Pro"
+    "runs": 18602,
+    "slug": "bytedance/seedream-v5-pro",
+    "title": "Seedream V5 Pro by ByteDance (Image)"
    },
    {
     "categories": [
@@ -4654,9 +3970,17 @@
      "panorama-360"
     ],
     "description": "Generates a 360-degree equirectangular panorama from a text prompt, blending the left and right edges so they join when the image wraps around. Tencent built it on FLUX.1 [dev].",
-    "estimated_cost": 0.07464255319148935,
-    "price_rows": [],
-    "runs": 324,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {},
+      "price": 0.02,
+      "priceExtra": 0.02,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     }
+    ],
+    "runs": 355,
     "slug": "tencent/hunyuanworld-text-to-panorama",
     "title": "HunyuanWorld-1.0 Text to Panorama"
    },
@@ -4670,9 +3994,82 @@
      "price-list"
     ],
     "description": "Renders a text prompt with the FLUX.1 checkpoint you pick, such as FLUX.1 [dev], [schnell] or Krea [dev], or with one of your private FLUX.1 fine-tunes.",
-    "estimated_cost": 0.022678383749172,
-    "price_rows": [],
-    "runs": 4738,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {
+       "samples": "1"
+      },
+      "price": 0.02,
+      "priceExtra": 0.02,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "2"
+      },
+      "price": 0.04,
+      "priceExtra": 0.04,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "3"
+      },
+      "price": 0.06,
+      "priceExtra": 0.06,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "4"
+      },
+      "price": 0.08,
+      "priceExtra": 0.08,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "5"
+      },
+      "price": 0.1,
+      "priceExtra": 0.1,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "6"
+      },
+      "price": 0.12,
+      "priceExtra": 0.12,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "7"
+      },
+      "price": 0.14,
+      "priceExtra": 0.14,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "8"
+      },
+      "price": 0.16,
+      "priceExtra": 0.16,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     }
+    ],
+    "runs": 4834,
     "slug": "wiro/text-to-image-flux",
     "title": "Flux Text to Image"
    },
@@ -4716,7 +4113,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 42902,
+    "runs": 62921,
     "slug": "google/nano-banana-2-1",
     "title": "Nano Banana 2.1 Image Generator (Google)"
    },
@@ -4724,36 +4121,35 @@
     "categories": [
      "tool",
      "partner",
-     "ByteDance",
-     "image-to-image",
-     "text-to-image",
-     "quick-showcase",
-     "price-list",
      "nogpu-pipeline",
+     "alibaba",
+     "quick-showcase",
+     "text-to-image",
+     "image-to-image",
      "image-editing",
      "image-compare"
     ],
-    "description": "ByteDance Seedream V5 Pro generates images from text and edits a base image using up to 10 references. It’s tuned for infographics, layouts, and clear typography.",
+    "description": "Alibaba’s Qwen Image 3.0 Pro generates and edits PNG images from long prompts and up to 3 reference images, built for dense layouts and small text.",
     "estimated_cost": null,
     "price_rows": [
      {
       "inputs": {
-       "resolution": "1k"
+       "size": "1K"
       },
-      "price": 0.045,
-      "priceMethod": "per-run"
+      "price": 0.05,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
-       "resolution": "2k"
+       "size": "2K"
       },
-      "price": 0.09,
-      "priceMethod": "per-run"
+      "price": 0.085,
+      "priceMethod": "per-output-file"
      }
     ],
-    "runs": 14691,
-    "slug": "bytedance/seedream-v5-pro",
-    "title": "Seedream V5 Pro by ByteDance (Image)"
+    "runs": 4578,
+    "slug": "alibaba/qwen-image-3-0-pro",
+    "title": "Alibaba Qwen Image 3.0 Pro"
    },
    {
     "categories": [
@@ -4775,7 +4171,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 5044,
+    "runs": 5691,
     "slug": "xai/grok-imagine-image",
     "title": "Grok Imagine Image by xAI"
    },
@@ -4801,7 +4197,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 36400,
+    "runs": 38191,
     "slug": "bytedance/seedream-v4-5",
     "title": "Seedream 4.5"
    },
@@ -4839,7 +4235,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 1043,
+    "runs": 807,
     "slug": "black-forest-labs/flux-2-flex",
     "title": "FLUX.2 Flex"
    },
@@ -4877,7 +4273,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 6900,
+    "runs": 7905,
     "slug": "black-forest-labs/flux-2-pro",
     "title": "FLUX.2 Pro"
    },
@@ -4885,116 +4281,46 @@
     "categories": [
      "tool",
      "partner",
-     "openai",
-     "text-to-image",
+     "ByteDance",
      "image-to-image",
-     "image-editing",
+     "text-to-image",
+     "quick-showcase",
+     "price-list",
      "nogpu-pipeline",
+     "image-editing",
      "image-compare"
     ],
-    "description": "Generate or edit images using text prompts or image edits with GPT Image 1.5. Supports multiple sizes, formats, and quality settings.",
+    "description": "Seedream 5.5 Advanced by ByteDance generates or edits images from a text prompt and up to 10 reference images, with RGBA transparency and stable multi-turn changes.",
     "estimated_cost": null,
     "price_rows": [
      {
-      "inputs": {
-       "quality": "low",
-       "size": "1:1"
+      "estimate": {
+       "parts": [
+        {
+         "quantity": "n.inputImage",
+         "rate": 0.008
+        },
+        {
+         "quantity": 1,
+         "rate": 0.02,
+         "when": "width * height <= 2601123"
+        },
+        {
+         "quantity": 1,
+         "rate": 0.035,
+         "when": "width * height > 2601123"
+        }
+       ]
       },
-      "price": 0.009,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "size": "3:2"
-      },
-      "price": 0.013,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "size": "2:3"
-      },
-      "price": 0.013,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "low",
-       "size": "auto"
-      },
-      "price": 0.013,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "size": "1:1"
-      },
-      "price": 0.034,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "size": "3:2"
-      },
-      "price": 0.05,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "size": "2:3"
-      },
-      "price": 0.05,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "medium",
-       "size": "auto"
-      },
-      "price": 0.05,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "size": "1:1"
-      },
-      "price": 0.133,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "size": "3:2"
-      },
-      "price": 0.2,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "size": "2:3"
-      },
-      "price": 0.2,
-      "priceMethod": "per-run"
-     },
-     {
-      "inputs": {
-       "quality": "high",
-       "size": "auto"
-      },
-      "price": 0.2,
-      "priceMethod": "per-run"
+      "inputs": {},
+      "note": "$0.008 per input image, plus $0.020 per output image up to 2,601,123 pixels (for example 1536x1536) and $0.035 per output image above that, up to 4,624,220 pixels.",
+      "price": 0,
+      "priceMethod": "reported-price"
      }
     ],
-    "runs": 3030,
-    "slug": "openai/gpt-image-1-5",
-    "title": "GPT Image 1.5 - Text-to-Image & Image Editing"
+    "runs": 12757,
+    "slug": "bytedance/seedream-5-5-advanced",
+    "title": "Seedream 5.5 Advanced (ByteDance)"
    },
    {
     "categories": [
@@ -5018,7 +4344,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 9881,
+    "runs": 10066,
     "slug": "wiro/flux-2-dev",
     "title": "FLUX.2 Dev"
    },
@@ -5037,13 +4363,62 @@
     "estimated_cost": null,
     "price_rows": [
      {
+      "estimate": {
+       "parts": [
+        {
+         "quantity": 1,
+         "rate": {
+          "by": "resolution",
+          "table": {
+           "1k": 0.549,
+           "2k": 0.596
+          }
+         },
+         "when": "skill == \"webpage\""
+        },
+        {
+         "quantity": 1,
+         "rate": {
+          "by": "length",
+          "table": {
+           "long": {
+            "by": "resolution",
+            "table": {
+             "1k": 0.784,
+             "2k": 0.862
+            }
+           },
+           "medium": {
+            "by": "resolution",
+            "table": {
+             "1k": 0.47,
+             "2k": 0.549
+            }
+           },
+           "short": {
+            "by": "resolution",
+            "table": {
+             "1k": 0.235,
+             "2k": 0.282
+            }
+           }
+          }
+         },
+         "when": "skill == \"ecommerce\""
+        },
+        {
+         "quantity": "n.productImages + n.styleImage + n.subjectImage",
+         "rate": 0.003
+        }
+       ]
+      },
       "inputs": {},
       "note": "Billed per output image. Webpage: $0.549 at 1K, $0.596 at 2K. Ecommerce: short $0.235 / $0.282, medium $0.470 / $0.549, long $0.784 / $0.862 at 1K / 2K. Plus $0.003 per input image.",
       "price": 0,
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 140,
+    "runs": 208,
     "slug": "klingai/kling-image-v4-long",
     "title": "Kling Image V4 Long for Page Mockups"
    },
@@ -5063,15 +4438,135 @@
     "estimated_cost": null,
     "price_rows": [
      {
+      "estimate": {
+       "max": {
+        "seriesAmount": 10
+       },
+       "parts": [
+        {
+         "quantity": "samples",
+         "rate": {
+          "by": "resolution",
+          "table": {
+           "2k": 0.063,
+           "4k": 0.094,
+           "8k": 0.157
+          }
+         },
+         "when": "resultType == \"single\""
+        },
+        {
+         "quantity": "seriesAmount",
+         "rate": {
+          "by": "resolution",
+          "table": {
+           "2k": 0.063,
+           "4k": 0.094,
+           "8k": 0.157
+          }
+         },
+         "when": "resultType == \"series\""
+        },
+        {
+         "quantity": "n.inputImage",
+         "rate": 0.003
+        }
+       ],
+       "typical": {
+        "seriesAmount": 6
+       }
+      },
       "inputs": {},
       "note": "Billed per output image: $0.063 at 2K, $0.094 at 4K, $0.157 at 8K, plus $0.003 per input image.",
       "price": 0,
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 550,
+    "runs": 912,
     "slug": "klingai/kling-image-v4-advanced",
     "title": "Kling Image V4 Advanced (KlingAI)"
+   },
+   {
+    "categories": [
+     "tool",
+     "use-agent",
+     "nogpu-pipeline",
+     "partner",
+     "quick-showcase",
+     "text-to-image",
+     "image-to-image",
+     "image-compare"
+    ],
+    "description": "MiniMax H3 Image Advanced generates images or edits and combines up to 16 input images. Set 1K to 4K or an exact width and height, and turn prompt expansion on or off.",
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "estimate": {
+       "max": {
+        "chars.prompt": 16000,
+        "customTokens": "4096 + px / 700",
+        "expandedTokens": 6000,
+        "imageTokens": 30000,
+        "textTokensPerChar": 0.4
+       },
+       "parts": [
+        {
+         "quantity": "samples",
+         "rate": {
+          "by": "resolution",
+          "table": {
+           "1K": 0.0155648,
+           "2K": 0.0155648,
+           "4K": 0.0622592
+          }
+         },
+         "when": "px == 0"
+        },
+        {
+         "quantity": "customTokens * samples",
+         "rate": 3.8e-06,
+         "when": "px > 0"
+        },
+        {
+         "quantity": "imageTokens * n.inputImage",
+         "rate": 1.5e-06
+        },
+        {
+         "quantity": "expandedTokens",
+         "rate": 2.3e-06,
+         "when": "n.inputImage > 0"
+        },
+        {
+         "quantity": "expandedTokens",
+         "rate": 2.3e-06,
+         "when": "n.inputImage == 0 and promptExpansion == \"true\""
+        },
+        {
+         "quantity": "chars.prompt * textTokensPerChar",
+         "rate": 2.3e-06,
+         "when": "n.inputImage == 0 and promptExpansion == \"false\""
+        }
+       ],
+       "typical": {
+        "chars.prompt": 800,
+        "customTokens": "3400 + px / 1050",
+        "expandedTokens": 2400,
+        "imageTokens": 5500,
+        "textTokensPerChar": 0.3
+       },
+       "values": {
+        "px": "width * height ?? 0"
+       }
+      },
+      "inputs": {},
+      "note": "Billed by token usage: $2.30 per 1M input text tokens (prompt expansion included), $1.50 per 1M input image tokens, $3.80 per 1M output image tokens.",
+      "price": 0,
+      "priceMethod": "reported-price"
+     }
+    ],
+    "runs": 876,
+    "slug": "minimax/h3-image-advanced",
+    "title": "H3 Image Advanced by MiniMax"
    },
    {
     "categories": [
@@ -5088,13 +4583,86 @@
     "estimated_cost": null,
     "price_rows": [
      {
+      "estimate": {
+       "max": {
+        "chars.prompt": 32000,
+        "gifShape": 1,
+        "perImage": 0.05,
+        "slack": 1.03,
+        "svgExtra": 0.1,
+        "textTokensPerChar": 0.6
+       },
+       "parts": [
+        {
+         "quantity": "(tokens * samples) * slack",
+         "rate": 3e-05,
+         "when": "outputFormat != \"gif\" and width * height >= 655360 and width * height <= 8294400 and max(width, height) <= 3 * min(width, height)"
+        },
+        {
+         "quantity": "fallbackTokens * samples",
+         "rate": 3e-05,
+         "when": "outputFormat != \"gif\" and width * height < 655360"
+        },
+        {
+         "quantity": "fallbackTokens * samples",
+         "rate": 3e-05,
+         "when": "outputFormat != \"gif\" and width * height > 8294400"
+        },
+        {
+         "quantity": "fallbackTokens * samples",
+         "rate": 3e-05,
+         "when": "outputFormat != \"gif\" and width * height >= 655360 and width * height <= 8294400 and max(width, height) > 3 * min(width, height)"
+        },
+        {
+         "quantity": "gifTokens",
+         "rate": 3e-05,
+         "when": "outputFormat == \"gif\""
+        },
+        {
+         "quantity": "svgExtra",
+         "rate": 1,
+         "when": "outputFormat == \"svg\""
+        },
+        {
+         "quantity": "perImage * (n.inputImage + n.inputImageMask + n.inputImageMarkup) * samples",
+         "rate": 1
+        },
+        {
+         "quantity": "chars.prompt * textTokensPerChar * samples",
+         "rate": 5e-06
+        }
+       ],
+       "typical": {
+        "chars.prompt": 600,
+        "gifShape": 0.75,
+        "perImage": 0.0117,
+        "slack": 1,
+        "svgExtra": 0.01,
+        "textTokensPerChar": 0.25
+       },
+       "values": {
+        "fallbackTokens": "ceil(q * q * 3048576 / 4000000)",
+        "gifTokens": "ceil(q * round(q * gifShape) * (2000000 + min(frameCount * width * height, 8294400)) / 4000000)",
+        "q": {
+         "by": "quality",
+         "table": {
+          "high": 48,
+          "low": 33,
+          "max": 96,
+          "medium": 44,
+          "xhigh": 64
+         }
+        },
+        "tokens": "ceil(q * round(q * min(width, height) / max(width, height)) * (2000000 + width * height) / 4000000)"
+       }
+      },
       "inputs": {},
       "note": "Pricing is calculated from input and output tokens reported by OpenAI: text input $5 / 1M tokens, image input $8 / 1M tokens, image output $30 / 1M tokens. SVG output also bills the gpt-6.1-terra tokens that write the SVG: $1 / 1M input, $5 / 1M output. The final price is computed when the task finishes.",
       "price": 0,
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 2856,
+    "runs": 3915,
     "slug": "openai/gpt-image-2-6-sunburst-custom",
     "title": "GPT Image 2.6 Sunburst Custom"
    },
@@ -5105,15 +4673,152 @@
      "persistent",
      "qwen",
      "model",
-     "H200",
      "image-to-image",
      "image-editing",
-     "image-compare"
+     "image-compare",
+     "RTX-PRO-6000"
     ],
     "description": "Qwen-Image-2.1 is Qwen’s open-weight 7B model for text-to-image and image editing. It supports 2K PNG output, including native RGBA transparency.",
-    "estimated_cost": 0.05542658798283262,
-    "price_rows": [],
-    "runs": 2427,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "inputImage": "QUANTITY:1",
+       "samples": "1"
+      },
+      "price": 0.05,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "inputImage": "QUANTITY:1",
+       "samples": "2"
+      },
+      "price": 0.1,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "inputImage": "QUANTITY:1",
+       "samples": "3"
+      },
+      "price": 0.15,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "inputImage": "QUANTITY:1",
+       "samples": "4"
+      },
+      "price": 0.2,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:1",
+       "samples": "1"
+      },
+      "price": 0.13,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:1",
+       "samples": "2"
+      },
+      "price": 0.26,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:1",
+       "samples": "3"
+      },
+      "price": 0.39,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:1",
+       "samples": "4"
+      },
+      "price": 0.52,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "height": "0",
+       "samples": "1",
+       "width": "0"
+      },
+      "price": 0.03,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "height": "0",
+       "samples": "2",
+       "width": "0"
+      },
+      "price": 0.06,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "height": "0",
+       "samples": "3",
+       "width": "0"
+      },
+      "price": 0.09,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "aspectRatio": "auto",
+       "height": "0",
+       "samples": "4",
+       "width": "0"
+      },
+      "price": 0.12,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "samples": "1"
+      },
+      "price": 0.04,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "samples": "2"
+      },
+      "price": 0.08,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "samples": "3"
+      },
+      "price": 0.12,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "samples": "4"
+      },
+      "price": 0.16,
+      "priceMethod": "per-run"
+     }
+    ],
+    "runs": 3129,
     "slug": "qwen/qwen-image-2-1",
     "title": "Qwen Image 2.1"
    },
@@ -5132,13 +4837,71 @@
     "estimated_cost": null,
     "price_rows": [
      {
+      "estimate": {
+       "max": {
+        "chars.prompt": 32000,
+        "perImage": 0.1,
+        "slack": 1.03,
+        "textTokensPerChar": 0.6
+       },
+       "parts": [
+        {
+         "quantity": "(tokens * samples) * slack",
+         "rate": 3e-05,
+         "when": "width * height >= 655360 and width * height <= 8294400 and max(width, height) <= 3 * min(width, height)"
+        },
+        {
+         "quantity": "fallbackTokens * samples",
+         "rate": 3e-05,
+         "when": "width * height < 655360"
+        },
+        {
+         "quantity": "fallbackTokens * samples",
+         "rate": 3e-05,
+         "when": "width * height > 8294400"
+        },
+        {
+         "quantity": "fallbackTokens * samples",
+         "rate": 3e-05,
+         "when": "width * height >= 655360 and width * height <= 8294400 and max(width, height) > 3 * min(width, height)"
+        },
+        {
+         "quantity": "perImage * n.inputImage * samples",
+         "rate": 1
+        },
+        {
+         "quantity": "chars.prompt * textTokensPerChar * samples",
+         "rate": 5e-06
+        }
+       ],
+       "typical": {
+        "chars.prompt": 600,
+        "perImage": 0.0115,
+        "slack": 1,
+        "textTokensPerChar": 0.25
+       },
+       "values": {
+        "fallbackTokens": "ceil(q * q * 3048576 / 4000000)",
+        "q": {
+         "by": "quality",
+         "table": {
+          "high": 48,
+          "low": 16,
+          "max": 96,
+          "medium": 24,
+          "xhigh": 64
+         }
+        },
+        "tokens": "ceil(q * round(q * min(width, height) / max(width, height)) * (2000000 + width * height) / 4000000)"
+       }
+      },
       "inputs": {},
       "note": "Pricing is calculated from input and output tokens reported by OpenAI: text input $5 / 1M tokens, image input $8 / 1M tokens, image output $30 / 1M tokens. The final price is computed when the task finishes.",
       "price": 0,
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 15466,
+    "runs": 17924,
     "slug": "openai/gpt-image-2-5-sunburst-custom",
     "title": "GPT Image 2.5 Sunburst (Custom)"
    },
@@ -6102,7 +5865,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 45144,
+    "runs": 51372,
     "slug": "openai/gpt-image-2-5-sunburst",
     "title": "GPT Image 2.5 Sunburst (OpenAI)"
    },
@@ -7066,7 +6829,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 36867,
+    "runs": 40090,
     "slug": "openai/gpt-image-2-5-flare",
     "title": "GPT Image 2.5 Flare Image Generator"
    },
@@ -7077,7 +6840,7 @@
      "price-list",
      "text-to-image",
      "model",
-     "H200"
+     "RTX-PRO-6000"
     ],
     "description": "Microsoft's 3.8B-parameter text-to-image model, pre-trained on 800 million image-text pairs with long GPT-4.1 captions. It renders at a 1440 or 1024 base size in nine aspect ratios from 1:2 to 2:1.",
     "estimated_cost": null,
@@ -7088,7 +6851,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 586,
+    "runs": 578,
     "slug": "microsoft/lens",
     "title": "Microsoft Lens Text-to-Image"
    },
@@ -7113,7 +6876,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 662,
+    "runs": 539,
     "slug": "zai-org/glm-image",
     "title": "GLM-Image"
    },
@@ -7127,9 +6890,9 @@
      "price-list",
      "model",
      "image-to-image",
-     "H200",
      "image-editing",
-     "image-compare"
+     "image-compare",
+     "RTX-PRO-6000"
     ],
     "description": "The undistilled 9B base model of FLUX.2 [klein], for text-to-image and editing with up to 4 reference images, aimed at research and fine-tuning under a non-commercial license.",
     "estimated_cost": null,
@@ -7153,7 +6916,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 3107,
+    "runs": 3424,
     "slug": "black-forest-labs/flux-2-klein-base-9b",
     "title": "FLUX.2 Klein Base 9B"
    },
@@ -7177,7 +6940,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 1180,
+    "runs": 1200,
     "slug": "wiro/image-edit-general",
     "title": "Image Edit General"
    },
@@ -7192,9 +6955,82 @@
      "price-list"
     ],
     "description": "The lighter variant in the HiDream-I1 family: the 17B Full model distilled to 16 reference sampling steps, run with guidance set to 0.",
-    "estimated_cost": 0.06334751131221719,
-    "price_rows": [],
-    "runs": 428,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {
+       "samples": "1"
+      },
+      "price": 0.02,
+      "priceExtra": 0.02,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "2"
+      },
+      "price": 0.04,
+      "priceExtra": 0.04,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "3"
+      },
+      "price": 0.06,
+      "priceExtra": 0.06,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "4"
+      },
+      "price": 0.08,
+      "priceExtra": 0.08,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "5"
+      },
+      "price": 0.1,
+      "priceExtra": 0.1,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "6"
+      },
+      "price": 0.12,
+      "priceExtra": 0.12,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "7"
+      },
+      "price": 0.14,
+      "priceExtra": 0.14,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "8"
+      },
+      "price": 0.16,
+      "priceExtra": 0.16,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     }
+    ],
+    "runs": 367,
     "slug": "hidreamai/hidream-i1-fast",
     "title": "HiDreamAI Fast"
    },
@@ -7207,9 +7043,82 @@
      "checkpoint-folder"
     ],
     "description": "The undistilled 17B-parameter HiDream-I1 text-to-image checkpoint. It is the only one of the three built to run with classifier-free guidance, so the guidance scale and negative prompt both shape the image.",
-    "estimated_cost": 0.09677448979591835,
-    "price_rows": [],
-    "runs": 380,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {
+       "samples": "1"
+      },
+      "price": 0.06,
+      "priceExtra": 0.06,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "2"
+      },
+      "price": 0.12,
+      "priceExtra": 0.12,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "3"
+      },
+      "price": 0.18,
+      "priceExtra": 0.18,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "4"
+      },
+      "price": 0.24,
+      "priceExtra": 0.24,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "5"
+      },
+      "price": 0.3,
+      "priceExtra": 0.3,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "6"
+      },
+      "price": 0.36,
+      "priceExtra": 0.36,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "7"
+      },
+      "price": 0.42,
+      "priceExtra": 0.42,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "8"
+      },
+      "price": 0.48,
+      "priceExtra": 0.48,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     }
+    ],
+    "runs": 317,
     "slug": "hidreamai/hidream-i1-full",
     "title": "HiDreamAI Full"
    },
@@ -7222,27 +7131,84 @@
      "model"
     ],
     "description": "Qwen's 20B-parameter MMDiT text-to-image model. It draws legible English and Chinese text into the picture, from a single shop sign to a multi-line poster.",
-    "estimated_cost": 0.06383656387665199,
-    "price_rows": [],
-    "runs": 741,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {
+       "samples": "1"
+      },
+      "price": 0.03,
+      "priceExtra": 0.03,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "2"
+      },
+      "price": 0.06,
+      "priceExtra": 0.06,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "3"
+      },
+      "price": 0.09,
+      "priceExtra": 0.09,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "4"
+      },
+      "price": 0.12,
+      "priceExtra": 0.12,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "5"
+      },
+      "price": 0.15,
+      "priceExtra": 0.15,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "6"
+      },
+      "price": 0.18,
+      "priceExtra": 0.18,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "7"
+      },
+      "price": 0.21,
+      "priceExtra": 0.21,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "8"
+      },
+      "price": 0.24,
+      "priceExtra": 0.24,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     }
+    ],
+    "runs": 672,
     "slug": "qwen/qwen-image",
     "title": "Qwen Image"
-   },
-   {
-    "categories": [
-     "tool",
-     "text-to-image",
-     "bf16",
-     "lora-flux",
-     "persistent",
-     "price-list"
-    ],
-    "description": "Generate images from a text prompt with a FLUX.1 base model and a LoRA of your choice: a public style listed on Wiro, one of your private LoRAs, or a .safetensors file by URL.",
-    "estimated_cost": 0.0396665351904351,
-    "price_rows": [],
-    "runs": 24564,
-    "slug": "wiro/text-to-image-flux-lora",
-    "title": "Flux LoRA Text to Image"
    },
    {
     "categories": [
@@ -7255,9 +7221,82 @@
      "persistent"
     ],
     "description": "Turns a text prompt into an image in 1 to 4 sampling steps. Black Forest Labs released it under Apache 2.0, so the model and its images can be used commercially.",
-    "estimated_cost": 0.01671050847457627,
-    "price_rows": [],
-    "runs": 748,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {
+       "samples": "1"
+      },
+      "price": 0.0025,
+      "priceExtra": 0.0025,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "2"
+      },
+      "price": 0.005,
+      "priceExtra": 0.005,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "3"
+      },
+      "price": 0.0075,
+      "priceExtra": 0.0075,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "4"
+      },
+      "price": 0.01,
+      "priceExtra": 0.01,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "5"
+      },
+      "price": 0.0125,
+      "priceExtra": 0.0125,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "6"
+      },
+      "price": 0.015,
+      "priceExtra": 0.015,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "7"
+      },
+      "price": 0.0175,
+      "priceExtra": 0.0175,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "8"
+      },
+      "price": 0.02,
+      "priceExtra": 0.02,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     }
+    ],
+    "runs": 922,
     "slug": "black-forest-labs/flux-1-schnell",
     "title": "FLUX.1 Schnell"
    }
@@ -7265,7 +7304,7 @@
  },
  "schemas": {
   "briaai/rmbg-2-0": {
-   "approximatelycost": 0.0018292747252747251,
+   "approximatelycost": 0,
    "categories": [
     "tool",
     "image-to-image",
@@ -7278,9 +7317,15 @@
    ],
    "cleanslugowner": "briaai",
    "cleanslugproject": "rmbg-2-0",
-   "cps": "0.000000000000",
+   "cps": 0,
    "description": "RMBG-2.0 removes image backgrounds with an 8-bit alpha matte for smooth edges. Built by BRIA AI for production cutouts trained on licensed data.",
-   "dynamicprice": null,
+   "dynamicprice": [
+    {
+     "inputs": {},
+     "price": 0.01,
+     "priceMethod": "per-run"
+    }
+   ],
    "parameters": [
     {
      "items": [
@@ -7920,7 +7965,8 @@
     "persistent",
     "3d-generation",
     "price-list",
-    "H200"
+    "RTX-PRO-6000",
+    "image-to-3d"
    ],
    "cleanslugowner": "microsoft",
    "cleanslugproject": "trellis-2",
@@ -9501,7 +9547,8 @@
     "tool",
     "persistent",
     "price-list",
-    "3d-generation"
+    "3d-generation",
+    "image-to-3d"
    ],
    "cleanslugowner": "tencent",
    "cleanslugproject": "hunyuan3d-2-1",
@@ -9512,16 +9559,16 @@
      "inputs": {
       "generate_texture": "true"
      },
-     "note": "$0.9 for textured mesh",
-     "price": 0.9,
+     "note": "$0.29 for a textured mesh",
+     "price": 0.29,
      "priceMethod": "per-run"
     },
     {
      "inputs": {
       "generate_texture": "false"
      },
-     "note": "$0.30 for untextured white mesh.",
-     "price": 0.3,
+     "note": "$0.15 for an untextured mesh",
+     "price": 0.15,
      "priceMethod": "per-run"
     }
    ],
@@ -9709,7 +9756,7 @@
    "title": "Hunyuan3D-2.1 3D Model Generator"
   },
   "tencent/hy-world-2-0-world-reconstruction": {
-   "approximatelycost": 0.04212,
+   "approximatelycost": 0,
    "categories": [
     "persistent",
     "3d-generation",
@@ -9719,9 +9766,15 @@
    ],
    "cleanslugowner": "tencent",
    "cleanslugproject": "hy-world-2-0-world-reconstruction",
-   "cps": "0.000000000000",
+   "cps": 0,
    "description": "Reconstruct a 3D scene from multi-view photos or a short video. Produces 3D Gaussian splats with depth maps and cameras, plus a colored point cloud.",
-   "dynamicprice": null,
+   "dynamicprice": [
+    {
+     "inputs": {},
+     "price": 0.02,
+     "priceMethod": "per-run"
+    }
+   ],
    "parameters": [
     {
      "items": [
@@ -9970,7 +10023,8 @@
     "persistent",
     "3d-generation",
     "price-list",
-    "H200"
+    "RTX-PRO-6000",
+    "image-to-3d"
    ],
    "cleanslugowner": "tencentarc",
    "cleanslugproject": "pixal3d",
@@ -10284,7 +10338,7 @@
    "title": "Pixal3D Image-to-3D GLB Generator"
   },
   "wiro/remove-background": {
-   "approximatelycost": 0.0012088667285792855,
+   "approximatelycost": 0,
    "categories": [
     "tool",
     "image-to-image",
@@ -10294,13 +10348,20 @@
     "persistent",
     "wiro-models",
     "background-removal",
-    "cutout"
+    "cutout",
+    "utils"
    ],
    "cleanslugowner": "wiro",
    "cleanslugproject": "remove-background",
-   "cps": "0.000000000000",
+   "cps": 0,
    "description": "Removes the background from photos and returns each subject as a PNG cutout with transparency. One run takes up to 30 images.",
-   "dynamicprice": null,
+   "dynamicprice": [
+    {
+     "inputs": {},
+     "price": 0.01,
+     "priceMethod": "per-output-file"
+    }
+   ],
    "parameters": [
     {
      "items": [

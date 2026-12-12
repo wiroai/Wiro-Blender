@@ -27,6 +27,10 @@ API = "https://api.wiro.ai/v1"
 OUT = os.path.join(os.path.dirname(__file__), "..", "wiro_ai", "data", "catalog.json")
 USER_AGENT = "Wiro-Blender-catalog-script"
 
+# Left out of the shipped copy because their provider shuts them down on a set date; the live lists
+# show them until Wiro AI retires the model. Both send gpt-image-2, which OpenAI ends on 2027-02-10.
+SKIPPED = {"openai/gpt-image-2", "openai/gpt-image-2-custom"}
+
 
 def post(path: str, body: dict) -> dict:
     request = urllib.request.Request(
@@ -57,7 +61,7 @@ def main() -> None:
             },
         )
         rows = [catalog.summary_row(tool) for tool in data.get("tool") or []]
-        lists[category] = [row for row in rows if row and not catalog.is_hidden(row)]
+        lists[category] = [row for row in rows if row and not catalog.is_hidden(row) and row["slug"] not in SKIPPED]
         print(f"{category}: {len(lists[category])} models")
     schemas: dict[str, dict] = {}
     for slug in catalog.BUNDLED_SCHEMAS:
