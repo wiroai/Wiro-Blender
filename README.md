@@ -192,12 +192,12 @@ Each run is billed to the Wiro AI wallet of the API key's project at the model's
 | --- | --- |
 | Trellis-2 | $0.25 at 512, $0.30 at 1024, $0.35 at 1536 |
 | Pixal3D | $0.30 at 1024, $0.42 at 1536 |
-| Hunyuan3D-2.1 | $0.90 with textures, $0.30 without |
-| HY-World 2.0 | by run time, a few cents for a few pictures |
+| Hunyuan3D-2.1 | $0.29 with textures, $0.15 without |
+| HY-World 2.0 | $0.02 |
 | Nano Banana 2.1 (reference picture, texture, texture edit) | $0.0336 at 1K |
-| Remove Background | by run time, about a tenth of a cent |
+| Remove Background | $0.01 |
 
-A Text to 3D run costs the picture plus the 3D model, for example $0.3342 for Nano Banana 2.1, Remove Background and Trellis-2 at 1024. The model pages on wiro.ai list the current prices.
+A Text to 3D run costs the picture plus the 3D model, for example $0.3436 for Nano Banana 2.1, Remove Background and Trellis-2 at 1024. The model pages on wiro.ai list the current prices.
 
 ## More from Wiro AI
 
