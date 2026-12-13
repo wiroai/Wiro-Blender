@@ -27,9 +27,18 @@ API = "https://api.wiro.ai/v1"
 OUT = os.path.join(os.path.dirname(__file__), "..", "wiro_ai", "data", "catalog.json")
 USER_AGENT = "Wiro-Blender-catalog-script"
 
-# Left out of the shipped copy because their provider shuts them down on a set date; the live lists
-# show them until Wiro AI retires the model. Both send gpt-image-2, which OpenAI ends on 2027-02-10.
-SKIPPED = {"openai/gpt-image-2", "openai/gpt-image-2-custom"}
+# Left out of the shipped copy because they shut down on a set date; the live lists show them until
+# Wiro AI retires the model. Both gpt-image-2 rows send gpt-image-2, which OpenAI ends on 2027-02-10.
+# Wiro AI retires the other five at 07:00 SF on the date given, after which a run on them fails.
+SKIPPED = {
+    "openai/gpt-image-2",
+    "openai/gpt-image-2-custom",
+    "fireredteam/firered-image-edit",  # 2026-12-14, successor fireredteam/firered-image-edit-1-1
+    "black-forest-labs/flux-1-fill-dev",  # 2026-12-14, successor yijunwang2/moss-anypaint
+    "wiroai/flux-upscaler",  # 2026-12-14, successor kandinskylab/kandinsky-imagesr-2-0
+    "google/gemini-3-1-tts",  # 2026-12-17, successor google/gemini-3-8-flash-tts
+    "google/gemini-2-5-tts",  # 2026-12-17, successor google/gemini-3-8-flash-tts
+}
 
 
 def post(path: str, body: dict) -> dict:

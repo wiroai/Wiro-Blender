@@ -30,7 +30,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 724,
+    "runs": 877,
     "slug": "tencentarc/pixal3d",
     "title": "Pixal3D Image-to-3D GLB Generator"
    },
@@ -71,7 +71,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 1504,
+    "runs": 1553,
     "slug": "microsoft/trellis-2",
     "title": "Trellis-2 3D Mesh Generator"
    },
@@ -103,7 +103,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 856,
+    "runs": 858,
     "slug": "tencent/hunyuan3d-2-1",
     "title": "Hunyuan3D-2.1 3D Model Generator"
    },
@@ -124,7 +124,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 214,
+    "runs": 318,
     "slug": "facebook/sam-3d-body",
     "title": "SAM 3D Body: Photo to 3D Human Mesh"
    },
@@ -154,7 +154,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 144,
+    "runs": 189,
     "slug": "speridlabs/idol",
     "title": "Idol: Image to 3D Gaussian Splat"
    },
@@ -175,7 +175,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 247,
+    "runs": 378,
     "slug": "tencent/hy-world-2-0-world-reconstruction",
     "title": "HY-World 2.0 World Reconstruction"
    }
@@ -202,7 +202,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 1652,
+    "runs": 1659,
     "slug": "ideogram/remove-background",
     "title": "Ideogram Remove Background (Transparent PNG)"
    },
@@ -253,7 +253,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 111402,
+    "runs": 111409,
     "slug": "wiro/remove-background",
     "title": "Remove Background AI Tool"
    },
@@ -277,7 +277,7 @@
       "priceMethod": "per-input-video-second"
      }
     ],
-    "runs": 232,
+    "runs": 139,
     "slug": "pramallc/ben3-video",
     "title": "BEN3 Video Background Removal"
    },
@@ -300,7 +300,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 383,
+    "runs": 433,
     "slug": "pramallc/ben3",
     "title": "BEN3 Image Background Removal"
    },
@@ -370,7 +370,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 203413,
+    "runs": 203744,
     "slug": "google/nano-banana-pro",
     "title": "Nano Banana Pro API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -421,7 +421,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 154053,
+    "runs": 154243,
     "slug": "google/nano-banana-2",
     "title": "Nano-Banana-2 Image Editing Tool"
    },
@@ -449,7 +449,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 543732,
+    "runs": 543852,
     "slug": "google/nano-banana",
     "title": "Nano Banana API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -570,7 +570,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 9861,
+    "runs": 9888,
     "slug": "google/nano-banana-2-1-advanced",
     "title": "Nano Banana 2.1 Advanced (Google)"
    },
@@ -605,7 +605,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 18602,
+    "runs": 18618,
     "slug": "bytedance/seedream-v5-pro",
     "title": "Seedream V5 Pro by ByteDance (Image)"
    },
@@ -649,7 +649,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 62921,
+    "runs": 63062,
     "slug": "google/nano-banana-2-1",
     "title": "Nano Banana 2.1 Image Generator (Google)"
    },
@@ -683,7 +683,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 4578,
+    "runs": 4590,
     "slug": "alibaba/qwen-image-3-0-pro",
     "title": "Alibaba Qwen Image 3.0 Pro"
    },
@@ -707,7 +707,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 5691,
+    "runs": 5704,
     "slug": "xai/grok-imagine-image",
     "title": "Grok Imagine Image by xAI"
    },
@@ -733,7 +733,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 38191,
+    "runs": 38193,
     "slug": "bytedance/seedream-v4-5",
     "title": "Seedream 4.5"
    },
@@ -771,7 +771,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 807,
+    "runs": 810,
     "slug": "black-forest-labs/flux-2-flex",
     "title": "FLUX.2 Flex"
    },
@@ -809,7 +809,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 7905,
+    "runs": 7952,
     "slug": "black-forest-labs/flux-2-pro",
     "title": "FLUX.2 Pro"
    },
@@ -832,7 +832,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 247,
+    "runs": 362,
     "slug": "wiro/store-image-generator",
     "title": "Store Image Generator for App Listings"
    },
@@ -876,7 +876,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 1448,
+    "runs": 1451,
     "slug": "wiro/virtual-try-on",
     "title": "Virtual Try-on"
    },
@@ -921,7 +921,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 12757,
+    "runs": 13115,
     "slug": "bytedance/seedream-5-5-advanced",
     "title": "Seedream 5.5 Advanced (ByteDance)"
    },
@@ -949,7 +949,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 4897,
+    "runs": 4901,
     "slug": "wiro/shopify-template",
     "title": "Shopify Template Generator"
    },
@@ -995,7 +995,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 28509,
+    "runs": 28573,
     "slug": "wiro/virtual-try-on-v2",
     "title": "Virtual Try-On V2"
    },
@@ -1021,7 +1021,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 10066,
+    "runs": 10069,
     "slug": "wiro/flux-2-dev",
     "title": "FLUX.2 Dev"
    },
@@ -1047,7 +1047,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 999,
+    "runs": 1009,
     "slug": "pruna/p-image-edit",
     "title": "Pruna P-Image Edit Image-to-Image API, Pricing and Docs"
    },
@@ -1090,7 +1090,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 2074,
+    "runs": 2075,
     "slug": "wiro/product-photoshoot",
     "title": "Product Photoshoot"
    },
@@ -1188,7 +1188,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 3915,
+    "runs": 3979,
     "slug": "openai/gpt-image-2-6-sunburst-custom",
     "title": "GPT Image 2.6 Sunburst Custom"
    },
@@ -1427,7 +1427,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 17924,
+    "runs": 17952,
     "slug": "openai/gpt-image-2-5-sunburst-custom",
     "title": "GPT Image 2.5 Sunburst (Custom)"
    },
@@ -2391,7 +2391,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 51372,
+    "runs": 51403,
     "slug": "openai/gpt-image-2-5-sunburst",
     "title": "GPT Image 2.5 Sunburst (OpenAI)"
    },
@@ -3355,34 +3355,9 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 40090,
+    "runs": 40394,
     "slug": "openai/gpt-image-2-5-flare",
     "title": "GPT Image 2.5 Flare Image Generator"
-   },
-   {
-    "categories": [
-     "tool",
-     "bf16",
-     "persistent",
-     "fast-inference",
-     "price-list",
-     "image-to-image",
-     "image-editing",
-     "image-compare",
-     "RTX-PRO-6000"
-    ],
-    "description": "FireRed Image Edit is a general-purpose, instruction-based image editor from FireRedTeam. It changes a photo from a written prompt, edits printed text in place and can draw on several reference images at once.",
-    "estimated_cost": null,
-    "price_rows": [
-     {
-      "inputs": {},
-      "price": 0.007,
-      "priceMethod": "per-run"
-     }
-    ],
-    "runs": 866,
-    "slug": "fireredteam/firered-image-edit",
-    "title": "FireRed Image Edit"
    },
    {
     "categories": [
@@ -3405,7 +3380,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 645,
+    "runs": 624,
     "slug": "zai-org/glm-image",
     "title": "GLM-Image"
    },
@@ -3468,7 +3443,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 391,
+    "runs": 257,
     "slug": "meituan-longcat/longcat-image-edit",
     "title": "LongCat-Image-Edit"
    },
@@ -3491,7 +3466,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 370,
+    "runs": 373,
     "slug": "xiabs/dreamomni2",
     "title": "DreamOmni2"
    },
@@ -3515,7 +3490,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 188,
+    "runs": 218,
     "slug": "tencent/hunyuanworld-image-to-panorama",
     "title": "HunyuanWorld-1.0 Image to Panorama"
    },
@@ -3563,7 +3538,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 611,
+    "runs": 452,
     "slug": "wiro/restore-image",
     "title": "Restore Image"
    },
@@ -3587,7 +3562,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 504,
+    "runs": 436,
     "slug": "wiro/professional-headshot",
     "title": "Professional Headshot"
    }
@@ -3633,7 +3608,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 203413,
+    "runs": 203744,
     "slug": "google/nano-banana-pro",
     "title": "Nano Banana Pro API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -3684,7 +3659,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 154053,
+    "runs": 154243,
     "slug": "google/nano-banana-2",
     "title": "Nano-Banana-2 Image Editing Tool"
    },
@@ -3712,7 +3687,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 543732,
+    "runs": 543852,
     "slug": "google/nano-banana",
     "title": "Nano Banana API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -3833,7 +3808,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 9861,
+    "runs": 9888,
     "slug": "google/nano-banana-2-1-advanced",
     "title": "Nano Banana 2.1 Advanced (Google)"
    },
@@ -3922,7 +3897,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 510,
+    "runs": 538,
     "slug": "tencent/hunyuan-flux-srpo",
     "title": "Hunyuan Flux SRPO"
    },
@@ -3957,7 +3932,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 18602,
+    "runs": 18618,
     "slug": "bytedance/seedream-v5-pro",
     "title": "Seedream V5 Pro by ByteDance (Image)"
    },
@@ -3980,7 +3955,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 355,
+    "runs": 254,
     "slug": "tencent/hunyuanworld-text-to-panorama",
     "title": "HunyuanWorld-1.0 Text to Panorama"
    },
@@ -4113,7 +4088,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 62921,
+    "runs": 63062,
     "slug": "google/nano-banana-2-1",
     "title": "Nano Banana 2.1 Image Generator (Google)"
    },
@@ -4147,7 +4122,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 4578,
+    "runs": 4590,
     "slug": "alibaba/qwen-image-3-0-pro",
     "title": "Alibaba Qwen Image 3.0 Pro"
    },
@@ -4171,7 +4146,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 5691,
+    "runs": 5704,
     "slug": "xai/grok-imagine-image",
     "title": "Grok Imagine Image by xAI"
    },
@@ -4197,7 +4172,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 38191,
+    "runs": 38193,
     "slug": "bytedance/seedream-v4-5",
     "title": "Seedream 4.5"
    },
@@ -4235,7 +4210,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 807,
+    "runs": 810,
     "slug": "black-forest-labs/flux-2-flex",
     "title": "FLUX.2 Flex"
    },
@@ -4273,7 +4248,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 7905,
+    "runs": 7952,
     "slug": "black-forest-labs/flux-2-pro",
     "title": "FLUX.2 Pro"
    },
@@ -4318,7 +4293,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 12757,
+    "runs": 13115,
     "slug": "bytedance/seedream-5-5-advanced",
     "title": "Seedream 5.5 Advanced (ByteDance)"
    },
@@ -4344,7 +4319,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 10066,
+    "runs": 10069,
     "slug": "wiro/flux-2-dev",
     "title": "FLUX.2 Dev"
    },
@@ -4418,7 +4393,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 208,
+    "runs": 131,
     "slug": "klingai/kling-image-v4-long",
     "title": "Kling Image V4 Long for Page Mockups"
    },
@@ -4482,7 +4457,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 912,
+    "runs": 1054,
     "slug": "klingai/kling-image-v4-advanced",
     "title": "Kling Image V4 Advanced (KlingAI)"
    },
@@ -4564,7 +4539,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 876,
+    "runs": 1028,
     "slug": "minimax/h3-image-advanced",
     "title": "H3 Image Advanced by MiniMax"
    },
@@ -4662,7 +4637,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 3915,
+    "runs": 3979,
     "slug": "openai/gpt-image-2-6-sunburst-custom",
     "title": "GPT Image 2.6 Sunburst Custom"
    },
@@ -4901,7 +4876,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 17924,
+    "runs": 17952,
     "slug": "openai/gpt-image-2-5-sunburst-custom",
     "title": "GPT Image 2.5 Sunburst (Custom)"
    },
@@ -5865,7 +5840,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 51372,
+    "runs": 51403,
     "slug": "openai/gpt-image-2-5-sunburst",
     "title": "GPT Image 2.5 Sunburst (OpenAI)"
    },
@@ -6829,7 +6804,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 40090,
+    "runs": 40394,
     "slug": "openai/gpt-image-2-5-flare",
     "title": "GPT Image 2.5 Flare Image Generator"
    },
@@ -6851,7 +6826,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 578,
+    "runs": 553,
     "slug": "microsoft/lens",
     "title": "Microsoft Lens Text-to-Image"
    },
@@ -6876,7 +6851,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 539,
+    "runs": 622,
     "slug": "zai-org/glm-image",
     "title": "GLM-Image"
    },
@@ -7030,7 +7005,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 367,
+    "runs": 420,
     "slug": "hidreamai/hidream-i1-fast",
     "title": "HiDreamAI Fast"
    },
@@ -7118,7 +7093,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 317,
+    "runs": 365,
     "slug": "hidreamai/hidream-i1-full",
     "title": "HiDreamAI Full"
    },
@@ -7206,7 +7181,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 672,
+    "runs": 704,
     "slug": "qwen/qwen-image",
     "title": "Qwen Image"
    },
@@ -7296,7 +7271,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 922,
+    "runs": 951,
     "slug": "black-forest-labs/flux-1-schnell",
     "title": "FLUX.1 Schnell"
    }
