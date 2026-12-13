@@ -42,7 +42,7 @@ The add-on adds a **Wiro AI** tab to the sidebar of the 3D Viewport. Describe an
 
 3. Search for **Wiro AI** in **Get Extensions** and click **Install**. New versions appear under **Check for Updates** in the same menu.
 
-**From a file:** download `wiro_ai-1.1.2.zip` from the [latest release](https://github.com/wiroai/Wiro-Blender/releases/latest) and drag it into Blender, or choose **Install from Disk** in the menu at the top right of **Get Extensions**.
+**From a file:** download `wiro_ai-1.1.3.zip` from the [latest release](https://github.com/wiroai/Wiro-Blender/releases/latest) and drag it into Blender, or choose **Install from Disk** in the menu at the top right of **Get Extensions**.
 
 The models run online, so **Allow Online Access** has to be on (**Edit > Preferences > System > Network**). The panel tells you when it is off.
 
@@ -176,13 +176,13 @@ blender --command extension build --source-dir wiro_ai --output-dir dist
 The smoke test installs the package and runs every panel through its real operator against a fake Wiro AI API, without network access:
 
 ```bash
-blender --command extension install-file -r user_default dist/wiro_ai-1.1.2.zip
+blender --command extension install-file -r user_default dist/wiro_ai-1.1.3.zip
 blender --background --factory-startup --python-exit-code 1 --python tests/blender/smoke_test.py -- tests/fixtures/cube.glb
 ```
 
 `tests/blender/live_test.py` makes real runs and is billed to the key's wallet, so it stays out of CI. CI runs lint and the unit tests on Python 3.11 and 3.13, and the manifest check, build and smoke test on Blender 4.2.23 and 5.3.0. `python scripts/update_catalog.py` refreshes `wiro_ai/data/catalog.json` from the public catalog.
 
-Pushing a tag such as `v1.1.2` runs the Release workflow: it builds the package with Blender, attaches it to the GitHub release and publishes the extension repository (`index.json` and an `index.html` page) on GitHub Pages.
+Pushing a tag such as `v1.1.3` runs the Release workflow: it builds the package with Blender, attaches it to the GitHub release and publishes the extension repository (`index.json` and an `index.html` page) on GitHub Pages.
 
 ## Pricing
 
@@ -192,12 +192,12 @@ Each run is billed to the Wiro AI wallet of the API key's project at the model's
 | --- | --- |
 | Trellis-2 | $0.25 at 512, $0.30 at 1024, $0.35 at 1536 |
 | Pixal3D | $0.30 at 1024, $0.42 at 1536 |
-| Hunyuan3D-2.1 | $0.90 with textures, $0.30 without |
-| HY-World 2.0 | by run time, a few cents for a few pictures |
+| Hunyuan3D-2.1 | $0.29 with textures, $0.15 without |
+| HY-World 2.0 | $0.02 |
 | Nano Banana 2.1 (reference picture, texture, texture edit) | $0.0336 at 1K |
-| Remove Background | by run time, about a tenth of a cent |
+| Remove Background | $0.01 |
 
-A Text to 3D run costs the picture plus the 3D model, for example $0.3342 for Nano Banana 2.1, Remove Background and Trellis-2 at 1024. The model pages on wiro.ai list the current prices.
+A Text to 3D run costs the picture plus the 3D model, for example $0.3436 for Nano Banana 2.1, Remove Background and Trellis-2 at 1024. The model pages on wiro.ai list the current prices.
 
 ## More from Wiro AI
 
