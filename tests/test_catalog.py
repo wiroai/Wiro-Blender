@@ -6,7 +6,7 @@ import pathlib
 import subprocess
 
 from tests.fakes import BUNDLED, FakeTransport, bundled_catalog
-from wiro_ai import api, catalog
+from wiro_ai import api, catalog, pricing
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
@@ -44,10 +44,12 @@ def test_summary_and_trim():
             "Trellis-2",
             dynamicprice='[{"inputs": {}, "price": 0.3, "priceMethod": "per-run"}]',
             approximatelycost="0",
+            discount="50",
             taskstat={"runcount": 7},
             readme="long readme",
         )
     )
+    assert row["discount"] == "50"
     assert row["slug"] == "microsoft/trellis-2" and row["runs"] == 7 and row["price_rows"][0]["price"] == 0.3
     assert catalog.summary_row({"title": "no slug"}) == {}
     trimmed = catalog.trim_tool(
@@ -96,12 +98,32 @@ def test_kept_prices_follow_the_lists(tmp_path):
         assert not each.has_schema("acme/painter"), "a list brings no settings"
 
 
+def test_a_discount_follows_the_lists(tmp_path):
+    cache = tmp_path / "catalog.json"
+    live = catalog.Catalog(str(BUNDLED), str(cache))
+    rows = [{"inputs": {}, "price": 0.4, "priceMethod": "per-run"}]
+
+    def listed(discount):
+        tools = [tool("openai", "gpt-image-2-6-flare", dynamicprice=rows, discount=discount)]
+        tools += [tool("acme", "painter", dynamicprice=rows, discount=discount)]
+        live.refresh(client(FakeTransport(tools={"image-editing": tools})), ["image-editing"])
+        return live, catalog.Catalog(str(BUNDLED), str(cache))
+
+    for each in listed("50"):
+        assert pricing.quote(each.schema("openai/gpt-image-2-6-flare"), {}).label == "$0.20"
+        assert each.price_label("openai/gpt-image-2-6-flare") == "$0.20 per run"
+        assert each.price_label("acme/painter") == "$0.20 per run", "a model with no kept settings"
+    for each in listed("0"):
+        assert pricing.quote(each.schema("openai/gpt-image-2-6-flare"), {}).label == "$0.40", "the discount ended"
+        assert each.price_label("openai/gpt-image-2-6-flare") == each.price_label("acme/painter") == "$0.40 per run"
+
+
 def test_a_cache_of_another_format_is_not_read(tmp_path):
     # A cache written before the price method ids were renamed has no format. Format 2 keeps
-    # the file limit under its misspelled name.
+    # the file limit under its misspelled name. Format 3 has old prices beside fresh lists.
     cache = tmp_path / "catalog.json"
     rows = [{"slug": "old/model", "price_rows": [{"inputs": {}, "price": 0.3, "priceMethod": "old-id"}]}]
-    for stamp in ({}, {"format": 2}):
+    for stamp in ({}, {"format": 2}, {"format": 3}):
         payload = {**stamp, "categories": {"3d-generation": rows}, "listed_at": {"3d-generation": 1e12}}
         cache.write_text(json.dumps(payload))
         live = catalog.Catalog(str(BUNDLED), str(cache))

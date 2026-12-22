@@ -148,6 +148,11 @@ def _first_number(params: dict, keys: tuple) -> float | None:
     return None
 
 
+def _scale(discount: Any) -> float:
+    """What is left of a price after a discount of this many percent."""
+    return 1.0 - min(_positive(discount) or 0.0, 100.0) / 100.0
+
+
 def _note(row: dict) -> str:
     return " ".join(str(row.get("note") or "").split())
 
@@ -219,9 +224,7 @@ def quote(schema: ModelSchema, params: dict | None = None, *, prompt_chars: int 
     image = schema.image_param() if pictures else None
     if image is not None:
         params[image.id] = (["picture"] * pictures)[: image.max_files]  # None: no cap
-    scale = 1.0
-    if schema.discount_percent:
-        scale = 1.0 - schema.discount_percent / 100.0
+    scale = _scale(schema.discount_percent)
     rows = [row for row in schema.price_rows if isinstance(row, dict)]
     if not rows:
         return _run_time(schema, scale)
@@ -255,10 +258,11 @@ def total(quotes: list) -> Quote:
 
 
 def summary_label(row: dict) -> str:
-    """A short price for a model list row, from its Tool/List record."""
+    """A short price for a model list row after its discount, from its Tool/List record."""
     rows = [r for r in row.get("price_rows") or [] if isinstance(r, dict)]
     flat = ("per-run", "per-output-file")
-    prices = sorted({float(r.get("price") or 0) for r in rows if r.get("priceMethod") in flat})
+    scale = _scale(row.get("discount"))
+    prices = sorted({float(r.get("price") or 0) * scale for r in rows if r.get("priceMethod") in flat})
     if prices:
         unit = "per run" if all(r.get("priceMethod") == "per-run" for r in rows) else "per output file"
         if len(prices) == 1:
@@ -273,4 +277,4 @@ def summary_label(row: dict) -> str:
         }
         return labels.get(method, "varies")
     estimate = _positive(row.get("estimated_cost"))
-    return f"about {format_usd(estimate)}" if estimate else "by run time"
+    return f"about {format_usd(estimate * scale)}" if estimate else "by run time"

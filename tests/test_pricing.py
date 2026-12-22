@@ -189,6 +189,9 @@ def test_summary_label():
     assert pricing.summary_label({"price_rows": two}) == "from $0.30 per run"
     files = [{"price": 0.067, "priceMethod": "per-output-file"}]
     assert pricing.summary_label({"price_rows": files}) == "$0.067 per output file"
+    assert pricing.summary_label({"price_rows": two, "discount": "50"}) == "from $0.15 per run"
+    assert pricing.summary_label({"price_rows": two, "discount": 100}) == "Free"
+    assert pricing.summary_label({"price_rows": two, "discount": None}) == "from $0.30 per run"
     assert pricing.summary_label({"price_rows": [], "estimated_cost": 0.0012}) == "about $0.0012"
     tokens = [{"price": 0.00001, "priceMethod": "per-total-token"}]
     assert pricing.summary_label({"price_rows": tokens}) == "per input and output token"
