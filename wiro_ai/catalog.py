@@ -377,6 +377,12 @@ class Catalog:
         with self._lock:
             self._lists[category] = rows
             self._listed_at[category] = time.time()
+            for row in rows:
+                # A model's settings are read once and kept. Their prices follow the lists.
+                kept = self._tools.get(row["slug"])
+                if kept is not None and row["price_rows"]:
+                    self._tools[row["slug"]] = kept = {**kept, "dynamicprice": row["price_rows"]}
+                    self._parsed[row["slug"]] = schema.parse_tool(kept)
             self.version += 1
 
     def store_tool(self, tool: dict) -> schema.ModelSchema:

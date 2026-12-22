@@ -19,6 +19,7 @@ import os
 import struct
 import sys
 import tempfile
+import types
 import zlib
 
 import bpy
@@ -123,8 +124,30 @@ ACME = {
             ]
         }
     ],
-    "dynamicprice": [{"inputs": {}, "price": 0.01, "priceMethod": "per-run"}],
+    "dynamicprice": [{"inputs": {}, "price": 0.01, "priceMethod": "per-output-file", "priceInput": 0.005}],
 }
+
+
+class PriceLayout:
+    """Takes the place of a panel's layout and keeps the price the panel draws."""
+
+    price = ""
+
+    def label(self, text="", **_options):
+        if text.startswith("Price per run: "):
+            self.price = text.removeprefix("Price per run: ").split("   ")[0]
+
+    def panel(self, *_args, **_options):
+        return self, self
+
+    def __getattr__(self, _name):
+        return lambda *_args, **_options: self
+
+
+def shown_price(panel) -> str:
+    layout = PriceLayout()
+    panel.draw(types.SimpleNamespace(layout=layout), bpy.context)
+    return layout.price
 
 
 def expect_error(call, words: str) -> None:
@@ -145,6 +168,7 @@ def main() -> None:
     forms = importlib.import_module(f"{MODULE}.forms")
     preferences = importlib.import_module(f"{MODULE}.preferences")
     runtime = importlib.import_module(f"{MODULE}.runtime")
+    ui = importlib.import_module(f"{MODULE}.ui")
     version = importlib.import_module(f"{MODULE}.version")
     panels = ("main", "generate_3d", "import_options", "texture", "run", "queue", "history")
     for name in panels:
@@ -281,6 +305,29 @@ def main() -> None:
     assert bpy.data.texts.get("Wiro llm-image answer") is not None
     assert any(obj.name.startswith("Wiro llm-image") for obj in bpy.data.objects), "image added as a plane"
     print("run any model OK")
+
+    # The price above each button counts the input images the run will send, before any upload.
+    assert shown_price(ui.WIRO_AI_PT_run) == "$0.01"
+    saved.files.add().path = settings.images[0].path
+    assert shown_price(ui.WIRO_AI_PT_run) == "$0.015"
+    each = [{"inputs": {}, "price": 0.03, "priceMethod": "per-output-file", "priceInput": 0.01}]
+    for category, form in (
+        ("3d-generation", settings.mesh_form),
+        ("image-editing", settings.texture_edit_form),
+        ("background-removal", settings.cutout_form),
+    ):
+        owner, project = form.slug.split("/")
+        listed = {"cleanslugowner": owner, "cleanslugproject": project, "dynamicprice": each}
+        runtime.catalog.store_list(category, [listed])
+    assert shown_price(ui.WIRO_AI_PT_texture) == "$0.04", "Edit Texture sends the object's texture"
+    assert shown_price(ui.WIRO_AI_PT_generate_3d) == "$0.06", "three pictures"
+    settings.use_cutout = True
+    assert shown_price(ui.WIRO_AI_PT_generate_3d) == "$0.10", "and the first one goes to the cutout"
+    settings.mode = "TEXT"
+    assert settings.reference_form.slug == settings.texture_edit_form.slug  # so it has the same price
+    assert shown_price(ui.WIRO_AI_PT_generate_3d) == "$0.11", "reference, cutout and one picture for the 3D model"
+    settings.use_cutout, settings.mode = False, "IMAGE"
+    print("prices with input images OK")
 
     # Refresh: model lists and balance.
     version_before = runtime.catalog.version

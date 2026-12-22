@@ -77,6 +77,25 @@ def test_refresh_store_and_cache(tmp_path):
     assert "meshy/meshy-6" in [row["slug"] for row in reloaded.models("3d-generation")]
 
 
+def test_kept_prices_follow_the_lists(tmp_path):
+    # The settings of these models ship with the add-on and are not read again.
+    cache = tmp_path / "catalog.json"
+    live = catalog.Catalog(str(BUNDLED), str(cache))
+    flare, nano = live.schema("openai/gpt-image-2-6-flare"), live.schema("google/nano-banana-2-1")
+    rows = [{"inputs": {}, "price": 9.5, "priceMethod": "per-output-file", "priceInput": 0.25}]
+    listed = [
+        tool("openai", "gpt-image-2-6-flare", dynamicprice=rows),
+        tool("google", "nano-banana-2-1"),
+        tool("acme", "painter", dynamicprice=rows),
+    ]
+    live.refresh(client(FakeTransport(tools={"image-editing": listed})), ["image-editing"])
+    for each in (live, catalog.Catalog(str(BUNDLED), str(cache))):
+        after = each.schema("openai/gpt-image-2-6-flare")
+        assert after.price_rows == rows and after.params == flare.params
+        assert each.schema("google/nano-banana-2-1").price_rows == nano.price_rows, "a list row without prices"
+        assert not each.has_schema("acme/painter"), "a list brings no settings"
+
+
 def test_a_cache_of_another_format_is_not_read(tmp_path):
     # A cache written before the price method ids were renamed has no format. Format 2 keeps
     # the file limit under its misspelled name.
