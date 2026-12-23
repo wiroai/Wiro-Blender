@@ -31,7 +31,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 759,
+    "runs": 750,
     "slug": "tencentarc/pixal3d",
     "title": "Pixal3D Image-to-3D GLB Generator"
    },
@@ -73,7 +73,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 2327,
+    "runs": 2328,
     "slug": "microsoft/trellis-2",
     "title": "Trellis-2 3D Mesh Generator"
    },
@@ -106,7 +106,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 948,
+    "runs": 953,
     "slug": "tencent/hunyuan3d-2-1",
     "title": "Hunyuan3D-2.1 3D Model Generator"
    },
@@ -128,7 +128,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 405,
+    "runs": 390,
     "slug": "facebook/sam-3d-body",
     "title": "SAM 3D Body: Photo to 3D Human Mesh"
    },
@@ -159,7 +159,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 312,
+    "runs": 327,
     "slug": "speridlabs/idol",
     "title": "Idol: Image to 3D Gaussian Splat"
    },
@@ -181,7 +181,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 403,
+    "runs": 332,
     "slug": "tencent/hy-world-2-0-world-reconstruction",
     "title": "HY-World 2.0 World Reconstruction"
    }
@@ -235,7 +235,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 2750,
+    "runs": 2755,
     "slug": "zhengpeng7/birefnet",
     "title": "Image Background Remover"
    },
@@ -262,7 +262,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 111492,
+    "runs": 111500,
     "slug": "wiro/remove-background",
     "title": "Remove Background AI Tool"
    },
@@ -287,7 +287,7 @@
       "priceMethod": "per-input-video-second"
      }
     ],
-    "runs": 279,
+    "runs": 183,
     "slug": "pramallc/ben3-video",
     "title": "BEN3 Video Background Removal"
    },
@@ -311,7 +311,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 704,
+    "runs": 794,
     "slug": "pramallc/ben3",
     "title": "BEN3 Image Background Removal"
    },
@@ -383,7 +383,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 208030,
+    "runs": 208226,
     "slug": "google/nano-banana-pro",
     "title": "Nano Banana Pro API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -435,7 +435,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 156809,
+    "runs": 156943,
     "slug": "google/nano-banana-2",
     "title": "Nano-Banana-2 Image Editing Tool"
    },
@@ -464,7 +464,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 546127,
+    "runs": 546136,
     "slug": "google/nano-banana",
     "title": "Nano Banana API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -587,7 +587,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 11013,
+    "runs": 11023,
     "slug": "google/nano-banana-2-1-advanced",
     "title": "Nano Banana 2.1 Advanced (Google)"
    },
@@ -767,7 +767,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 20010,
+    "runs": 20106,
     "slug": "bytedance/seedream-v5-pro",
     "title": "Seedream V5 Pro by ByteDance (Image)"
    },
@@ -812,7 +812,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 70124,
+    "runs": 70462,
     "slug": "google/nano-banana-2-1",
     "title": "Nano Banana 2.1 Image Generator (Google)"
    },
@@ -872,7 +872,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 6017,
+    "runs": 6024,
     "slug": "xai/grok-imagine-image",
     "title": "Grok Imagine Image by xAI"
    },
@@ -899,7 +899,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 38898,
+    "runs": 38905,
     "slug": "bytedance/seedream-v4-5",
     "title": "Seedream 4.5"
    },
@@ -1001,7 +1001,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 271,
+    "runs": 291,
     "slug": "wiro/store-image-generator",
     "title": "Store Image Generator for App Listings"
    },
@@ -1098,7 +1098,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 27186,
+    "runs": 27915,
     "slug": "google/nano-banana-3",
     "title": "Nano Banana 3 (Google)"
    },
@@ -1144,7 +1144,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 18809,
+    "runs": 19049,
     "slug": "bytedance/seedream-5-5-advanced",
     "title": "Seedream 5.5 Advanced (ByteDance)"
    },
@@ -1173,7 +1173,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 4954,
+    "runs": 4955,
     "slug": "wiro/shopify-template",
     "title": "Shopify Template Generator"
    },
@@ -1220,7 +1220,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 29560,
+    "runs": 29654,
     "slug": "wiro/virtual-try-on-v2",
     "title": "Virtual Try-On V2"
    },
@@ -1274,7 +1274,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 843,
+    "runs": 856,
     "slug": "pruna/p-image-edit",
     "title": "Pruna P-Image Edit Image-to-Image API, Pricing and Docs"
    },
@@ -1417,7 +1417,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 5388,
+    "runs": 5432,
     "slug": "openai/gpt-image-2-6-sunburst-custom",
     "title": "GPT Image 2.6 Sunburst Custom"
    },
@@ -1574,7 +1574,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 3320,
+    "runs": 3334,
     "slug": "qwen/qwen-image-2-1",
     "title": "Qwen Image 2.1"
    },
@@ -1658,7 +1658,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 18822,
+    "runs": 18824,
     "slug": "openai/gpt-image-2-5-sunburst-custom",
     "title": "GPT Image 2.5 Sunburst (Custom)"
    },
@@ -1684,6 +1684,7 @@
        "resolution": "1k"
       },
       "price": 0.006,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1693,6 +1694,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1702,6 +1704,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1711,6 +1714,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1720,6 +1724,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1729,6 +1734,7 @@
        "resolution": "1k"
       },
       "price": 0.003,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1738,6 +1744,7 @@
        "resolution": "1k"
       },
       "price": 0.003,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1747,6 +1754,7 @@
        "resolution": "1k"
       },
       "price": 0.013,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1756,6 +1764,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1765,6 +1774,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1774,6 +1784,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1783,6 +1794,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1792,6 +1804,7 @@
        "resolution": "1k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1801,6 +1814,7 @@
        "resolution": "1k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1810,6 +1824,7 @@
        "resolution": "1k"
       },
       "price": 0.053,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1819,6 +1834,7 @@
        "resolution": "1k"
       },
       "price": 0.041,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1828,6 +1844,7 @@
        "resolution": "1k"
       },
       "price": 0.041,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1837,6 +1854,7 @@
        "resolution": "1k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1846,6 +1864,7 @@
        "resolution": "1k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1855,6 +1874,7 @@
        "resolution": "1k"
       },
       "price": 0.028,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1864,6 +1884,7 @@
        "resolution": "1k"
       },
       "price": 0.028,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1873,6 +1894,7 @@
        "resolution": "1k"
       },
       "price": 0.094,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1882,6 +1904,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1891,6 +1914,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1900,6 +1924,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1909,6 +1934,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1918,6 +1944,7 @@
        "resolution": "1k"
       },
       "price": 0.05,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1927,6 +1954,7 @@
        "resolution": "1k"
       },
       "price": 0.05,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1936,6 +1964,7 @@
        "resolution": "1k"
       },
       "price": 0.211,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1945,6 +1974,7 @@
        "resolution": "1k"
       },
       "price": 0.165,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1954,6 +1984,7 @@
        "resolution": "1k"
       },
       "price": 0.165,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1963,6 +1994,7 @@
        "resolution": "1k"
       },
       "price": 0.167,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1972,6 +2004,7 @@
        "resolution": "1k"
       },
       "price": 0.167,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1981,6 +2014,7 @@
        "resolution": "1k"
       },
       "price": 0.114,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1990,6 +2024,7 @@
        "resolution": "1k"
       },
       "price": 0.114,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -1999,6 +2034,7 @@
        "resolution": "2k"
       },
       "price": 0.012,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2008,6 +2044,7 @@
        "resolution": "2k"
       },
       "price": 0.008,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2017,6 +2054,7 @@
        "resolution": "2k"
       },
       "price": 0.008,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2026,6 +2064,7 @@
        "resolution": "2k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2035,6 +2074,7 @@
        "resolution": "2k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2044,6 +2084,7 @@
        "resolution": "2k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2053,6 +2094,7 @@
        "resolution": "2k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2062,6 +2104,7 @@
        "resolution": "2k"
       },
       "price": 0.027,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2071,6 +2114,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2080,6 +2124,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2089,6 +2134,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2098,6 +2144,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2107,6 +2154,7 @@
        "resolution": "2k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2116,6 +2164,7 @@
        "resolution": "2k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2125,6 +2174,7 @@
        "resolution": "2k"
       },
       "price": 0.107,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2134,6 +2184,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2143,6 +2194,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2152,6 +2204,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2161,6 +2214,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2170,6 +2224,7 @@
        "resolution": "2k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2179,6 +2234,7 @@
        "resolution": "2k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2188,6 +2244,7 @@
        "resolution": "2k"
       },
       "price": 0.19,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2197,6 +2254,7 @@
        "resolution": "2k"
       },
       "price": 0.121,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2206,6 +2264,7 @@
        "resolution": "2k"
       },
       "price": 0.121,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2215,6 +2274,7 @@
        "resolution": "2k"
       },
       "price": 0.119,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2224,6 +2284,7 @@
        "resolution": "2k"
       },
       "price": 0.119,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2233,6 +2294,7 @@
        "resolution": "2k"
       },
       "price": 0.075,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2242,6 +2304,7 @@
        "resolution": "2k"
       },
       "price": 0.075,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2251,6 +2314,7 @@
        "resolution": "2k"
       },
       "price": 0.428,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2260,6 +2324,7 @@
        "resolution": "2k"
       },
       "price": 0.269,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2269,6 +2334,7 @@
        "resolution": "2k"
       },
       "price": 0.269,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2278,6 +2344,7 @@
        "resolution": "2k"
       },
       "price": 0.267,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2287,6 +2354,7 @@
        "resolution": "2k"
       },
       "price": 0.267,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2296,6 +2364,7 @@
        "resolution": "2k"
       },
       "price": 0.17,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2305,6 +2374,7 @@
        "resolution": "2k"
       },
       "price": 0.17,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2314,6 +2384,7 @@
        "resolution": "4k"
       },
       "price": 0.02,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2323,6 +2394,7 @@
        "resolution": "4k"
       },
       "price": 0.013,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2332,6 +2404,7 @@
        "resolution": "4k"
       },
       "price": 0.013,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2341,6 +2414,7 @@
        "resolution": "4k"
       },
       "price": 0.014,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2350,6 +2424,7 @@
        "resolution": "4k"
       },
       "price": 0.014,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2359,6 +2434,7 @@
        "resolution": "4k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2368,6 +2444,7 @@
        "resolution": "4k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2377,6 +2454,7 @@
        "resolution": "4k"
       },
       "price": 0.044,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2386,6 +2464,7 @@
        "resolution": "4k"
       },
       "price": 0.029,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2395,6 +2474,7 @@
        "resolution": "4k"
       },
       "price": 0.029,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2404,6 +2484,7 @@
        "resolution": "4k"
       },
       "price": 0.031,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2413,6 +2494,7 @@
        "resolution": "4k"
       },
       "price": 0.031,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2422,6 +2504,7 @@
        "resolution": "4k"
       },
       "price": 0.026,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2431,6 +2514,7 @@
        "resolution": "4k"
       },
       "price": 0.026,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2440,6 +2524,7 @@
        "resolution": "4k"
       },
       "price": 0.178,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2449,6 +2534,7 @@
        "resolution": "4k"
       },
       "price": 0.115,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2458,6 +2544,7 @@
        "resolution": "4k"
       },
       "price": 0.115,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2467,6 +2554,7 @@
        "resolution": "4k"
       },
       "price": 0.125,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2476,6 +2564,7 @@
        "resolution": "4k"
       },
       "price": 0.125,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2485,6 +2574,7 @@
        "resolution": "4k"
       },
       "price": 0.1,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2494,6 +2584,7 @@
        "resolution": "4k"
       },
       "price": 0.1,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2503,6 +2594,7 @@
        "resolution": "4k"
       },
       "price": 0.316,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2512,6 +2604,7 @@
        "resolution": "4k"
       },
       "price": 0.206,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2521,6 +2614,7 @@
        "resolution": "4k"
       },
       "price": 0.206,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2530,6 +2624,7 @@
        "resolution": "4k"
       },
       "price": 0.223,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2539,6 +2634,7 @@
        "resolution": "4k"
       },
       "price": 0.223,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2548,6 +2644,7 @@
        "resolution": "4k"
       },
       "price": 0.178,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2557,6 +2654,7 @@
        "resolution": "4k"
       },
       "price": 0.178,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2566,6 +2664,7 @@
        "resolution": "4k"
       },
       "price": 0.712,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2575,6 +2674,7 @@
        "resolution": "4k"
       },
       "price": 0.459,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2584,6 +2684,7 @@
        "resolution": "4k"
       },
       "price": 0.459,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2593,6 +2694,7 @@
        "resolution": "4k"
       },
       "price": 0.502,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2602,6 +2704,7 @@
        "resolution": "4k"
       },
       "price": 0.502,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2611,6 +2714,7 @@
        "resolution": "4k"
       },
       "price": 0.4,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2620,10 +2724,11 @@
        "resolution": "4k"
       },
       "price": 0.4,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 58203,
+    "runs": 58913,
     "slug": "openai/gpt-image-2-5-sunburst",
     "title": "GPT Image 2.5 Sunburst (OpenAI)"
    },
@@ -2649,6 +2754,7 @@
        "resolution": "1k"
       },
       "price": 0.006,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2658,6 +2764,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2667,6 +2774,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2676,6 +2784,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2685,6 +2794,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2694,6 +2804,7 @@
        "resolution": "1k"
       },
       "price": 0.003,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2703,6 +2814,7 @@
        "resolution": "1k"
       },
       "price": 0.003,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2712,6 +2824,7 @@
        "resolution": "1k"
       },
       "price": 0.013,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2721,6 +2834,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2730,6 +2844,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2739,6 +2854,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2748,6 +2864,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2757,6 +2874,7 @@
        "resolution": "1k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2766,6 +2884,7 @@
        "resolution": "1k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2775,6 +2894,7 @@
        "resolution": "1k"
       },
       "price": 0.053,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2784,6 +2904,7 @@
        "resolution": "1k"
       },
       "price": 0.041,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2793,6 +2914,7 @@
        "resolution": "1k"
       },
       "price": 0.041,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2802,6 +2924,7 @@
        "resolution": "1k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2811,6 +2934,7 @@
        "resolution": "1k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2820,6 +2944,7 @@
        "resolution": "1k"
       },
       "price": 0.028,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2829,6 +2954,7 @@
        "resolution": "1k"
       },
       "price": 0.028,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2838,6 +2964,7 @@
        "resolution": "1k"
       },
       "price": 0.094,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2847,6 +2974,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2856,6 +2984,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2865,6 +2994,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2874,6 +3004,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2883,6 +3014,7 @@
        "resolution": "1k"
       },
       "price": 0.05,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2892,6 +3024,7 @@
        "resolution": "1k"
       },
       "price": 0.05,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2901,6 +3034,7 @@
        "resolution": "1k"
       },
       "price": 0.211,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2910,6 +3044,7 @@
        "resolution": "1k"
       },
       "price": 0.165,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2919,6 +3054,7 @@
        "resolution": "1k"
       },
       "price": 0.165,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2928,6 +3064,7 @@
        "resolution": "1k"
       },
       "price": 0.167,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2937,6 +3074,7 @@
        "resolution": "1k"
       },
       "price": 0.167,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2946,6 +3084,7 @@
        "resolution": "1k"
       },
       "price": 0.114,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2955,6 +3094,7 @@
        "resolution": "1k"
       },
       "price": 0.114,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2964,6 +3104,7 @@
        "resolution": "2k"
       },
       "price": 0.012,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2973,6 +3114,7 @@
        "resolution": "2k"
       },
       "price": 0.008,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2982,6 +3124,7 @@
        "resolution": "2k"
       },
       "price": 0.008,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -2991,6 +3134,7 @@
        "resolution": "2k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3000,6 +3144,7 @@
        "resolution": "2k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3009,6 +3154,7 @@
        "resolution": "2k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3018,6 +3164,7 @@
        "resolution": "2k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3027,6 +3174,7 @@
        "resolution": "2k"
       },
       "price": 0.027,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3036,6 +3184,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3045,6 +3194,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3054,6 +3204,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3063,6 +3214,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3072,6 +3224,7 @@
        "resolution": "2k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3081,6 +3234,7 @@
        "resolution": "2k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3090,6 +3244,7 @@
        "resolution": "2k"
       },
       "price": 0.107,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3099,6 +3254,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3108,6 +3264,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3117,6 +3274,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3126,6 +3284,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3135,6 +3294,7 @@
        "resolution": "2k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3144,6 +3304,7 @@
        "resolution": "2k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3153,6 +3314,7 @@
        "resolution": "2k"
       },
       "price": 0.19,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3162,6 +3324,7 @@
        "resolution": "2k"
       },
       "price": 0.121,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3171,6 +3334,7 @@
        "resolution": "2k"
       },
       "price": 0.121,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3180,6 +3344,7 @@
        "resolution": "2k"
       },
       "price": 0.119,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3189,6 +3354,7 @@
        "resolution": "2k"
       },
       "price": 0.119,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3198,6 +3364,7 @@
        "resolution": "2k"
       },
       "price": 0.075,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3207,6 +3374,7 @@
        "resolution": "2k"
       },
       "price": 0.075,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3216,6 +3384,7 @@
        "resolution": "2k"
       },
       "price": 0.428,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3225,6 +3394,7 @@
        "resolution": "2k"
       },
       "price": 0.269,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3234,6 +3404,7 @@
        "resolution": "2k"
       },
       "price": 0.269,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3243,6 +3414,7 @@
        "resolution": "2k"
       },
       "price": 0.267,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3252,6 +3424,7 @@
        "resolution": "2k"
       },
       "price": 0.267,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3261,6 +3434,7 @@
        "resolution": "2k"
       },
       "price": 0.17,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3270,6 +3444,7 @@
        "resolution": "2k"
       },
       "price": 0.17,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3279,6 +3454,7 @@
        "resolution": "4k"
       },
       "price": 0.02,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3288,6 +3464,7 @@
        "resolution": "4k"
       },
       "price": 0.013,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3297,6 +3474,7 @@
        "resolution": "4k"
       },
       "price": 0.013,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3306,6 +3484,7 @@
        "resolution": "4k"
       },
       "price": 0.014,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3315,6 +3494,7 @@
        "resolution": "4k"
       },
       "price": 0.014,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3324,6 +3504,7 @@
        "resolution": "4k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3333,6 +3514,7 @@
        "resolution": "4k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3342,6 +3524,7 @@
        "resolution": "4k"
       },
       "price": 0.044,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3351,6 +3534,7 @@
        "resolution": "4k"
       },
       "price": 0.029,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3360,6 +3544,7 @@
        "resolution": "4k"
       },
       "price": 0.029,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3369,6 +3554,7 @@
        "resolution": "4k"
       },
       "price": 0.031,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3378,6 +3564,7 @@
        "resolution": "4k"
       },
       "price": 0.031,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3387,6 +3574,7 @@
        "resolution": "4k"
       },
       "price": 0.026,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3396,6 +3584,7 @@
        "resolution": "4k"
       },
       "price": 0.026,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3405,6 +3594,7 @@
        "resolution": "4k"
       },
       "price": 0.178,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3414,6 +3604,7 @@
        "resolution": "4k"
       },
       "price": 0.115,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3423,6 +3614,7 @@
        "resolution": "4k"
       },
       "price": 0.115,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3432,6 +3624,7 @@
        "resolution": "4k"
       },
       "price": 0.125,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3441,6 +3634,7 @@
        "resolution": "4k"
       },
       "price": 0.125,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3450,6 +3644,7 @@
        "resolution": "4k"
       },
       "price": 0.1,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3459,6 +3654,7 @@
        "resolution": "4k"
       },
       "price": 0.1,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3468,6 +3664,7 @@
        "resolution": "4k"
       },
       "price": 0.316,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3477,6 +3674,7 @@
        "resolution": "4k"
       },
       "price": 0.206,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3486,6 +3684,7 @@
        "resolution": "4k"
       },
       "price": 0.206,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3495,6 +3694,7 @@
        "resolution": "4k"
       },
       "price": 0.223,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3504,6 +3704,7 @@
        "resolution": "4k"
       },
       "price": 0.223,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3513,6 +3714,7 @@
        "resolution": "4k"
       },
       "price": 0.178,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3522,6 +3724,7 @@
        "resolution": "4k"
       },
       "price": 0.178,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3531,6 +3734,7 @@
        "resolution": "4k"
       },
       "price": 0.712,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3540,6 +3744,7 @@
        "resolution": "4k"
       },
       "price": 0.459,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3549,6 +3754,7 @@
        "resolution": "4k"
       },
       "price": 0.459,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3558,6 +3764,7 @@
        "resolution": "4k"
       },
       "price": 0.502,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3567,6 +3774,7 @@
        "resolution": "4k"
       },
       "price": 0.502,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3576,6 +3784,7 @@
        "resolution": "4k"
       },
       "price": 0.4,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -3585,10 +3794,11 @@
        "resolution": "4k"
       },
       "price": 0.4,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 42935,
+    "runs": 43012,
     "slug": "openai/gpt-image-2-5-flare",
     "title": "GPT Image 2.5 Flare Image Generator"
    },
@@ -3614,7 +3824,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 738,
+    "runs": 631,
     "slug": "zai-org/glm-image",
     "title": "GLM-Image"
    },
@@ -3679,7 +3889,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 322,
+    "runs": 369,
     "slug": "meituan-longcat/longcat-image-edit",
     "title": "LongCat-Image-Edit"
    },
@@ -3703,7 +3913,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 388,
+    "runs": 386,
     "slug": "xiabs/dreamomni2",
     "title": "DreamOmni2"
    },
@@ -3728,7 +3938,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 282,
+    "runs": 213,
     "slug": "tencent/hunyuanworld-image-to-panorama",
     "title": "HunyuanWorld-1.0 Image to Panorama"
    },
@@ -3778,7 +3988,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 572,
+    "runs": 508,
     "slug": "wiro/restore-image",
     "title": "Restore Image"
    },
@@ -3803,7 +4013,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 464,
+    "runs": 451,
     "slug": "wiro/professional-headshot",
     "title": "Professional Headshot"
    }
@@ -3850,7 +4060,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 208030,
+    "runs": 208226,
     "slug": "google/nano-banana-pro",
     "title": "Nano Banana Pro API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -3902,7 +4112,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 156809,
+    "runs": 156943,
     "slug": "google/nano-banana-2",
     "title": "Nano-Banana-2 Image Editing Tool"
    },
@@ -3931,7 +4141,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 546127,
+    "runs": 546136,
     "slug": "google/nano-banana",
     "title": "Nano Banana API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -4054,7 +4264,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 11013,
+    "runs": 11023,
     "slug": "google/nano-banana-2-1-advanced",
     "title": "Nano Banana 2.1 Advanced (Google)"
    },
@@ -4234,7 +4444,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 20010,
+    "runs": 20106,
     "slug": "bytedance/seedream-v5-pro",
     "title": "Seedream V5 Pro by ByteDance (Image)"
    },
@@ -4324,7 +4534,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 569,
+    "runs": 512,
     "slug": "tencent/hunyuan-flux-srpo",
     "title": "Hunyuan Flux SRPO"
    },
@@ -4348,7 +4558,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 253,
+    "runs": 235,
     "slug": "tencent/hunyuanworld-text-to-panorama",
     "title": "HunyuanWorld-1.0 Text to Panorama"
    },
@@ -4483,7 +4693,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 70124,
+    "runs": 70462,
     "slug": "google/nano-banana-2-1",
     "title": "Nano Banana 2.1 Image Generator (Google)"
    },
@@ -4543,7 +4753,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 6017,
+    "runs": 6024,
     "slug": "xai/grok-imagine-image",
     "title": "Grok Imagine Image by xAI"
    },
@@ -4570,7 +4780,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 38898,
+    "runs": 38905,
     "slug": "bytedance/seedream-v4-5",
     "title": "Seedream 4.5"
    },
@@ -4700,7 +4910,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 27186,
+    "runs": 27915,
     "slug": "google/nano-banana-3",
     "title": "Nano Banana 3 (Google)"
    },
@@ -4765,7 +4975,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 923,
+    "runs": 927,
     "slug": "klingai/kling-image-v4-advanced",
     "title": "Kling Image V4 Advanced (KlingAI)"
    },
@@ -4811,7 +5021,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 18809,
+    "runs": 19049,
     "slug": "bytedance/seedream-5-5-advanced",
     "title": "Seedream 5.5 Advanced (ByteDance)"
    },
@@ -4913,7 +5123,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 214,
+    "runs": 263,
     "slug": "klingai/kling-image-v4-long",
     "title": "Kling Image V4 Long for Page Mockups"
    },
@@ -5095,7 +5305,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 5388,
+    "runs": 5432,
     "slug": "openai/gpt-image-2-6-sunburst-custom",
     "title": "GPT Image 2.6 Sunburst Custom"
    },
@@ -5252,7 +5462,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 3320,
+    "runs": 3334,
     "slug": "qwen/qwen-image-2-1",
     "title": "Qwen Image 2.1"
    },
@@ -5336,7 +5546,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 18822,
+    "runs": 18824,
     "slug": "openai/gpt-image-2-5-sunburst-custom",
     "title": "GPT Image 2.5 Sunburst (Custom)"
    },
@@ -5362,6 +5572,7 @@
        "resolution": "1k"
       },
       "price": 0.006,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5371,6 +5582,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5380,6 +5592,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5389,6 +5602,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5398,6 +5612,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5407,6 +5622,7 @@
        "resolution": "1k"
       },
       "price": 0.003,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5416,6 +5632,7 @@
        "resolution": "1k"
       },
       "price": 0.003,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5425,6 +5642,7 @@
        "resolution": "1k"
       },
       "price": 0.013,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5434,6 +5652,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5443,6 +5662,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5452,6 +5672,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5461,6 +5682,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5470,6 +5692,7 @@
        "resolution": "1k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5479,6 +5702,7 @@
        "resolution": "1k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5488,6 +5712,7 @@
        "resolution": "1k"
       },
       "price": 0.053,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5497,6 +5722,7 @@
        "resolution": "1k"
       },
       "price": 0.041,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5506,6 +5732,7 @@
        "resolution": "1k"
       },
       "price": 0.041,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5515,6 +5742,7 @@
        "resolution": "1k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5524,6 +5752,7 @@
        "resolution": "1k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5533,6 +5762,7 @@
        "resolution": "1k"
       },
       "price": 0.028,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5542,6 +5772,7 @@
        "resolution": "1k"
       },
       "price": 0.028,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5551,6 +5782,7 @@
        "resolution": "1k"
       },
       "price": 0.094,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5560,6 +5792,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5569,6 +5802,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5578,6 +5812,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5587,6 +5822,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5596,6 +5832,7 @@
        "resolution": "1k"
       },
       "price": 0.05,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5605,6 +5842,7 @@
        "resolution": "1k"
       },
       "price": 0.05,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5614,6 +5852,7 @@
        "resolution": "1k"
       },
       "price": 0.211,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5623,6 +5862,7 @@
        "resolution": "1k"
       },
       "price": 0.165,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5632,6 +5872,7 @@
        "resolution": "1k"
       },
       "price": 0.165,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5641,6 +5882,7 @@
        "resolution": "1k"
       },
       "price": 0.167,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5650,6 +5892,7 @@
        "resolution": "1k"
       },
       "price": 0.167,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5659,6 +5902,7 @@
        "resolution": "1k"
       },
       "price": 0.114,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5668,6 +5912,7 @@
        "resolution": "1k"
       },
       "price": 0.114,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5677,6 +5922,7 @@
        "resolution": "2k"
       },
       "price": 0.012,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5686,6 +5932,7 @@
        "resolution": "2k"
       },
       "price": 0.008,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5695,6 +5942,7 @@
        "resolution": "2k"
       },
       "price": 0.008,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5704,6 +5952,7 @@
        "resolution": "2k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5713,6 +5962,7 @@
        "resolution": "2k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5722,6 +5972,7 @@
        "resolution": "2k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5731,6 +5982,7 @@
        "resolution": "2k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5740,6 +5992,7 @@
        "resolution": "2k"
       },
       "price": 0.027,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5749,6 +6002,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5758,6 +6012,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5767,6 +6022,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5776,6 +6032,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5785,6 +6042,7 @@
        "resolution": "2k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5794,6 +6052,7 @@
        "resolution": "2k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5803,6 +6062,7 @@
        "resolution": "2k"
       },
       "price": 0.107,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5812,6 +6072,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5821,6 +6082,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5830,6 +6092,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5839,6 +6102,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5848,6 +6112,7 @@
        "resolution": "2k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5857,6 +6122,7 @@
        "resolution": "2k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5866,6 +6132,7 @@
        "resolution": "2k"
       },
       "price": 0.19,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5875,6 +6142,7 @@
        "resolution": "2k"
       },
       "price": 0.121,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5884,6 +6152,7 @@
        "resolution": "2k"
       },
       "price": 0.121,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5893,6 +6162,7 @@
        "resolution": "2k"
       },
       "price": 0.119,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5902,6 +6172,7 @@
        "resolution": "2k"
       },
       "price": 0.119,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5911,6 +6182,7 @@
        "resolution": "2k"
       },
       "price": 0.075,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5920,6 +6192,7 @@
        "resolution": "2k"
       },
       "price": 0.075,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5929,6 +6202,7 @@
        "resolution": "2k"
       },
       "price": 0.428,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5938,6 +6212,7 @@
        "resolution": "2k"
       },
       "price": 0.269,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5947,6 +6222,7 @@
        "resolution": "2k"
       },
       "price": 0.269,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5956,6 +6232,7 @@
        "resolution": "2k"
       },
       "price": 0.267,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5965,6 +6242,7 @@
        "resolution": "2k"
       },
       "price": 0.267,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5974,6 +6252,7 @@
        "resolution": "2k"
       },
       "price": 0.17,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5983,6 +6262,7 @@
        "resolution": "2k"
       },
       "price": 0.17,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -5992,6 +6272,7 @@
        "resolution": "4k"
       },
       "price": 0.02,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6001,6 +6282,7 @@
        "resolution": "4k"
       },
       "price": 0.013,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6010,6 +6292,7 @@
        "resolution": "4k"
       },
       "price": 0.013,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6019,6 +6302,7 @@
        "resolution": "4k"
       },
       "price": 0.014,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6028,6 +6312,7 @@
        "resolution": "4k"
       },
       "price": 0.014,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6037,6 +6322,7 @@
        "resolution": "4k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6046,6 +6332,7 @@
        "resolution": "4k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6055,6 +6342,7 @@
        "resolution": "4k"
       },
       "price": 0.044,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6064,6 +6352,7 @@
        "resolution": "4k"
       },
       "price": 0.029,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6073,6 +6362,7 @@
        "resolution": "4k"
       },
       "price": 0.029,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6082,6 +6372,7 @@
        "resolution": "4k"
       },
       "price": 0.031,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6091,6 +6382,7 @@
        "resolution": "4k"
       },
       "price": 0.031,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6100,6 +6392,7 @@
        "resolution": "4k"
       },
       "price": 0.026,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6109,6 +6402,7 @@
        "resolution": "4k"
       },
       "price": 0.026,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6118,6 +6412,7 @@
        "resolution": "4k"
       },
       "price": 0.178,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6127,6 +6422,7 @@
        "resolution": "4k"
       },
       "price": 0.115,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6136,6 +6432,7 @@
        "resolution": "4k"
       },
       "price": 0.115,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6145,6 +6442,7 @@
        "resolution": "4k"
       },
       "price": 0.125,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6154,6 +6452,7 @@
        "resolution": "4k"
       },
       "price": 0.125,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6163,6 +6462,7 @@
        "resolution": "4k"
       },
       "price": 0.1,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6172,6 +6472,7 @@
        "resolution": "4k"
       },
       "price": 0.1,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6181,6 +6482,7 @@
        "resolution": "4k"
       },
       "price": 0.316,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6190,6 +6492,7 @@
        "resolution": "4k"
       },
       "price": 0.206,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6199,6 +6502,7 @@
        "resolution": "4k"
       },
       "price": 0.206,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6208,6 +6512,7 @@
        "resolution": "4k"
       },
       "price": 0.223,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6217,6 +6522,7 @@
        "resolution": "4k"
       },
       "price": 0.223,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6226,6 +6532,7 @@
        "resolution": "4k"
       },
       "price": 0.178,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6235,6 +6542,7 @@
        "resolution": "4k"
       },
       "price": 0.178,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6244,6 +6552,7 @@
        "resolution": "4k"
       },
       "price": 0.712,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6253,6 +6562,7 @@
        "resolution": "4k"
       },
       "price": 0.459,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6262,6 +6572,7 @@
        "resolution": "4k"
       },
       "price": 0.459,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6271,6 +6582,7 @@
        "resolution": "4k"
       },
       "price": 0.502,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6280,6 +6592,7 @@
        "resolution": "4k"
       },
       "price": 0.502,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6289,6 +6602,7 @@
        "resolution": "4k"
       },
       "price": 0.4,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6298,10 +6612,11 @@
        "resolution": "4k"
       },
       "price": 0.4,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 58203,
+    "runs": 58913,
     "slug": "openai/gpt-image-2-5-sunburst",
     "title": "GPT Image 2.5 Sunburst (OpenAI)"
    },
@@ -6327,6 +6642,7 @@
        "resolution": "1k"
       },
       "price": 0.006,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6336,6 +6652,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6345,6 +6662,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6354,6 +6672,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6363,6 +6682,7 @@
        "resolution": "1k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6372,6 +6692,7 @@
        "resolution": "1k"
       },
       "price": 0.003,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6381,6 +6702,7 @@
        "resolution": "1k"
       },
       "price": 0.003,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6390,6 +6712,7 @@
        "resolution": "1k"
       },
       "price": 0.013,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6399,6 +6722,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6408,6 +6732,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6417,6 +6742,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6426,6 +6752,7 @@
        "resolution": "1k"
       },
       "price": 0.01,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6435,6 +6762,7 @@
        "resolution": "1k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6444,6 +6772,7 @@
        "resolution": "1k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6453,6 +6782,7 @@
        "resolution": "1k"
       },
       "price": 0.053,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6462,6 +6792,7 @@
        "resolution": "1k"
       },
       "price": 0.041,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6471,6 +6802,7 @@
        "resolution": "1k"
       },
       "price": 0.041,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6480,6 +6812,7 @@
        "resolution": "1k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6489,6 +6822,7 @@
        "resolution": "1k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6498,6 +6832,7 @@
        "resolution": "1k"
       },
       "price": 0.028,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6507,6 +6842,7 @@
        "resolution": "1k"
       },
       "price": 0.028,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6516,6 +6852,7 @@
        "resolution": "1k"
       },
       "price": 0.094,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6525,6 +6862,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6534,6 +6872,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6543,6 +6882,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6552,6 +6892,7 @@
        "resolution": "1k"
       },
       "price": 0.074,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6561,6 +6902,7 @@
        "resolution": "1k"
       },
       "price": 0.05,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6570,6 +6912,7 @@
        "resolution": "1k"
       },
       "price": 0.05,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6579,6 +6922,7 @@
        "resolution": "1k"
       },
       "price": 0.211,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6588,6 +6932,7 @@
        "resolution": "1k"
       },
       "price": 0.165,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6597,6 +6942,7 @@
        "resolution": "1k"
       },
       "price": 0.165,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6606,6 +6952,7 @@
        "resolution": "1k"
       },
       "price": 0.167,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6615,6 +6962,7 @@
        "resolution": "1k"
       },
       "price": 0.167,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6624,6 +6972,7 @@
        "resolution": "1k"
       },
       "price": 0.114,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6633,6 +6982,7 @@
        "resolution": "1k"
       },
       "price": 0.114,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6642,6 +6992,7 @@
        "resolution": "2k"
       },
       "price": 0.012,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6651,6 +7002,7 @@
        "resolution": "2k"
       },
       "price": 0.008,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6660,6 +7012,7 @@
        "resolution": "2k"
       },
       "price": 0.008,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6669,6 +7022,7 @@
        "resolution": "2k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6678,6 +7032,7 @@
        "resolution": "2k"
       },
       "price": 0.007,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6687,6 +7042,7 @@
        "resolution": "2k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6696,6 +7052,7 @@
        "resolution": "2k"
       },
       "price": 0.005,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6705,6 +7062,7 @@
        "resolution": "2k"
       },
       "price": 0.027,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6714,6 +7072,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6723,6 +7082,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6732,6 +7092,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6741,6 +7102,7 @@
        "resolution": "2k"
       },
       "price": 0.017,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6750,6 +7112,7 @@
        "resolution": "2k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6759,6 +7122,7 @@
        "resolution": "2k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6768,6 +7132,7 @@
        "resolution": "2k"
       },
       "price": 0.107,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6777,6 +7142,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6786,6 +7152,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6795,6 +7162,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6804,6 +7172,7 @@
        "resolution": "2k"
       },
       "price": 0.067,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6813,6 +7182,7 @@
        "resolution": "2k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6822,6 +7192,7 @@
        "resolution": "2k"
       },
       "price": 0.042,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6831,6 +7202,7 @@
        "resolution": "2k"
       },
       "price": 0.19,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6840,6 +7212,7 @@
        "resolution": "2k"
       },
       "price": 0.121,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6849,6 +7222,7 @@
        "resolution": "2k"
       },
       "price": 0.121,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6858,6 +7232,7 @@
        "resolution": "2k"
       },
       "price": 0.119,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6867,6 +7242,7 @@
        "resolution": "2k"
       },
       "price": 0.119,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6876,6 +7252,7 @@
        "resolution": "2k"
       },
       "price": 0.075,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6885,6 +7262,7 @@
        "resolution": "2k"
       },
       "price": 0.075,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6894,6 +7272,7 @@
        "resolution": "2k"
       },
       "price": 0.428,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6903,6 +7282,7 @@
        "resolution": "2k"
       },
       "price": 0.269,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6912,6 +7292,7 @@
        "resolution": "2k"
       },
       "price": 0.269,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6921,6 +7302,7 @@
        "resolution": "2k"
       },
       "price": 0.267,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6930,6 +7312,7 @@
        "resolution": "2k"
       },
       "price": 0.267,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6939,6 +7322,7 @@
        "resolution": "2k"
       },
       "price": 0.17,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6948,6 +7332,7 @@
        "resolution": "2k"
       },
       "price": 0.17,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6957,6 +7342,7 @@
        "resolution": "4k"
       },
       "price": 0.02,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6966,6 +7352,7 @@
        "resolution": "4k"
       },
       "price": 0.013,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6975,6 +7362,7 @@
        "resolution": "4k"
       },
       "price": 0.013,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6984,6 +7372,7 @@
        "resolution": "4k"
       },
       "price": 0.014,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -6993,6 +7382,7 @@
        "resolution": "4k"
       },
       "price": 0.014,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7002,6 +7392,7 @@
        "resolution": "4k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7011,6 +7402,7 @@
        "resolution": "4k"
       },
       "price": 0.011,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7020,6 +7412,7 @@
        "resolution": "4k"
       },
       "price": 0.044,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7029,6 +7422,7 @@
        "resolution": "4k"
       },
       "price": 0.029,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7038,6 +7432,7 @@
        "resolution": "4k"
       },
       "price": 0.029,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7047,6 +7442,7 @@
        "resolution": "4k"
       },
       "price": 0.031,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7056,6 +7452,7 @@
        "resolution": "4k"
       },
       "price": 0.031,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7065,6 +7462,7 @@
        "resolution": "4k"
       },
       "price": 0.026,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7074,6 +7472,7 @@
        "resolution": "4k"
       },
       "price": 0.026,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7083,6 +7482,7 @@
        "resolution": "4k"
       },
       "price": 0.178,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7092,6 +7492,7 @@
        "resolution": "4k"
       },
       "price": 0.115,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7101,6 +7502,7 @@
        "resolution": "4k"
       },
       "price": 0.115,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7110,6 +7512,7 @@
        "resolution": "4k"
       },
       "price": 0.125,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7119,6 +7522,7 @@
        "resolution": "4k"
       },
       "price": 0.125,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7128,6 +7532,7 @@
        "resolution": "4k"
       },
       "price": 0.1,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7137,6 +7542,7 @@
        "resolution": "4k"
       },
       "price": 0.1,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7146,6 +7552,7 @@
        "resolution": "4k"
       },
       "price": 0.316,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7155,6 +7562,7 @@
        "resolution": "4k"
       },
       "price": 0.206,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7164,6 +7572,7 @@
        "resolution": "4k"
       },
       "price": 0.206,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7173,6 +7582,7 @@
        "resolution": "4k"
       },
       "price": 0.223,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7182,6 +7592,7 @@
        "resolution": "4k"
       },
       "price": 0.223,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7191,6 +7602,7 @@
        "resolution": "4k"
       },
       "price": 0.178,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7200,6 +7612,7 @@
        "resolution": "4k"
       },
       "price": 0.178,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7209,6 +7622,7 @@
        "resolution": "4k"
       },
       "price": 0.712,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7218,6 +7632,7 @@
        "resolution": "4k"
       },
       "price": 0.459,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7227,6 +7642,7 @@
        "resolution": "4k"
       },
       "price": 0.459,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7236,6 +7652,7 @@
        "resolution": "4k"
       },
       "price": 0.502,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7245,6 +7662,7 @@
        "resolution": "4k"
       },
       "price": 0.502,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7254,6 +7672,7 @@
        "resolution": "4k"
       },
       "price": 0.4,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      },
      {
@@ -7263,10 +7682,11 @@
        "resolution": "4k"
       },
       "price": 0.4,
+      "priceInput": 0.01,
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 42935,
+    "runs": 43012,
     "slug": "openai/gpt-image-2-5-flare",
     "title": "GPT Image 2.5 Flare Image Generator"
    },
@@ -7289,7 +7709,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 487,
+    "runs": 413,
     "slug": "microsoft/lens",
     "title": "Microsoft Lens Text-to-Image"
    },
@@ -7315,7 +7735,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 615,
+    "runs": 649,
     "slug": "zai-org/glm-image",
     "title": "GLM-Image"
    },
@@ -7472,7 +7892,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 515,
+    "runs": 459,
     "slug": "hidreamai/hidream-i1-fast",
     "title": "HiDreamAI Fast"
    },
@@ -7561,7 +7981,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 314,
+    "runs": 373,
     "slug": "hidreamai/hidream-i1-full",
     "title": "HiDreamAI Full"
    },
@@ -7650,7 +8070,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 708,
+    "runs": 777,
     "slug": "qwen/qwen-image",
     "title": "Qwen Image"
    }
@@ -8663,6 +9083,7 @@
       "resolution": "1k"
      },
      "price": 0.025,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8672,6 +9093,7 @@
       "resolution": "1k"
      },
      "price": 0.02,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8681,6 +9103,7 @@
       "resolution": "1k"
      },
      "price": 0.02,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8690,6 +9113,7 @@
       "resolution": "1k"
      },
      "price": 0.02,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8699,6 +9123,7 @@
       "resolution": "1k"
      },
      "price": 0.02,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8708,6 +9133,7 @@
       "resolution": "1k"
      },
      "price": 0.013,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8717,6 +9143,7 @@
       "resolution": "1k"
      },
      "price": 0.013,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8726,6 +9153,7 @@
       "resolution": "1k"
      },
      "price": 0.043,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8735,6 +9163,7 @@
       "resolution": "1k"
      },
      "price": 0.034,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8744,6 +9173,7 @@
       "resolution": "1k"
      },
      "price": 0.034,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8753,6 +9183,7 @@
       "resolution": "1k"
      },
      "price": 0.035,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8762,6 +9193,7 @@
       "resolution": "1k"
      },
      "price": 0.035,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8771,6 +9203,7 @@
       "resolution": "1k"
      },
      "price": 0.024,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8780,6 +9213,7 @@
       "resolution": "1k"
      },
      "price": 0.024,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8789,6 +9223,7 @@
       "resolution": "1k"
      },
      "price": 0.053,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8798,6 +9233,7 @@
       "resolution": "1k"
      },
      "price": 0.041,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8807,6 +9243,7 @@
       "resolution": "1k"
      },
      "price": 0.041,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8816,6 +9253,7 @@
       "resolution": "1k"
      },
      "price": 0.042,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8825,6 +9263,7 @@
       "resolution": "1k"
      },
      "price": 0.042,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8834,6 +9273,7 @@
       "resolution": "1k"
      },
      "price": 0.028,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8843,6 +9283,7 @@
       "resolution": "1k"
      },
      "price": 0.028,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8852,6 +9293,7 @@
       "resolution": "1k"
      },
      "price": 0.094,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8861,6 +9303,7 @@
       "resolution": "1k"
      },
      "price": 0.074,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8870,6 +9313,7 @@
       "resolution": "1k"
      },
      "price": 0.074,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8879,6 +9323,7 @@
       "resolution": "1k"
      },
      "price": 0.074,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8888,6 +9333,7 @@
       "resolution": "1k"
      },
      "price": 0.074,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8897,6 +9343,7 @@
       "resolution": "1k"
      },
      "price": 0.05,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8906,6 +9353,7 @@
       "resolution": "1k"
      },
      "price": 0.05,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8915,6 +9363,7 @@
       "resolution": "1k"
      },
      "price": 0.211,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8924,6 +9373,7 @@
       "resolution": "1k"
      },
      "price": 0.165,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8933,6 +9383,7 @@
       "resolution": "1k"
      },
      "price": 0.165,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8942,6 +9393,7 @@
       "resolution": "1k"
      },
      "price": 0.167,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8951,6 +9403,7 @@
       "resolution": "1k"
      },
      "price": 0.167,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8960,6 +9413,7 @@
       "resolution": "1k"
      },
      "price": 0.114,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8969,6 +9423,7 @@
       "resolution": "1k"
      },
      "price": 0.114,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8978,6 +9433,7 @@
       "resolution": "2k"
      },
      "price": 0.05,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8987,6 +9443,7 @@
       "resolution": "2k"
      },
      "price": 0.032,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -8996,6 +9453,7 @@
       "resolution": "2k"
      },
      "price": 0.032,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9005,6 +9463,7 @@
       "resolution": "2k"
      },
      "price": 0.031,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9014,6 +9473,7 @@
       "resolution": "2k"
      },
      "price": 0.031,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9023,6 +9483,7 @@
       "resolution": "2k"
      },
      "price": 0.02,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9032,6 +9493,7 @@
       "resolution": "2k"
      },
      "price": 0.02,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9041,6 +9503,7 @@
       "resolution": "2k"
      },
      "price": 0.088,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9050,6 +9513,7 @@
       "resolution": "2k"
      },
      "price": 0.056,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9059,6 +9523,7 @@
       "resolution": "2k"
      },
      "price": 0.056,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9068,6 +9533,7 @@
       "resolution": "2k"
      },
      "price": 0.055,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9077,6 +9543,7 @@
       "resolution": "2k"
      },
      "price": 0.055,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9086,6 +9553,7 @@
       "resolution": "2k"
      },
      "price": 0.036,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9095,6 +9563,7 @@
       "resolution": "2k"
      },
      "price": 0.036,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9104,6 +9573,7 @@
       "resolution": "2k"
      },
      "price": 0.107,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9113,6 +9583,7 @@
       "resolution": "2k"
      },
      "price": 0.067,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9122,6 +9593,7 @@
       "resolution": "2k"
      },
      "price": 0.067,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9131,6 +9603,7 @@
       "resolution": "2k"
      },
      "price": 0.067,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9140,6 +9613,7 @@
       "resolution": "2k"
      },
      "price": 0.067,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9149,6 +9623,7 @@
       "resolution": "2k"
      },
      "price": 0.042,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9158,6 +9633,7 @@
       "resolution": "2k"
      },
      "price": 0.042,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9167,6 +9643,7 @@
       "resolution": "2k"
      },
      "price": 0.19,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9176,6 +9653,7 @@
       "resolution": "2k"
      },
      "price": 0.121,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9185,6 +9663,7 @@
       "resolution": "2k"
      },
      "price": 0.121,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9194,6 +9673,7 @@
       "resolution": "2k"
      },
      "price": 0.119,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9203,6 +9683,7 @@
       "resolution": "2k"
      },
      "price": 0.119,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9212,6 +9693,7 @@
       "resolution": "2k"
      },
      "price": 0.075,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9221,6 +9703,7 @@
       "resolution": "2k"
      },
      "price": 0.075,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9230,6 +9713,7 @@
       "resolution": "2k"
      },
      "price": 0.428,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9239,6 +9723,7 @@
       "resolution": "2k"
      },
      "price": 0.269,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9248,6 +9733,7 @@
       "resolution": "2k"
      },
      "price": 0.269,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9257,6 +9743,7 @@
       "resolution": "2k"
      },
      "price": 0.267,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9266,6 +9753,7 @@
       "resolution": "2k"
      },
      "price": 0.267,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9275,6 +9763,7 @@
       "resolution": "2k"
      },
      "price": 0.17,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9284,6 +9773,7 @@
       "resolution": "2k"
      },
      "price": 0.17,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9293,6 +9783,7 @@
       "resolution": "4k"
      },
      "price": 0.083,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9302,6 +9793,7 @@
       "resolution": "4k"
      },
      "price": 0.055,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9311,6 +9803,7 @@
       "resolution": "4k"
      },
      "price": 0.055,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9320,6 +9813,7 @@
       "resolution": "4k"
      },
      "price": 0.059,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9329,6 +9823,7 @@
       "resolution": "4k"
      },
      "price": 0.059,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9338,6 +9833,7 @@
       "resolution": "4k"
      },
      "price": 0.047,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9347,6 +9843,7 @@
       "resolution": "4k"
      },
      "price": 0.047,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9356,6 +9853,7 @@
       "resolution": "4k"
      },
      "price": 0.147,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9365,6 +9863,7 @@
       "resolution": "4k"
      },
      "price": 0.095,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9374,6 +9873,7 @@
       "resolution": "4k"
      },
      "price": 0.095,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9383,6 +9883,7 @@
       "resolution": "4k"
      },
      "price": 0.104,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9392,6 +9893,7 @@
       "resolution": "4k"
      },
      "price": 0.104,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9401,6 +9903,7 @@
       "resolution": "4k"
      },
      "price": 0.086,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9410,6 +9913,7 @@
       "resolution": "4k"
      },
      "price": 0.086,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9419,6 +9923,7 @@
       "resolution": "4k"
      },
      "price": 0.178,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9428,6 +9933,7 @@
       "resolution": "4k"
      },
      "price": 0.115,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9437,6 +9943,7 @@
       "resolution": "4k"
      },
      "price": 0.115,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9446,6 +9953,7 @@
       "resolution": "4k"
      },
      "price": 0.125,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9455,6 +9963,7 @@
       "resolution": "4k"
      },
      "price": 0.125,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9464,6 +9973,7 @@
       "resolution": "4k"
      },
      "price": 0.1,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9473,6 +9983,7 @@
       "resolution": "4k"
      },
      "price": 0.1,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9482,6 +9993,7 @@
       "resolution": "4k"
      },
      "price": 0.316,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9491,6 +10003,7 @@
       "resolution": "4k"
      },
      "price": 0.206,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9500,6 +10013,7 @@
       "resolution": "4k"
      },
      "price": 0.206,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9509,6 +10023,7 @@
       "resolution": "4k"
      },
      "price": 0.223,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9518,6 +10033,7 @@
       "resolution": "4k"
      },
      "price": 0.223,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9527,6 +10043,7 @@
       "resolution": "4k"
      },
      "price": 0.178,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9536,6 +10053,7 @@
       "resolution": "4k"
      },
      "price": 0.178,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9545,6 +10063,7 @@
       "resolution": "4k"
      },
      "price": 0.712,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9554,6 +10073,7 @@
       "resolution": "4k"
      },
      "price": 0.459,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9563,6 +10083,7 @@
       "resolution": "4k"
      },
      "price": 0.459,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9572,6 +10093,7 @@
       "resolution": "4k"
      },
      "price": 0.502,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9581,6 +10103,7 @@
       "resolution": "4k"
      },
      "price": 0.502,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9590,6 +10113,7 @@
       "resolution": "4k"
      },
      "price": 0.4,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     },
     {
@@ -9599,6 +10123,7 @@
       "resolution": "4k"
      },
      "price": 0.4,
+     "priceInput": 0.01,
      "priceMethod": "per-output-file"
     }
    ],
