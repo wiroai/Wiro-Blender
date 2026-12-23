@@ -282,6 +282,8 @@ def summary_label(row: dict) -> str:
     rows = [r for r in row.get("price_rows") or [] if isinstance(r, dict)]
     flat = ("per-run", "per-output-file")
     scale = _scale(row.get("discount"))
+    if scale == 0:
+        return "Free"
     prices = sorted({float(r.get("price") or 0) * scale for r in rows if r.get("priceMethod") in flat})
     if prices:
         unit = "per run" if all(r.get("priceMethod") == "per-run" for r in rows) else "per output file"

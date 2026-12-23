@@ -51,6 +51,7 @@ class FakeTransport:
         costs=None,
         charges=None,
         tools=None,
+        accounts=None,
     ):
         self.statuses = list(statuses or ["task_queue", "task_start", "task_postprocess_end"])
         self.outputs = outputs
@@ -62,6 +63,7 @@ class FakeTransport:
         self.costs = dict(costs or {})
         self.charges = list(charges or [])  # chargedcost of each read of a finished task, None once they run out
         self.tools = dict(tools or {})
+        self.accounts = dict(accounts or {})  # API key -> {"discount": its own discount, "balance": its wallet}
         self.requests: list[dict] = []
         self.tasks: dict[str, dict] = {}
 
@@ -74,6 +76,8 @@ class FakeTransport:
                 return 200, b"file:" + url.encode()
             return 404, b"not found"
         path = url.split("/v1/", 1)[1]
+        account = self.accounts.get(headers.get("x-api-key"), {})
+        own = {"discount": account["discount"]} if "discount" in account else {}
         if path in self.fail_paths:
             return 200, json.dumps({"result": False, "errors": [{"code": 1, "message": f"{path} failed"}]}).encode()
         if path.startswith("Run/"):
@@ -95,18 +99,23 @@ class FakeTransport:
                 detail["chargedcost"] = self.charges.pop(0) if self.charges else None
             return 200, json.dumps({"result": True, "tasklist": [detail]}).encode()
         if path == "Wallet/List":
-            wallet = {"symbol": "USD", "amount": "10.5", "giftedamount": "2", "storeamount": "0"}
+            wallet = {
+                "symbol": "USD",
+                "amount": account.get("balance", "10.5"),
+                "giftedamount": "2",
+                "storeamount": "0",
+            }
             return 200, json.dumps({"result": True, "wallet": [wallet]}).encode()
         if path == "Tool/List":
             request = json.loads(body)
             category = (request.get("categories") or [""])[0]
-            tools = self.tools.get(category, [])
+            tools = [{**tool, **own} for tool in self.tools.get(category, [])]
             return 200, json.dumps({"result": True, "tool": tools, "total": len(tools)}).encode()
         if path == "Tool/Detail":
             request = json.loads(body)
             slug = f"{request['slugowner']}/{request['slugproject']}"
             tool = self.tools.get(slug)
-            return 200, json.dumps({"result": True, "tool": [tool] if tool else []}).encode()
+            return 200, json.dumps({"result": True, "tool": [{**tool, **own}] if tool else []}).encode()
         if path in ("Task/Cancel", "Task/Kill", "Task/List"):
             return 200, json.dumps({"result": True}).encode()
         return 404, b"{}"

@@ -38,6 +38,17 @@ def test_credentials_repr_hides_values():
     assert "key-123" not in repr(creds) and "secret-456" not in str(creds)
 
 
+def test_account_tells_keys_apart_without_naming_them():
+    accounts = [
+        api.Credentials(*pair).account
+        for pair in (("key-123",), ("key-456",), ("key-123", "secret-456"), (" key-123",))
+    ]
+    assert len(set(accounts)) == 3 and accounts[0] == accounts[3]
+    assert not any("key" in account or "secret" in account for account in accounts)
+    assert make_client(FakeTransport()).account == accounts[0]
+    assert api.Client(None, user_agent="Wiro-Blender/test", transport=FakeTransport()).account == ""
+
+
 def parse_multipart(body: bytes, content_type: str):
     message = email.message_from_bytes(b"Content-Type: " + content_type.encode() + b"\r\n\r\n" + body)
     parts = []

@@ -56,8 +56,16 @@ def client(context=None) -> api.Client:
     return api.Client(credentials(context), user_agent=version.user_agent(bpy.app.version_string))
 
 
-# Result of the last key check, shown in the preferences.
-_check = {"running": False, "message": "", "ok": False}
+# Result of the last key check, shown in the preferences. client: the one that checks or checked.
+_check = {"running": False, "message": "", "ok": False, "client": None}
+
+
+def _key_changed(self, context) -> None:
+    """The key or the secret was edited: what is shown of the old account goes."""
+    from . import runtime
+
+    _check.update(running=False, message="", ok=False, client=None)
+    runtime.key_changed()
 
 
 class WIRO_AI_OT_check_key(bpy.types.Operator):
@@ -78,19 +86,20 @@ class WIRO_AI_OT_check_key(bpy.types.Operator):
         except api.WiroError as exc:
             self.report({"ERROR"}, str(exc))
             return {"CANCELLED"}
-        _check.update(running=True, message="Checking...", ok=False)
+        _check.update(running=True, message="Checking...", ok=False, client=wiro)
 
         def work():
+            message, ok = "The check did not finish.", False
             try:
                 balance = wiro.balance()
-                message = "The API key works."
+                message, ok = "The API key works.", True
                 if balance is not None:
                     message += f" Wallet balance: ${balance:,.2f}."
-                _check.update(message=message, ok=True)
             except api.WiroError as exc:
-                _check.update(message=str(exc), ok=False)
+                message = str(exc)
             finally:
-                _check["running"] = False
+                if _check["client"] is wiro:  # else the key changed meanwhile
+                    _check.update(running=False, message=message, ok=ok)
 
         threading.Thread(target=work, name="wiro-ai-key-check", daemon=True).start()
         bpy.app.timers.register(_redraw_preferences, first_interval=0.5)
@@ -113,12 +122,14 @@ class WiroAIPreferences(bpy.types.AddonPreferences):
         description="The API key of a Wiro AI project",
         subtype="PASSWORD",
         default="",
+        update=_key_changed,
     )
     api_secret: StringProperty(
         name="API secret",
         description="Only for projects that use signature-based authentication. Leave empty for API-key-only projects",
         subtype="PASSWORD",
         default="",
+        update=_key_changed,
     )
     max_parallel: IntProperty(
         name="Jobs at Once",

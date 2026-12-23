@@ -69,7 +69,7 @@ class Step:
     expected_seconds: float = 30.0
     download: tuple = ("all",)  # output kinds to save, or "all"
     weight: float = 1.0
-    discounted: bool = False  # the model has a discount: the cost is the charge, not the list price
+    discounted: bool = False  # the model has, or may have, a discount: the cost is the charge, not the list price
 
 
 @dataclass
@@ -308,9 +308,10 @@ class Job:
             sleep=self._sleep,
             clock=self._clock,
         )
-        if step.discounted and task.get("status") == "task_postprocess_end":
+        succeeded = api.succeeded(task)
+        if step.discounted and succeeded:
             task = api.read_charge(self.client, task, str(run.get("socketaccesstoken") or ""), sleep=self._sleep)
-        cost = api.task_cost(task)
+        cost = api.task_cost(task) if succeeded else None  # a failed run has a list price too, and costs nothing
         if cost is not None:
             with self._lock:
                 self._state.cost += cost

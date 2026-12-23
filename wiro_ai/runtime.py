@@ -29,9 +29,10 @@ catalog = catalog_module.Catalog()
 history = None
 
 _queue: list = []
-_schemas_pending: set = set()
+_schemas_pending: set = set()  # (account, slug)
+_refreshing: set = set()  # accounts whose model lists are being read
 _schema_errors: dict = {}
-_status = {"catalog": "", "balance": None, "balance_error": "", "refreshing": False, "refreshed": False}
+_status = {"catalog": "", "balance": None, "balance_error": "", "refreshed": False}
 _previews = None
 _lock = threading.Lock()
 
@@ -57,9 +58,34 @@ def user_dir(*parts: str) -> str:
     return folder
 
 
-def public_client() -> api.Client:
-    """A client for the public catalog. It sends no key."""
-    return api.Client(None, user_agent=version.user_agent(bpy.app.version_string))
+def catalog_client() -> api.Client:
+    """A client for the model lists and prices, with the key when there is one. Call it on the main thread.
+
+    When the key is not the one of last time, it also forgets that account's balance and discounts.
+    """
+    from . import preferences
+
+    try:
+        client = preferences.client()
+    except api.WiroError:  # no key
+        client = api.Client(None, user_agent=version.user_agent(bpy.app.version_string))
+    if client.account != catalog.account:
+        _status.update(balance=None, balance_error="", refreshed=False)
+        catalog.use_account(client.account)
+    return client
+
+
+def key_changed() -> None:
+    """The key in the preferences was edited: show nothing of the old account and read the new one's prices."""
+    old = catalog.account
+    if catalog_client().account == old:
+        return
+    bpy.context.window_manager.wiro_ai_results.clear()  # they show the old account's prices
+    if bpy.app.background:
+        return
+    refresh_catalog()
+    for _attr, form in _forms():
+        request_schema(form.slug)
 
 
 def online() -> bool:
@@ -70,6 +96,7 @@ def init() -> None:
     global catalog, history
     bundled = os.path.join(os.path.dirname(__file__), "data", "catalog.json")
     catalog = catalog_module.Catalog(bundled, os.path.join(user_dir("cache"), "catalog.json"))
+    catalog_client()  # the cache may have the prices of another key
     history = history_module.History(os.path.join(user_dir(), "history.json"))
 
 
@@ -78,43 +105,46 @@ def init() -> None:
 
 def request_schema(slug: str) -> None:
     """Fetch a model in the background when its settings are missing, or to renew its prices when they are old."""
-    if not slug or slug in _schemas_pending:
+    if not slug or (catalog.account, slug) in _schemas_pending:
         return
     if catalog.has_schema(slug) and (bpy.app.background or not catalog.outdated(slug)):
         return
     if not online():
         _schema_errors[slug] = "Turn on Allow Online Access to load this model's settings."
         return
+    client = catalog_client()
     if bpy.app.background:
         try:
-            catalog.fetch_schema(public_client(), slug)
+            catalog.fetch_schema(client, slug)
         except (api.WiroError, ValueError) as exc:
             _schema_errors[slug] = str(exc)
         return
-    _schemas_pending.add(slug)
+    pending = (client.account, slug)
+    _schemas_pending.add(pending)
     _schema_errors.pop(slug, None)
 
     def work():
         try:
-            catalog.fetch_schema(public_client(), slug)
+            catalog.fetch_schema(client, slug)
         except (api.WiroError, ValueError) as exc:
             _schema_errors[slug] = str(exc)
         finally:
-            _schemas_pending.discard(slug)
+            _schemas_pending.discard(pending)
 
     threading.Thread(target=work, name="wiro-ai-schema", daemon=True).start()
     _ensure_timer()
 
 
 def schema_status(slug: str) -> str:
-    if slug in _schemas_pending:
+    if (catalog.account, slug) in _schemas_pending:
         return "Loading this model's settings..."
     return _schema_errors.get(slug, "")
 
 
 def refresh_catalog(*, force: bool = False) -> None:
-    """Refresh the model lists from Wiro AI in the background (public, no key)."""
-    if _status["refreshing"] or not online():
+    """Refresh the model lists and prices from Wiro AI in the background."""
+    client = catalog_client()
+    if client.account in _refreshing or not online():
         return
     if not force and _status["refreshed"]:
         return
@@ -122,17 +152,19 @@ def refresh_catalog(*, force: bool = False) -> None:
     _status["refreshed"] = True
     if not categories:
         return
-    _status["refreshing"] = True
+    _refreshing.add(client.account)
     _status["catalog"] = "Updating the model lists..."
 
     def work():
+        problem = ""
         try:
-            catalog.refresh(public_client(), categories)
-            _status["catalog"] = ""
+            catalog.refresh(client, categories)
         except (api.WiroError, OSError) as exc:
-            _status["catalog"] = f"Could not update the model lists: {exc}"
+            problem = f"Could not update the model lists: {exc}"
         finally:
-            _status["refreshing"] = False
+            _refreshing.discard(client.account)
+            if client.account == catalog.account:
+                _status["catalog"] = problem
 
     if bpy.app.background:
         work()
@@ -146,10 +178,11 @@ def refresh_balance(client: api.Client) -> None:
 
     def work():
         try:
-            _status["balance"] = client.balance()
-            _status["balance_error"] = ""
+            read = {"balance": client.balance(), "balance_error": ""}
         except api.WiroError as exc:
-            _status["balance_error"] = str(exc)
+            read = {"balance_error": str(exc)}
+        if client.account == catalog.account:  # else the key changed, and this is the old one's wallet
+            _status.update(read)
 
     if bpy.app.background:
         work()
@@ -258,24 +291,30 @@ def _tick():
         _apply_loaded_schemas()
     finally:
         _redraw()
-    busy = bool(_queue) or bool(_schemas_pending) or _status["refreshing"]
+    busy = bool(_queue) or bool(_schemas_pending) or bool(_refreshing)
     if busy:
         return POLL_SECONDS
     _timer_on = False
     return None
 
 
-def _apply_loaded_schemas() -> None:
-    from . import forms, saved_forms
+def _forms():
+    """Every model form of the open file, with its name."""
+    from . import saved_forms
 
     for scene in bpy.data.scenes:
         settings = getattr(scene, "wiro_ai", None)
-        if settings is None:
-            continue
-        for attr in saved_forms.FORMS:
-            form = getattr(settings, attr)
-            if form.slug and form.built_slug != form.slug and catalog.has_schema(form.slug):
-                forms.ensure(form, form.purpose or attr.replace("_form", ""))
+        if settings is not None:
+            for attr in saved_forms.FORMS:
+                yield attr, getattr(settings, attr)
+
+
+def _apply_loaded_schemas() -> None:
+    from . import forms
+
+    for attr, form in _forms():
+        if form.slug and form.built_slug != form.slug and catalog.has_schema(form.slug):
+            forms.ensure(form, form.purpose or attr.replace("_form", ""))
 
 
 # -- finishing ----------------------------------------------------------------------------
