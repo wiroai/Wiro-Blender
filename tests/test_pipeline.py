@@ -1,6 +1,8 @@
 # SPDX-FileCopyrightText: 2026 Wiro AI
 # SPDX-License-Identifier: GPL-3.0-or-later
 
+import dataclasses
+
 import pytest
 
 from tests.fakes import FakeClock, FakeTransport, bundled_catalog, form_parts
@@ -117,6 +119,20 @@ def test_run_steps_reads_an_llm_answer(tmp_path):
     job.run()
     state = job.snapshot()
     assert state.ok and state.text == "Paris is the capital of France." and state.outputs == []
+
+
+def test_the_cost_of_a_model_with_a_discount_is_the_charge(tmp_path):
+    def cost(discount, *charges):
+        transport = FakeTransport(costs={NANO.slug: "0.15"}, charges=charges)
+        offer = dataclasses.replace(NANO, discount_percent=discount)
+        job = make_job(tmp_path, transport, pipeline.run_steps(model=offer, values={"prompt": "q"}, files={}))
+        job.run()
+        return job.snapshot().cost, next(iter(transport.tasks.values()))["polls"]
+
+    # The charge is booked a moment after the task ends, and nothing waits for it without a discount.
+    assert cost(60, None, None, "0.06") == (0.06, 5)
+    assert cost(60) == (0.15, 8)  # the list price when the charge does not come in time
+    assert cost(None, None, "0.15") == (0.15, 3)
 
 
 def test_errors_before_any_run():

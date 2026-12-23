@@ -288,6 +288,7 @@ class Catalog:
         self._listed_at: dict = {}
         self._tools: dict = {}
         self._parsed: dict = {}
+        self._priced_at: dict = {}  # when the prices of a kept model were last read
         if bundled_path and os.path.isfile(bundled_path):
             self._load(bundled_path, live=False)
         if cache_path and os.path.isfile(cache_path):
@@ -308,6 +309,8 @@ class Catalog:
         for slug, tool in (data.get("schemas") or {}).items():
             if isinstance(tool, dict):
                 self._tools[slug] = tool
+        for slug, at in (data.get("priced_at") or {}).items():
+            self._priced_at[slug] = float(at or 0)
         self.version += 1
 
     def save(self) -> None:
@@ -319,6 +322,7 @@ class Catalog:
                 "categories": {k: v for k, v in self._lists.items() if k in self._listed_at},
                 "listed_at": dict(self._listed_at),
                 "schemas": dict(self._tools),
+                "priced_at": dict(self._priced_at),
             }
         os.makedirs(os.path.dirname(self.cache_path) or ".", exist_ok=True)
         partial = self.cache_path + ".part"
@@ -365,6 +369,10 @@ class Catalog:
     def stale(self, category: str) -> bool:
         return time.time() - self._listed_at.get(category, 0) > CACHE_SECONDS
 
+    def outdated(self, slug: str) -> bool:
+        """Whether the prices of a kept model are old. Those of a model in the lists follow the lists."""
+        return self.row(slug) is None and time.time() - self._priced_at.get(slug, 0) > CACHE_SECONDS
+
     def price_label(self, slug: str) -> str:
         parsed = self.schema(slug)
         if parsed is not None and parsed.price_rows:
@@ -381,16 +389,22 @@ class Catalog:
         with self._lock:
             self._lists[category] = rows
             self._listed_at[category] = time.time()
-            for row in rows:
-                # A model's settings are read once and kept. Their prices and discount follow the lists.
-                kept = self._tools.get(row["slug"])
-                if kept is not None:
-                    listed = {"discount": row["discount"]}
-                    if row["price_rows"]:
-                        listed["dynamicprice"] = row["price_rows"]
-                    self._tools[row["slug"]] = kept = {**kept, **listed}
-                    self._parsed[row["slug"]] = schema.parse_tool(kept)
+            self._reprice(rows)
             self.version += 1
+
+    def _reprice(self, rows: list) -> None:
+        """A model's settings are read once and kept. Its prices and discount follow every later answer."""
+        for row in rows:
+            kept = self._tools.get(row["slug"])
+            if kept is not None:
+                listed = {"discount": row["discount"]}
+                if row["price_rows"]:
+                    listed["dynamicprice"] = row["price_rows"]
+                if row["estimated_cost"]:
+                    listed["approximatelycost"] = row["estimated_cost"]
+                self._tools[row["slug"]] = kept = {**kept, **listed}
+                self._parsed[row["slug"]] = schema.parse_tool(kept)
+                self._priced_at[row["slug"]] = time.time()
 
     def store_tool(self, tool: dict) -> schema.ModelSchema:
         trimmed = trim_tool(tool)
@@ -398,6 +412,7 @@ class Catalog:
         with self._lock:
             self._tools[parsed.slug] = trimmed
             self._parsed[parsed.slug] = parsed
+            self._priced_at[parsed.slug] = time.time()
             self.version += 1
         return parsed
 
@@ -421,14 +436,20 @@ class Catalog:
         self.save()
 
     def fetch_schema(self, client, slug: str) -> schema.ModelSchema:
+        """Read a model. One that is kept already gets its new prices and keeps its settings, which its form has."""
         owner, _, project = slug.partition("/")
         data = client.post("Tool/Detail", json_body={"slugowner": owner, "slugproject": project}, auth=False)
         tools = data.get("tool") or []
         if not tools or not isinstance(tools[0], dict):
             raise ValueError(f'Wiro AI has no model "{slug}".')
-        parsed = self.store_tool(tools[0])
+        if self.has_schema(slug):
+            with self._lock:
+                self._reprice([row for row in [summary_row(tools[0])] if row])
+                self.version += 1
+        else:
+            self.store_tool(tools[0])
         self.save()
-        return parsed
+        return self.schema(slug)
 
     def search(self, client, text: str, category: str = "", *, limit: int = 40) -> list:
         body = {"start": "0", "limit": str(limit), "hideworkflows": True, "summary": True}
@@ -439,6 +460,9 @@ class Catalog:
             body["sort"] = "ratedusercount"
         data = client.post("Tool/List", json_body=body, auth=False)
         rows = [summary_row(tool) for tool in data.get("tool") or []]
+        with self._lock:
+            self._reprice([row for row in rows if row])
+            self.version += 1
         live = re.compile(r"realtime|live", re.I)
         return [
             row

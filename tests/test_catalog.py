@@ -118,6 +118,40 @@ def test_a_discount_follows_the_lists(tmp_path):
         assert each.price_label("openai/gpt-image-2-6-flare") == each.price_label("acme/painter") == "$0.40 per run"
 
 
+def test_prices_of_a_model_outside_the_lists_are_renewed(tmp_path, monkeypatch):
+    cache = tmp_path / "catalog.json"
+    rows = [{"inputs": {}, "price": 0.4, "priceMethod": "per-run"}]
+    prompt = [{"items": [{"id": "prompt", "type": "textarea"}]}]
+    live = catalog.Catalog(str(BUNDLED), str(cache))
+
+    def read(**extra):
+        voice = tool("acme", "voice", dynamicprice=rows, parameters=prompt, **extra)
+        return client(FakeTransport(tools={"acme/voice": voice, "": [voice]}))
+
+    def kept():
+        """The model's settings, its price and whether it is old, in this session and in the next one."""
+        both = [live, catalog.Catalog(str(BUNDLED), str(cache))]
+        models = [(each.schema("acme/voice"), each.outdated("acme/voice")) for each in both]
+        assert models[0][1] == models[1][1]
+        return [(len(m.params), pricing.quote(m, {}).label) for m, _ in models], models[0][1]
+
+    live.fetch_schema(read(discount="100"), "acme/voice")
+    assert kept() == ([(1, "Free")] * 2, False)
+    monkeypatch.setattr(catalog.time, "time", lambda: 4e9)
+    assert kept() == ([(1, "Free")] * 2, True)
+    prompt = []
+    live.fetch_schema(read(discount=None), "acme/voice")
+    assert kept() == ([(1, "$0.40")] * 2, False), "the discount ended, and the settings its form has stay"
+    assert not live.outdated("google/nano-banana-2-1"), "a model in the lists follows them"
+    live.search(read(discount="50"), "voice")
+    assert pricing.quote(live.schema("acme/voice"), {}).label == "$0.20", "a search brings the price too"
+    # A cache of 1.1.5 does not say when it read a price.
+    payload = json.loads(cache.read_text())
+    del payload["priced_at"]
+    cache.write_text(json.dumps(payload))
+    assert catalog.Catalog(str(BUNDLED), str(cache)).outdated("acme/voice")
+
+
 def test_a_cache_of_another_format_is_not_read(tmp_path):
     # A cache written before the price method ids were renamed has no format. Format 2 keeps
     # the file limit under its misspelled name. Format 3 has old prices beside fresh lists.

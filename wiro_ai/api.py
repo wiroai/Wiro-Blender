@@ -11,6 +11,7 @@ API reference: https://wiro.ai/docs/run-a-model and https://wiro.ai/docs/tasks
 
 from __future__ import annotations
 
+import contextlib
 import hashlib
 import hmac
 import json
@@ -240,8 +241,8 @@ class Client:
             raise WiroError("Wiro AI accepted the run but returned no task token.")
         return data
 
-    def task_detail(self, token: str) -> dict:
-        data = self.post("Task/Detail", json_body={"tasktoken": token})
+    def task_detail(self, token: str, *, timeout: float | None = None) -> dict:
+        data = self.post("Task/Detail", json_body={"tasktoken": token}, timeout=timeout)
         tasks = data.get("tasklist") or []
         if not tasks or not isinstance(tasks[0], dict):
             raise WiroError("Task/Detail returned no task.")
@@ -425,11 +426,30 @@ def image_upload(path: str, *, max_bytes: int = 30 * 1024 * 1024) -> tuple[str, 
         return os.path.basename(path), handle.read(), mime
 
 
+def read_charge(
+    client: Client, task: dict, token: str, *, reads: int = 5, sleep: Callable[[float], None] = time.sleep
+) -> dict:
+    """A finished task with what Wiro AI charged for it (chargedcost), which is booked a moment after the task
+    ends. totalcost is the list price, so the two differ only with a discount."""
+    for _ in range(reads):
+        if task.get("chargedcost") not in (None, ""):
+            break
+        sleep(1.0)
+        with contextlib.suppress(Exception):  # the run is done, so a failed read must not lose its files
+            current = client.task_detail(token, timeout=3.0)
+            if current.get("status") == task.get("status"):
+                task = current
+    return task
+
+
 def task_cost(task: dict) -> float | None:
-    try:
-        return float(task.get("totalcost"))
-    except (TypeError, ValueError):
-        return None
+    """What the wallet paid for a task (chargedcost), or its list price while the charge is not booked."""
+    for key in ("chargedcost", "totalcost"):
+        try:
+            return float(task.get(key))
+        except (TypeError, ValueError):
+            continue
+    return None
 
 
 MODEL_EXTENSIONS = (".glb", ".gltf", ".obj", ".fbx", ".ply", ".stl", ".usdz", ".usd", ".usdc", ".usda", ".abc")

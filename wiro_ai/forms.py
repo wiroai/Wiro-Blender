@@ -219,13 +219,11 @@ def ensure(form, purpose: str) -> bool:
     if not form.slug:
         return False
     rt = _runtime()
-    model = rt.catalog.schema(form.slug)
     form.purpose = purpose
+    rt.request_schema(form.slug)  # in background mode this loads a missing schema right away
+    model = rt.catalog.schema(form.slug)
     if model is None:
-        rt.request_schema(form.slug)  # in background mode this loads it right away
-        model = rt.catalog.schema(form.slug)
-        if model is None:
-            return False
+        return False
     if form.built_slug != form.slug:
         build(form, model, purpose)
     else:

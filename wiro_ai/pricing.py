@@ -6,7 +6,7 @@
   run's settings. When a row counts files (QUANTITY:n), it bills with the valid
   row that has the highest total count at or below what the run sends.
 - The charge: the row's priceMethod says what its price buys. per-run is the
-  price of the run, per-output-file the price per output file,
+  price of the run, per-output-file the price per output file a run makes,
   per-input-character per prompt character, per-output-video-second per
   second of output video. A per-output-file row can also have a priceInput,
   which each input image adds to the price of every output file. A run that
@@ -31,6 +31,10 @@ COUNT_KEYS = ("n", "numberOfImages", "numImages", "numOutputs", "numberOfOutputs
 DURATION_KEYS = ("duration", "durationSeconds", "length", "seconds", "videoLength", "videoDuration")
 # The fields that hold a run's input images. A mask or a markup image is not one.
 IMAGE_KEYS = ("inputImage", "inputImageUrl", "inputImageMultiple", "inputImageUrlMultiple")
+# What two models leave out of a run: Kandinsky ImageSR 2.0 takes this many images at each maximum size, and
+# Wan 2.7 Image makes at most 4 images while enableSequential is off.
+IMAGES_TAKEN = {"2K": 100, "4K": 40, "8K": 8}
+SEPARATE_IMAGES = 4
 
 
 @dataclass
@@ -74,17 +78,32 @@ def _count(value: Any) -> int:
     return 1
 
 
-def _input_images(params: dict) -> int:
-    """How many input images a run sends: every entry of a list, and every address in a text."""
-    count = 0
-    for value in (params.get(key) for key in IMAGE_KEYS):
-        if isinstance(value, (list, tuple)):
-            count += sum(1 for item in value if str(item or "").strip())
-            continue
-        parts = [part for part in str(value or "").split(",") if part.strip()]
-        # An address can have commas of its own.
-        count += len(parts) if all(is_url(part) for part in parts) else 1
-    return count
+def _files_in(value: Any) -> int:
+    """How many input files a field sends: every entry of a list, and every address in a text."""
+    if isinstance(value, (list, tuple)):
+        return sum(1 for item in value if str(item or "").strip())
+    parts = [part for part in str(value or "").split(",") if part.strip()]
+    # An address can have commas of its own.
+    return len(parts) if all(is_url(part) for part in parts) else 1
+
+
+def _output_files(schema: ModelSchema, params: dict) -> float:
+    """How many output files a run makes: its count setting, else one for each size in targetSizes, else one
+    for each input file on a model without a prompt, such as a background remover, else one."""
+    asked = _first_number(params, COUNT_KEYS)
+    if asked is not None:
+        sequential = params.get("enableSequential")
+        separate = sequential is not None and str(sequential).lower() != "true"
+        return min(asked, SEPARATE_IMAGES) if separate else asked
+    sizes = params.get("targetSizes")
+    listed = sizes if isinstance(sizes, (list, tuple)) else re.split("[;,]", str(sizes or ""))
+    count = sum(1 for size in listed if str(size).strip())
+    if count:
+        return count
+    if schema.param("prompt") is not None:
+        return 1
+    files = sum(_files_in(params.get(param.id)) for param in schema.file_params())
+    return max(1, min(files, IMAGES_TAKEN.get(str(params.get("maxSize")), files)))
 
 
 def _same(expected: Any, actual: Any) -> bool:
@@ -168,7 +187,7 @@ def _run_time(schema: ModelSchema, scale: float) -> Quote:
     return Quote(None, True, "by run time", "Billed by run time.")
 
 
-def _row_quote(row: dict, params: dict, prompt_chars: int) -> Quote:
+def _row_quote(row: dict, schema: ModelSchema, params: dict, prompt_chars: int) -> Quote:
     price = _positive(row.get("price")) or 0.0
     method = str(row.get("priceMethod") or "")
     note = _note(row)
@@ -177,11 +196,10 @@ def _row_quote(row: dict, params: dict, prompt_chars: int) -> Quote:
             return Quote(0.0, False, "Free", note)
         return Quote(price, False, format_usd(price), note)
     if method == "per-output-file":
-        price += (_positive(row.get("priceInput")) or 0.0) * _input_images(params)
+        price += (_positive(row.get("priceInput")) or 0.0) * sum(_files_in(params.get(key)) for key in IMAGE_KEYS)
         if price == 0:
             return Quote(0.0, False, "Free", note)
-        count = _first_number(params, COUNT_KEYS) or 1
-        amount = price * count
+        amount = price * _output_files(schema, params)
         return Quote(amount, False, format_usd(amount), note)
     if method == "per-input-character":
         if not prompt_chars:
@@ -225,19 +243,21 @@ def quote(schema: ModelSchema, params: dict | None = None, *, prompt_chars: int 
     if image is not None:
         params[image.id] = (["picture"] * pictures)[: image.max_files]  # None: no cap
     scale = _scale(schema.discount_percent)
+    if scale == 0:
+        return Quote(0.0, False, "Free", "A 100% discount covers the whole charge.")
     rows = [row for row in schema.price_rows if isinstance(row, dict)]
     if not rows:
         return _run_time(schema, scale)
     live = next((row for row in rows if row.get("priceMethod") == "per-realtime-turn"), None)
     if live is not None:
-        return _row_quote(live, params, prompt_chars)
+        return _row_quote(live, schema, params, prompt_chars)
     row = matching_row(rows, params)
     if row is None:
         return _run_time(schema, scale)
     scaled = dict(row)
     for key in ("price", "priceInput"):
         scaled[key] = (_positive(row.get(key)) or 0.0) * scale
-    return _row_quote(scaled, params, prompt_chars)
+    return _row_quote(scaled, schema, params, prompt_chars)
 
 
 def total(quotes: list) -> Quote:

@@ -69,6 +69,7 @@ class Step:
     expected_seconds: float = 30.0
     download: tuple = ("all",)  # output kinds to save, or "all"
     weight: float = 1.0
+    discounted: bool = False  # the model has a discount: the cost is the charge, not the list price
 
 
 @dataclass
@@ -307,6 +308,8 @@ class Job:
             sleep=self._sleep,
             clock=self._clock,
         )
+        if step.discounted and task.get("status") == "task_postprocess_end":
+            task = api.read_charge(self.client, task, str(run.get("socketaccesstoken") or ""), sleep=self._sleep)
         cost = api.task_cost(task)
         if cost is not None:
             with self._lock:
@@ -381,6 +384,7 @@ def three_d_steps(
                 expected_seconds=20.0,
                 download=("image",),
                 weight=0.15,
+                discounted=bool(reference.discount_percent),
             )
         )
     elif not images:
@@ -405,6 +409,7 @@ def three_d_steps(
                 expected_seconds=10.0,
                 download=("image",),
                 weight=0.05,
+                discounted=bool(cutout.discount_percent),
             )
         )
 
@@ -431,6 +436,7 @@ def three_d_steps(
             expected_seconds=mesh_seconds,
             download=("3d", "image", "video"),
             weight=0.8,
+            discounted=bool(mesh.discount_percent),
         )
     )
     return steps
@@ -467,6 +473,7 @@ def texture_steps(
             fields=lambda results: schema.build_fields(model, values, files),
             expected_seconds=25.0,
             download=("image",),
+            discounted=bool(model.discount_percent),
         )
     ]
 
@@ -481,5 +488,6 @@ def run_steps(*, model: schema.ModelSchema, values: dict, files: dict, expected_
             fields=lambda results: schema.build_fields(model, values, files),
             expected_seconds=expected_seconds,
             download=("all",),
+            discounted=bool(model.discount_percent),
         )
     ]

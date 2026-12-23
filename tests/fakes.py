@@ -49,6 +49,7 @@ class FakeTransport:
         debugerror="",
         debugoutput="Loading image...\nGenerating 3D mesh...\n 40%|####      | 4/10 [00:01<00:02, 2.5it/s]",
         costs=None,
+        charges=None,
         tools=None,
     ):
         self.statuses = list(statuses or ["task_queue", "task_start", "task_postprocess_end"])
@@ -59,6 +60,7 @@ class FakeTransport:
         self.debugerror = debugerror
         self.debugoutput = debugoutput
         self.costs = dict(costs or {})
+        self.charges = list(charges or [])  # chargedcost of each read of a finished task, None once they run out
         self.tools = dict(tools or {})
         self.requests: list[dict] = []
         self.tasks: dict[str, dict] = {}
@@ -90,6 +92,7 @@ class FakeTransport:
             if status == "task_postprocess_end":
                 cost = self.costs.get(task["slug"], "0.30")
                 detail.update(pexit=self.pexit, debugerror=self.debugerror, totalcost=cost, outputs=task["outputs"])
+                detail["chargedcost"] = self.charges.pop(0) if self.charges else None
             return 200, json.dumps({"result": True, "tasklist": [detail]}).encode()
         if path == "Wallet/List":
             wallet = {"symbol": "USD", "amount": "10.5", "giftedamount": "2", "storeamount": "0"}

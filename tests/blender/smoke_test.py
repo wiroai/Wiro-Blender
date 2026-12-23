@@ -320,9 +320,10 @@ def main() -> None:
         listed = {"cleanslugowner": owner, "cleanslugproject": project, "dynamicprice": each}
         runtime.catalog.store_list(category, [listed])
     assert shown_price(ui.WIRO_AI_PT_texture) == "$0.04", "Edit Texture sends the object's texture"
-    assert shown_price(ui.WIRO_AI_PT_generate_3d) == "$0.06", "three pictures"
+    # Three pictures, each of them in the price of every file, and a file for each: the model has no prompt.
+    assert shown_price(ui.WIRO_AI_PT_generate_3d) == "$0.18"
     settings.use_cutout = True
-    assert shown_price(ui.WIRO_AI_PT_generate_3d) == "$0.10", "and the first one goes to the cutout"
+    assert shown_price(ui.WIRO_AI_PT_generate_3d) == "$0.22", "and the first one goes to the cutout"
     settings.mode = "TEXT"
     assert settings.reference_form.slug == settings.texture_edit_form.slug  # so it has the same price
     assert shown_price(ui.WIRO_AI_PT_generate_3d) == "$0.11", "reference, cutout and one picture for the 3D model"
