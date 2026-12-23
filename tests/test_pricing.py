@@ -68,7 +68,7 @@ def test_input_images_add_to_every_output_file(price, per_image, params, label):
 def test_the_picture_a_panel_sends_is_counted():
     def edit(rows, limit=16):
         image = schema.Param(id="inputImage", type="combinefileinput", label="Image", max_files=limit)
-        return model(rows, params=[image])
+        return model(rows, params=[image, schema.Param(id="prompt", type="textarea", label="Prompt")])
 
     row = {"inputs": {}, "price": 0.025, "priceMethod": "per-output-file", "priceInput": 0.01}
     assert pricing.quote(edit([row]), {"samples": "2"}).label == "$0.05"
@@ -149,6 +149,33 @@ def test_run_time_and_discount():
     row = {"inputs": {}, "price": 0.025, "priceMethod": "per-output-file", "priceInput": 0.01}
     images = model([row], discount_percent=20)
     assert pricing.quote(images, {"inputImage": ["a.png"], "samples": "2"}).label == "$0.056", "off the whole charge"
+    reported = [{"inputs": {}, "price": 0, "priceMethod": "reported-price", "note": "$0.14 per 1M input tokens"}]
+    for free in (model(reported, discount_percent=100), model([], estimated_cost=0.0023, discount_percent=100)):
+        assert (pricing.quote(free, {}).amount, pricing.quote(free, {}).label) == (0, "Free")
+
+
+def test_a_per_output_price_counts_the_files_a_run_makes():
+    def amount(params, *fields):
+        rows = [{"inputs": {}, "price": 0.059, "priceMethod": "per-output-file"}]
+        items = [schema.Param(id=pid, type=kind, label=pid) for pid, kind in fields]
+        return round(pricing.quote(model(rows, params=items), params).amount, 6)
+
+    image, prompt = ("inputImage", "combinefileinput"), ("prompt", "textarea")
+    three = {"inputImage": ["a.png", "b.png", "c.png"]}
+    # One file for each size.
+    assert amount({**three, "targetSizes": "1024x1024;1920x1080;1080x1920"}, image, prompt) == 0.177
+    assert amount({"targetSizes": "1200x628, 1080x1080,"}, image, prompt) == 0.118
+    assert amount({"targetSizes": ["1200x628"]}, image, prompt) == 0.059
+    # One file for each input file on a model without a prompt, and one from all of them with a prompt.
+    assert amount(three, image) == 0.177
+    assert amount({}, image) == 0.059
+    assert amount(three, image, prompt) == 0.059
+    # Kandinsky ImageSR 2.0 takes 8 images at 8K, and Wan 2.7 Image makes at most 4 separate images.
+    ten = {"inputImage": [f"{index}.png" for index in range(10)]}
+    assert amount({**ten, "maxSize": "8K"}, image) == 0.472
+    assert amount({**ten, "maxSize": "4K"}, image) == 0.59
+    assert amount({"samples": 6, "enableSequential": "false"}, image, prompt) == 0.236
+    assert amount({"samples": 6, "enableSequential": "true"}, image, prompt) == 0.354
 
 
 def test_real_models():
@@ -163,6 +190,8 @@ def test_real_models():
     assert pricing.quote(nano, {"resolution": "1K"}).label == "$0.0336"
     cutout = catalog.schema("wiro/remove-background")
     assert pricing.quote(cutout, {}).label == "$0.01"
+    assert pricing.quote(cutout, {"inputImage": ["a.png", "b.png"]}).label == "$0.02"
+    assert pricing.quote(cutout, pictures=3).label == "$0.03"
 
 
 def test_total():

@@ -11,7 +11,7 @@ import os
 import bpy
 from bpy.props import EnumProperty, IntProperty, StringProperty
 
-from . import api, catalog, forms, importer, materials, pipeline, preferences, runtime, schema
+from . import api, catalog, forms, importer, materials, pipeline, preferences, pricing, runtime, schema
 
 
 def _settings(context):
@@ -211,7 +211,7 @@ class WIRO_AI_OT_search_models(bpy.types.Operator):
             item = wm.wiro_ai_results.add()
             item.slug = row["slug"]
             item.title = row["title"]
-            item.price = runtime.catalog.price_label(row["slug"]) or ""
+            item.price = pricing.summary_label(row)
             item.categories = ", ".join(row.get("categories") or [])
         wm.wiro_ai_result_index = -1
         self.report({"INFO"}, f"{len(rows)} models found.")

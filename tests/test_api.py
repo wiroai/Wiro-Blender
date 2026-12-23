@@ -4,6 +4,7 @@
 import email
 import hashlib
 import hmac
+import http.client
 import json
 
 import pytest
@@ -224,6 +225,22 @@ def test_image_upload(tmp_path):
 
 def test_task_cost():
     assert api.task_cost({"totalcost": "0.300000000000"}) == 0.3
+    assert api.task_cost({"totalcost": "0.3", "chargedcost": None}) == 0.3
+    assert api.task_cost({"totalcost": "0.3", "chargedcost": "0.12"}) == 0.12
+    assert api.task_cost({"totalcost": "0.3", "chargedcost": "0"}) == 0
+
+
+def test_a_failed_charge_read_keeps_the_finished_task():
+    done = {"id": "7", "status": "task_postprocess_end", "totalcost": "0.3", "chargedcost": None, "outputs": ["a"]}
+    limits = []
+
+    class Client:
+        def task_detail(self, token, *, timeout=None):
+            limits.append(timeout)
+            raise http.client.IncompleteRead(b"half")
+
+    assert api.read_charge(Client(), done, "tok", sleep=lambda seconds: None) is done
+    assert limits == [3.0] * 5, "a read that hangs must not hold the result"
     assert api.task_cost({}) is None
 
 

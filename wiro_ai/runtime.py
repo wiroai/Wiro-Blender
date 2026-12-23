@@ -77,8 +77,10 @@ def init() -> None:
 
 
 def request_schema(slug: str) -> None:
-    """Fetch a model's settings in the background, unless they are known or on the way."""
-    if not slug or catalog.has_schema(slug) or slug in _schemas_pending:
+    """Fetch a model in the background when its settings are missing, or to renew its prices when they are old."""
+    if not slug or slug in _schemas_pending:
+        return
+    if catalog.has_schema(slug) and (bpy.app.background or not catalog.outdated(slug)):
         return
     if not online():
         _schema_errors[slug] = "Turn on Allow Online Access to load this model's settings."
