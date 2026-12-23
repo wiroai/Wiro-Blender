@@ -31,6 +31,59 @@ def test_per_character_and_per_output():
     assert pricing.quote(nb, {"resolution": "1K", "n": "2"}).label == "$0.134"
 
 
+@pytest.mark.parametrize(
+    ("price", "per_image", "params", "label"),
+    [
+        (0.006, 0.01, {"samples": "1"}, "$0.006"),
+        (0.006, 0.01, {"inputImage": ["a.png"], "samples": "1"}, "$0.016"),
+        (0.006, 0.01, {"inputImage": ["a.png", "b.png"], "samples": 3}, "$0.078"),
+        (
+            0.025,
+            0.01,
+            {"inputImage": ["a.png"], "inputImageMask": ["m.png"], "inputImageMarkup": ["k.png"], "samples": "2"},
+            "$0.07",
+        ),
+        (
+            0.025,
+            0.01,
+            {"inputImage": ["a.png"], "inputImageUrl": "https://x.test/1.png,https://x.test/2.png", "samples": "1"},
+            "$0.055",
+        ),
+        (0.025, 0.01, {"inputImage": ["", " ", "a.png"], "samples": "1"}, "$0.035"),
+        (0.025, 0.01, {"inputImage": "https://x.test/1.png", "samples": "2"}, "$0.07"),
+        (0.025, 0.01, {"inputImage": "https://x.test/w_1,h_1/1.png", "samples": "1"}, "$0.035"),
+        (0.025, 0.01, {"inputImage": ["a.png", "a.png"], "samples": "1"}, "$0.045"),
+        (0.03, 0, {"inputImage": ["a.png", "b.png"], "samples": "2"}, "$0.06"),
+        (0.05, 0.01, {"inputImage": ["a.png"], "n": "4"}, "$0.24"),
+        (0.211, 0.01, {"inputImage": [f"{i}.png" for i in range(16)], "samples": "10"}, "$3.71"),
+        (0, 0.01, {}, "Free"),
+        (0, 0.01, {"inputImage": ["a.png"]}, "$0.01"),
+    ],
+)
+def test_input_images_add_to_every_output_file(price, per_image, params, label):
+    row = {"inputs": {}, "price": price, "priceMethod": "per-output-file", "priceInput": per_image}
+    assert pricing.quote(model([row]), params).label == label
+
+
+def test_the_picture_a_panel_sends_is_counted():
+    def edit(rows, limit=16):
+        image = schema.Param(id="inputImage", type="combinefileinput", label="Image", max_files=limit)
+        return model(rows, params=[image])
+
+    row = {"inputs": {}, "price": 0.025, "priceMethod": "per-output-file", "priceInput": 0.01}
+    assert pricing.quote(edit([row]), {"samples": "2"}).label == "$0.05"
+    assert pricing.quote(edit([row]), {"samples": "2"}, pictures=1).label == "$0.07"
+    assert pricing.quote(edit([row]), {}, pictures=3).label == "$0.055"
+    assert pricing.quote(edit([row], limit=1), {}, pictures=3).label == "$0.035", "a run sends no more than it takes"
+    assert pricing.quote(edit([row], limit=None), {}, pictures=3).label == "$0.055"
+    assert pricing.quote(model([row]), {}, pictures=1).label == "$0.025", "the model takes no picture"
+    counted = [
+        {"inputs": {"inputImage": "QUANTITY:0"}, "price": 0.03, "priceMethod": "per-run"},
+        {"inputs": {"inputImage": "QUANTITY:1"}, "price": 0.04, "priceMethod": "per-run"},
+    ]
+    assert pricing.quote(edit(counted), {}, pictures=1).label == "$0.04"
+
+
 def test_highest_valid_file_count_wins():
     edit = model(
         [
@@ -93,6 +146,9 @@ def test_run_time_and_discount():
     assert pricing.quote(model([], cost_per_second=0.0006)).label == "$0.0006 per second of run time"
     offer = model([{"inputs": {}, "price": 0.52, "priceMethod": "per-run"}], discount_percent=50)
     assert pricing.quote(offer, {}).amount == pytest.approx(0.26)
+    row = {"inputs": {}, "price": 0.025, "priceMethod": "per-output-file", "priceInput": 0.01}
+    images = model([row], discount_percent=20)
+    assert pricing.quote(images, {"inputImage": ["a.png"], "samples": "2"}).label == "$0.056", "off the whole charge"
 
 
 def test_real_models():
@@ -133,6 +189,9 @@ def test_summary_label():
     assert pricing.summary_label({"price_rows": two}) == "from $0.30 per run"
     files = [{"price": 0.067, "priceMethod": "per-output-file"}]
     assert pricing.summary_label({"price_rows": files}) == "$0.067 per output file"
+    assert pricing.summary_label({"price_rows": two, "discount": "50"}) == "from $0.15 per run"
+    assert pricing.summary_label({"price_rows": two, "discount": 100}) == "Free"
+    assert pricing.summary_label({"price_rows": two, "discount": None}) == "from $0.30 per run"
     assert pricing.summary_label({"price_rows": [], "estimated_cost": 0.0012}) == "about $0.0012"
     tokens = [{"price": 0.00001, "priceMethod": "per-total-token"}]
     assert pricing.summary_label({"price_rows": tokens}) == "per input and output token"

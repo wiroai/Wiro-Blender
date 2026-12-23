@@ -136,7 +136,8 @@ CACHE_SECONDS = 6 * 3600
 # What the disk cache holds. Bump it when that changes; a file of another format is not read.
 # 2: Wiro's renamed price method ids (per-run, per-output-file...).
 # 3: the file limit of a file field under its corrected name, maxinputlength.
-CACHE_FORMAT = 3
+# 4: kept prices follow the lists, and a model's discount. A cache of 1.1.4 has fresh lists beside old prices.
+CACHE_FORMAT = 4
 
 
 def is_hidden(row: dict) -> bool:
@@ -175,6 +176,7 @@ def summary_row(tool: dict) -> dict:
         "description": " ".join(str(tool.get("description") or "").split())[:300],
         "categories": [str(c) for c in tool.get("categories") or []],
         "price_rows": _price_rows(tool),
+        "discount": tool.get("discount"),
         "estimated_cost": estimate,
         "runs": int(stats.get("runcount") or 0) if str(stats.get("runcount") or "0").isdigit() else 0,
     }
@@ -189,6 +191,7 @@ _TOOL_KEYS = (
     "description",
     "categories",
     "dynamicprice",
+    "discount",
     "approximatelycost",
     "cps",
 )
@@ -365,7 +368,8 @@ class Catalog:
     def price_label(self, slug: str) -> str:
         parsed = self.schema(slug)
         if parsed is not None and parsed.price_rows:
-            return pricing.summary_label({"price_rows": parsed.price_rows, "estimated_cost": parsed.estimated_cost})
+            shown = {"price_rows": parsed.price_rows, "discount": parsed.discount_percent}
+            return pricing.summary_label(shown)
         row = self.row(slug)
         return pricing.summary_label(row) if row else ""
 
@@ -377,6 +381,15 @@ class Catalog:
         with self._lock:
             self._lists[category] = rows
             self._listed_at[category] = time.time()
+            for row in rows:
+                # A model's settings are read once and kept. Their prices and discount follow the lists.
+                kept = self._tools.get(row["slug"])
+                if kept is not None:
+                    listed = {"discount": row["discount"]}
+                    if row["price_rows"]:
+                        listed["dynamicprice"] = row["price_rows"]
+                    self._tools[row["slug"]] = kept = {**kept, **listed}
+                    self._parsed[row["slug"]] = schema.parse_tool(kept)
             self.version += 1
 
     def store_tool(self, tool: dict) -> schema.ModelSchema:

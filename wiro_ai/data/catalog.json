@@ -11,6 +11,7 @@
      "image-to-3d"
     ],
     "description": "Pixal3D converts a single image into a textured 3D GLB mesh. It uses pixel-to-3D back-projection so geometry stays aligned to the input view.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -30,7 +31,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 877,
+    "runs": 750,
     "slug": "tencentarc/pixal3d",
     "title": "Pixal3D Image-to-3D GLB Generator"
    },
@@ -44,6 +45,7 @@
      "image-to-3d"
     ],
     "description": "Convert a single image into a detailed, textured 3D mesh with Microsoft's Trellis-2. It exports a GLB with PBR materials at 512, 1024 or 1536 voxel resolution.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -71,7 +73,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 1553,
+    "runs": 2328,
     "slug": "microsoft/trellis-2",
     "title": "Trellis-2 3D Mesh Generator"
    },
@@ -84,6 +86,7 @@
      "image-to-3d"
     ],
     "description": "Hunyuan3D-2.1 is Tencent's open image-to-3D model: one picture in, a GLB mesh out, with optional PBR materials (base color, metallic, roughness) for game engines and 3D tools.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -103,7 +106,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 858,
+    "runs": 953,
     "slug": "tencent/hunyuan3d-2-1",
     "title": "Hunyuan3D-2.1 3D Model Generator"
    },
@@ -116,6 +119,7 @@
      "image-compare"
     ],
     "description": "SAM 3D Body by Meta turns one photo into 3D bodies of the people in it, in the pose the photo caught. You get a rigged GLB, the photo with the bodies drawn on it, and 70 keypoints per person as JSON.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -124,7 +128,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 318,
+    "runs": 390,
     "slug": "facebook/sam-3d-body",
     "title": "SAM 3D Body: Photo to 3D Human Mesh"
    },
@@ -137,6 +141,7 @@
      "splat-3d"
     ],
     "description": "Idol by Sperid Labs turns one picture of an object into a 3D Gaussian splat you can turn and zoom, saved as a standard PLY file, with an optional turntable video. Quality and Fast modes, from 32K to 1M Gaussians.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -154,7 +159,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 189,
+    "runs": 327,
     "slug": "speridlabs/idol",
     "title": "Idol: Image to 3D Gaussian Splat"
    },
@@ -167,6 +172,7 @@
      "splat-3d"
     ],
     "description": "Reconstruct a 3D scene from multi-view photos or a short video. Produces 3D Gaussian splats with depth maps and cameras, plus a colored point cloud.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -175,7 +181,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 378,
+    "runs": 332,
     "slug": "tencent/hy-world-2-0-world-reconstruction",
     "title": "HY-World 2.0 World Reconstruction"
    }
@@ -194,6 +200,7 @@
      "cutout"
     ],
     "description": "Remove image backgrounds and get a clean transparent PNG cutout. Ideogram’s generative matting keeps hair, glass, and fine text edges crisp.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -202,7 +209,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 1659,
+    "runs": 1713,
     "slug": "ideogram/remove-background",
     "title": "Ideogram Remove Background (Transparent PNG)"
    },
@@ -219,6 +226,7 @@
      "cutout"
     ],
     "description": "Cuts the main subject out of a photo and returns it on a transparent background at the original size. BiRefNet is a high-resolution segmentation model that uses gradient maps to keep fine edges.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -227,7 +235,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 2691,
+    "runs": 2755,
     "slug": "zhengpeng7/birefnet",
     "title": "Image Background Remover"
    },
@@ -245,6 +253,7 @@
      "utils"
     ],
     "description": "Removes the background from photos and returns each subject as a PNG cutout with transparency. One run takes up to 30 images.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -253,7 +262,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 111409,
+    "runs": 111500,
     "slug": "wiro/remove-background",
     "title": "Remove Background AI Tool"
    },
@@ -268,6 +277,7 @@
      "quick-showcase"
     ],
     "description": "BEN3 Video removes the background from a video, frame by frame, and returns a transparent WebM, the subject on a solid color as an MP4, or the black and white mask. The sound and frame rate are kept; up to 2 minutes per video.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -277,7 +287,7 @@
       "priceMethod": "per-input-video-second"
      }
     ],
-    "runs": 139,
+    "runs": 183,
     "slug": "pramallc/ben3-video",
     "title": "BEN3 Video Background Removal"
    },
@@ -292,6 +302,7 @@
      "quick-showcase"
     ],
     "description": "BEN3 removes the background from photos and returns each subject as a PNG cutout at the photo's own size, on a transparent background, a solid color or as a black and white mask. Up to 100 images per run.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -300,7 +311,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 433,
+    "runs": 794,
     "slug": "pramallc/ben3",
     "title": "BEN3 Image Background Removal"
    },
@@ -316,6 +327,7 @@
      "cutout"
     ],
     "description": "RMBG-2.0 removes image backgrounds with an 8-bit alpha matte for smooth edges. Built by BRIA AI for production cutouts trained on licensed data.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -324,7 +336,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 4675,
+    "runs": 4799,
     "slug": "briaai/rmbg-2-0",
     "title": "RMBG 2.0 Image Background Removal (BRIA AI)"
    }
@@ -346,6 +358,7 @@
      "image-compare"
     ],
     "description": "Google's Gemini 3 Pro Image (Nano Banana Pro) creates and edits images at 1K, 2K or 4K from a prompt and up to 14 references, aimed at legible text, charts and dense layouts.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -370,7 +383,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 203744,
+    "runs": 208226,
     "slug": "google/nano-banana-pro",
     "title": "Nano Banana Pro API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -390,6 +403,7 @@
      "image-compare"
     ],
     "description": "Gemini 3.1 Flash Image from Google: generation and editing with up to 14 references, output from 512px to 4K, and aspect ratios as extreme as 8:1 and 1:8.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -421,7 +435,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 154243,
+    "runs": 156943,
     "slug": "google/nano-banana-2",
     "title": "Nano-Banana-2 Image Editing Tool"
    },
@@ -441,6 +455,7 @@
      "image-compare"
     ],
     "description": "Text-to-image and photo editing from Google's Gemini 2.5 Flash Image. It edits or merges up to 3 photos from a plain-language instruction and keeps a character's look consistent across edits.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -449,7 +464,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 543852,
+    "runs": 546136,
     "slug": "google/nano-banana",
     "title": "Nano Banana API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -467,6 +482,7 @@
      "image-compare"
     ],
     "description": "ByteDance image model that generates and edits pictures from a prompt. It takes up to 14 reference images and can return a set of up to 15 related images in one run.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -475,7 +491,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 4585,
+    "runs": 4593,
     "slug": "bytedance/seedream-v4",
     "title": "Seedream 4.0"
    },
@@ -495,6 +511,7 @@
      "image-compare"
     ],
     "description": "Nano Banana 2.1 Advanced by Google generates and edits images with up to 14 references, optional Web or Image Search grounding, and 1K to 4K output.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -570,7 +587,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 9888,
+    "runs": 11023,
     "slug": "google/nano-banana-2-1-advanced",
     "title": "Nano Banana 2.1 Advanced (Google)"
    },
@@ -588,8 +605,153 @@
      "image-compare"
     ],
     "description": "ByteDance Seedream V5 Pro generates images from text and edits a base image using up to 10 references. It’s tuned for infographics, layouts, and clear typography.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:2",
+       "resolution": "1k"
+      },
+      "price": 0.048,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:2",
+       "resolution": "2k"
+      },
+      "price": 0.093,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:3",
+       "resolution": "1k"
+      },
+      "price": 0.051,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:3",
+       "resolution": "2k"
+      },
+      "price": 0.096,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:4",
+       "resolution": "1k"
+      },
+      "price": 0.054,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:4",
+       "resolution": "2k"
+      },
+      "price": 0.099,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:5",
+       "resolution": "1k"
+      },
+      "price": 0.057,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:5",
+       "resolution": "2k"
+      },
+      "price": 0.102,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:6",
+       "resolution": "1k"
+      },
+      "price": 0.06,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:6",
+       "resolution": "2k"
+      },
+      "price": 0.105,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:7",
+       "resolution": "1k"
+      },
+      "price": 0.063,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:7",
+       "resolution": "2k"
+      },
+      "price": 0.108,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:8",
+       "resolution": "1k"
+      },
+      "price": 0.066,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:8",
+       "resolution": "2k"
+      },
+      "price": 0.111,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:9",
+       "resolution": "1k"
+      },
+      "price": 0.069,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:9",
+       "resolution": "2k"
+      },
+      "price": 0.114,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:10",
+       "resolution": "1k"
+      },
+      "price": 0.072,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:10",
+       "resolution": "2k"
+      },
+      "price": 0.117,
+      "priceMethod": "per-run"
+     },
      {
       "inputs": {
        "resolution": "1k"
@@ -605,7 +767,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 18618,
+    "runs": 20106,
     "slug": "bytedance/seedream-v5-pro",
     "title": "Seedream V5 Pro by ByteDance (Image)"
    },
@@ -625,6 +787,7 @@
      "image-compare"
     ],
     "description": "Nano Banana 2.1 by Google generates and edits images from text and reference photos. It supports multi-image fusion, sharp text rendering, and up to 4K output.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -649,7 +812,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 63062,
+    "runs": 70462,
     "slug": "google/nano-banana-2-1",
     "title": "Nano Banana 2.1 Image Generator (Google)"
    },
@@ -666,24 +829,25 @@
      "image-compare"
     ],
     "description": "Alibaba’s Qwen Image 3.0 Pro generates and edits PNG images from long prompts and up to 3 reference images, built for dense layouts and small text.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
       "inputs": {
-       "size": "1K"
+       "resolution": "1K"
       },
       "price": 0.05,
       "priceMethod": "per-output-file"
      },
      {
       "inputs": {
-       "size": "2K"
+       "resolution": "2K"
       },
       "price": 0.085,
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 4590,
+    "runs": 4801,
     "slug": "alibaba/qwen-image-3-0-pro",
     "title": "Alibaba Qwen Image 3.0 Pro"
    },
@@ -699,6 +863,7 @@
      "image-compare"
     ],
     "description": "xAI’s Grok Imagine Image generates images from prompts and can edit a source image using instructions. Pick an aspect ratio, 1K or 2K, and 1–10 samples.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -707,7 +872,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 5704,
+    "runs": 6024,
     "slug": "xai/grok-imagine-image",
     "title": "Grok Imagine Image by xAI"
    },
@@ -725,6 +890,7 @@
      "image-compare"
     ],
     "description": "Seedream 4.5 is ByteDance's image generation and editing model. It works from a prompt and up to 14 reference images, keeps faces, lighting and color tone from the references, and outputs at 2K or 4K.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -733,7 +899,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 38193,
+    "runs": 38905,
     "slug": "bytedance/seedream-v4-5",
     "title": "Seedream 4.5"
    },
@@ -750,6 +916,7 @@
      "image-compare"
     ],
     "description": "Black Forest Labs' FLUX.2 [flex] generates and edits images from a prompt and up to 8 reference images, and lets you set steps and guidance yourself. It is specialized for legible text and small details.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -771,7 +938,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 810,
+    "runs": 825,
     "slug": "black-forest-labs/flux-2-flex",
     "title": "FLUX.2 Flex"
    },
@@ -788,6 +955,7 @@
      "image-compare"
     ],
     "description": "FLUX.2 [pro], from Black Forest Labs, generates images from a prompt or edits and combines up to 8 reference photos in one request. Width and height are set in pixels, up to 2048 each.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -809,7 +977,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 7952,
+    "runs": 8340,
     "slug": "black-forest-labs/flux-2-pro",
     "title": "FLUX.2 Pro"
    },
@@ -824,6 +992,7 @@
      "wiro-models"
     ],
     "description": "Create store-ready promo images from your real app screenshots. Pick Apple App Store or Google Play, then control background gradients, font, and text color.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -832,7 +1001,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 362,
+    "runs": 291,
     "slug": "wiro/store-image-generator",
     "title": "Store Image Generator for App Listings"
    },
@@ -852,6 +1021,7 @@
      "input-compare"
     ],
     "description": "Dresses the person in one photo in up to two garments or accessories from other photos. Keep the original scene or restage it in a studio, indoor or outdoor setting, and get a still image, a short clip or both.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -876,9 +1046,61 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 1451,
+    "runs": 1459,
     "slug": "wiro/virtual-try-on",
     "title": "Virtual Try-on"
+   },
+   {
+    "categories": [
+     "tool",
+     "partner",
+     "google",
+     "image-to-image",
+     "quick-showcase",
+     "text-to-image",
+     "price-list",
+     "fast-inference",
+     "image-editing",
+     "use-agent",
+     "nogpu-pipeline",
+     "image-compare"
+    ],
+    "description": "Nano Banana 3 by Google generates and edits images from a prompt and up to 14 references, with native transparent backgrounds and 1K to 8K output.",
+    "discount": null,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {
+       "resolution": "1K"
+      },
+      "price": 0.0336,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "resolution": "2K"
+      },
+      "price": 0.0504,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "resolution": "4K"
+      },
+      "price": 0.1134,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "resolution": "8K"
+      },
+      "price": 0.3402,
+      "priceMethod": "per-run"
+     }
+    ],
+    "runs": 27915,
+    "slug": "google/nano-banana-3",
+    "title": "Nano Banana 3 (Google)"
    },
    {
     "categories": [
@@ -894,6 +1116,7 @@
      "image-compare"
     ],
     "description": "Seedream 5.5 Advanced by ByteDance generates or edits images from a text prompt and up to 10 reference images, with RGBA transparency and stable multi-turn changes.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -921,7 +1144,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 13115,
+    "runs": 19049,
     "slug": "bytedance/seedream-5-5-advanced",
     "title": "Seedream 5.5 Advanced (ByteDance)"
    },
@@ -941,6 +1164,7 @@
      "input-compare"
     ],
     "description": "Places one product photo on a styled studio backdrop for store listings and banners. Choose from 9 backdrop and shadow styles, such as Golden Hour Shadow or Cool Minimal Spotlight, and 10 aspect ratios.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -949,7 +1173,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 4901,
+    "runs": 4955,
     "slug": "wiro/shopify-template",
     "title": "Shopify Template Generator"
    },
@@ -971,6 +1195,7 @@
      "input-compare"
     ],
     "description": "Generate realistic virtual try-on images and videos for fashion products using AI. Supports multiple garment uploads and photography styles.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -995,7 +1220,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 28573,
+    "runs": 29654,
     "slug": "wiro/virtual-try-on-v2",
     "title": "Virtual Try-On V2"
    },
@@ -1013,6 +1238,7 @@
      "image-compare"
     ],
     "description": "FLUX.2 [dev] is a 32 billion parameter rectified flow transformer from Black Forest Labs that generates, edits and combines images from text instructions, with up to 5 reference images per run.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -1021,7 +1247,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 10069,
+    "runs": 10081,
     "slug": "wiro/flux-2-dev",
     "title": "FLUX.2 Dev"
    },
@@ -1039,6 +1265,7 @@
      "image-compare"
     ],
     "description": "P-Image-Edit is Pruna's image editing model. You upload one to five photos and describe the change in plain words, from a new wall material to a beach cleared of people.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -1047,7 +1274,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 1009,
+    "runs": 856,
     "slug": "pruna/p-image-edit",
     "title": "Pruna P-Image Edit Image-to-Image API, Pricing and Docs"
    },
@@ -1066,6 +1293,7 @@
      "input-compare"
     ],
     "description": "Save time and production costs with AI Product Photoshoot. Generate polished product images featuring adaptive lighting, varied angles, and contextual scenes. Ideal for online stores, marketing teams, and agencies looking to accelerate content creation with consistent, high-quality visuals.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -1090,7 +1318,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 2075,
+    "runs": 2099,
     "slug": "wiro/product-photoshoot",
     "title": "Product Photoshoot"
    },
@@ -1106,6 +1334,7 @@
      "image-compare"
     ],
     "description": "OpenAI’s GPT Image 2.6 Sunburst Custom generates images, performs precise edits with masks or markup, and can create short animated GIF loops.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -1188,7 +1417,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 3979,
+    "runs": 5432,
     "slug": "openai/gpt-image-2-6-sunburst-custom",
     "title": "GPT Image 2.6 Sunburst Custom"
    },
@@ -1205,6 +1434,7 @@
      "RTX-PRO-6000"
     ],
     "description": "Qwen-Image-2.1 is Qwen’s open-weight 7B model for text-to-image and image editing. It supports 2K PNG output, including native RGBA transparency.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -1344,7 +1574,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 3129,
+    "runs": 3334,
     "slug": "qwen/qwen-image-2-1",
     "title": "Qwen Image 2.1"
    },
@@ -1360,6 +1590,7 @@
      "image-compare"
     ],
     "description": "A custom Sunburst build of OpenAI GPT Image 2.5 for high-fidelity image generation and precise edits with masks, transparency options, and custom sizes up to 4K.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -1427,7 +1658,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 17952,
+    "runs": 18824,
     "slug": "openai/gpt-image-2-5-sunburst-custom",
     "title": "GPT Image 2.5 Sunburst (Custom)"
    },
@@ -1443,6 +1674,7 @@
      "image-compare"
     ],
     "description": "OpenAI’s GPT Image 2.5 Sunburst generates and edits images with tight control using prompts, reference photos, and optional masks. Supports transparent output and up to 4K.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -1452,7 +1684,8 @@
        "resolution": "1k"
       },
       "price": 0.006,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1461,7 +1694,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1470,7 +1704,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1479,7 +1714,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1488,7 +1724,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1497,7 +1734,8 @@
        "resolution": "1k"
       },
       "price": 0.003,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1506,7 +1744,8 @@
        "resolution": "1k"
       },
       "price": 0.003,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1515,7 +1754,8 @@
        "resolution": "1k"
       },
       "price": 0.013,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1524,7 +1764,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1533,7 +1774,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1542,7 +1784,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1551,7 +1794,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1560,7 +1804,8 @@
        "resolution": "1k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1569,7 +1814,8 @@
        "resolution": "1k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1578,7 +1824,8 @@
        "resolution": "1k"
       },
       "price": 0.053,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1587,7 +1834,8 @@
        "resolution": "1k"
       },
       "price": 0.041,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1596,7 +1844,8 @@
        "resolution": "1k"
       },
       "price": 0.041,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1605,7 +1854,8 @@
        "resolution": "1k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1614,7 +1864,8 @@
        "resolution": "1k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1623,7 +1874,8 @@
        "resolution": "1k"
       },
       "price": 0.028,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1632,7 +1884,8 @@
        "resolution": "1k"
       },
       "price": 0.028,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1641,7 +1894,8 @@
        "resolution": "1k"
       },
       "price": 0.094,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1650,7 +1904,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1659,7 +1914,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1668,7 +1924,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1677,7 +1934,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1686,7 +1944,8 @@
        "resolution": "1k"
       },
       "price": 0.05,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1695,7 +1954,8 @@
        "resolution": "1k"
       },
       "price": 0.05,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1704,7 +1964,8 @@
        "resolution": "1k"
       },
       "price": 0.211,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1713,7 +1974,8 @@
        "resolution": "1k"
       },
       "price": 0.165,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1722,7 +1984,8 @@
        "resolution": "1k"
       },
       "price": 0.165,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1731,7 +1994,8 @@
        "resolution": "1k"
       },
       "price": 0.167,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1740,7 +2004,8 @@
        "resolution": "1k"
       },
       "price": 0.167,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1749,7 +2014,8 @@
        "resolution": "1k"
       },
       "price": 0.114,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1758,7 +2024,8 @@
        "resolution": "1k"
       },
       "price": 0.114,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1767,7 +2034,8 @@
        "resolution": "2k"
       },
       "price": 0.012,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1776,7 +2044,8 @@
        "resolution": "2k"
       },
       "price": 0.008,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1785,7 +2054,8 @@
        "resolution": "2k"
       },
       "price": 0.008,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1794,7 +2064,8 @@
        "resolution": "2k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1803,7 +2074,8 @@
        "resolution": "2k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1812,7 +2084,8 @@
        "resolution": "2k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1821,7 +2094,8 @@
        "resolution": "2k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1830,7 +2104,8 @@
        "resolution": "2k"
       },
       "price": 0.027,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1839,7 +2114,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1848,7 +2124,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1857,7 +2134,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1866,7 +2144,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1875,7 +2154,8 @@
        "resolution": "2k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1884,7 +2164,8 @@
        "resolution": "2k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1893,7 +2174,8 @@
        "resolution": "2k"
       },
       "price": 0.107,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1902,7 +2184,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1911,7 +2194,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1920,7 +2204,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1929,7 +2214,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1938,7 +2224,8 @@
        "resolution": "2k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1947,7 +2234,8 @@
        "resolution": "2k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1956,7 +2244,8 @@
        "resolution": "2k"
       },
       "price": 0.19,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1965,7 +2254,8 @@
        "resolution": "2k"
       },
       "price": 0.121,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1974,7 +2264,8 @@
        "resolution": "2k"
       },
       "price": 0.121,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1983,7 +2274,8 @@
        "resolution": "2k"
       },
       "price": 0.119,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -1992,7 +2284,8 @@
        "resolution": "2k"
       },
       "price": 0.119,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2001,7 +2294,8 @@
        "resolution": "2k"
       },
       "price": 0.075,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2010,7 +2304,8 @@
        "resolution": "2k"
       },
       "price": 0.075,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2019,7 +2314,8 @@
        "resolution": "2k"
       },
       "price": 0.428,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2028,7 +2324,8 @@
        "resolution": "2k"
       },
       "price": 0.269,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2037,7 +2334,8 @@
        "resolution": "2k"
       },
       "price": 0.269,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2046,7 +2344,8 @@
        "resolution": "2k"
       },
       "price": 0.267,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2055,7 +2354,8 @@
        "resolution": "2k"
       },
       "price": 0.267,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2064,7 +2364,8 @@
        "resolution": "2k"
       },
       "price": 0.17,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2073,7 +2374,8 @@
        "resolution": "2k"
       },
       "price": 0.17,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2082,7 +2384,8 @@
        "resolution": "4k"
       },
       "price": 0.02,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2091,7 +2394,8 @@
        "resolution": "4k"
       },
       "price": 0.013,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2100,7 +2404,8 @@
        "resolution": "4k"
       },
       "price": 0.013,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2109,7 +2414,8 @@
        "resolution": "4k"
       },
       "price": 0.014,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2118,7 +2424,8 @@
        "resolution": "4k"
       },
       "price": 0.014,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2127,7 +2434,8 @@
        "resolution": "4k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2136,7 +2444,8 @@
        "resolution": "4k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2145,7 +2454,8 @@
        "resolution": "4k"
       },
       "price": 0.044,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2154,7 +2464,8 @@
        "resolution": "4k"
       },
       "price": 0.029,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2163,7 +2474,8 @@
        "resolution": "4k"
       },
       "price": 0.029,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2172,7 +2484,8 @@
        "resolution": "4k"
       },
       "price": 0.031,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2181,7 +2494,8 @@
        "resolution": "4k"
       },
       "price": 0.031,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2190,7 +2504,8 @@
        "resolution": "4k"
       },
       "price": 0.026,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2199,7 +2514,8 @@
        "resolution": "4k"
       },
       "price": 0.026,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2208,7 +2524,8 @@
        "resolution": "4k"
       },
       "price": 0.178,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2217,7 +2534,8 @@
        "resolution": "4k"
       },
       "price": 0.115,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2226,7 +2544,8 @@
        "resolution": "4k"
       },
       "price": 0.115,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2235,7 +2554,8 @@
        "resolution": "4k"
       },
       "price": 0.125,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2244,7 +2564,8 @@
        "resolution": "4k"
       },
       "price": 0.125,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2253,7 +2574,8 @@
        "resolution": "4k"
       },
       "price": 0.1,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2262,7 +2584,8 @@
        "resolution": "4k"
       },
       "price": 0.1,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2271,7 +2594,8 @@
        "resolution": "4k"
       },
       "price": 0.316,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2280,7 +2604,8 @@
        "resolution": "4k"
       },
       "price": 0.206,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2289,7 +2614,8 @@
        "resolution": "4k"
       },
       "price": 0.206,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2298,7 +2624,8 @@
        "resolution": "4k"
       },
       "price": 0.223,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2307,7 +2634,8 @@
        "resolution": "4k"
       },
       "price": 0.223,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2316,7 +2644,8 @@
        "resolution": "4k"
       },
       "price": 0.178,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2325,7 +2654,8 @@
        "resolution": "4k"
       },
       "price": 0.178,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2334,7 +2664,8 @@
        "resolution": "4k"
       },
       "price": 0.712,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2343,7 +2674,8 @@
        "resolution": "4k"
       },
       "price": 0.459,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2352,7 +2684,8 @@
        "resolution": "4k"
       },
       "price": 0.459,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2361,7 +2694,8 @@
        "resolution": "4k"
       },
       "price": 0.502,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2370,7 +2704,8 @@
        "resolution": "4k"
       },
       "price": 0.502,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2379,7 +2714,8 @@
        "resolution": "4k"
       },
       "price": 0.4,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2388,10 +2724,11 @@
        "resolution": "4k"
       },
       "price": 0.4,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      }
     ],
-    "runs": 51403,
+    "runs": 58913,
     "slug": "openai/gpt-image-2-5-sunburst",
     "title": "GPT Image 2.5 Sunburst (OpenAI)"
    },
@@ -2407,6 +2744,7 @@
      "image-compare"
     ],
     "description": "Generate and edit images with GPT Image 2.5 Flare from OpenAI. Use reference images, optional masks, size controls, and PNG/JPEG/WEBP outputs.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -2416,7 +2754,8 @@
        "resolution": "1k"
       },
       "price": 0.006,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2425,7 +2764,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2434,7 +2774,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2443,7 +2784,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2452,7 +2794,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2461,7 +2804,8 @@
        "resolution": "1k"
       },
       "price": 0.003,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2470,7 +2814,8 @@
        "resolution": "1k"
       },
       "price": 0.003,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2479,7 +2824,8 @@
        "resolution": "1k"
       },
       "price": 0.013,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2488,7 +2834,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2497,7 +2844,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2506,7 +2854,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2515,7 +2864,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2524,7 +2874,8 @@
        "resolution": "1k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2533,7 +2884,8 @@
        "resolution": "1k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2542,7 +2894,8 @@
        "resolution": "1k"
       },
       "price": 0.053,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2551,7 +2904,8 @@
        "resolution": "1k"
       },
       "price": 0.041,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2560,7 +2914,8 @@
        "resolution": "1k"
       },
       "price": 0.041,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2569,7 +2924,8 @@
        "resolution": "1k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2578,7 +2934,8 @@
        "resolution": "1k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2587,7 +2944,8 @@
        "resolution": "1k"
       },
       "price": 0.028,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2596,7 +2954,8 @@
        "resolution": "1k"
       },
       "price": 0.028,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2605,7 +2964,8 @@
        "resolution": "1k"
       },
       "price": 0.094,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2614,7 +2974,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2623,7 +2984,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2632,7 +2994,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2641,7 +3004,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2650,7 +3014,8 @@
        "resolution": "1k"
       },
       "price": 0.05,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2659,7 +3024,8 @@
        "resolution": "1k"
       },
       "price": 0.05,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2668,7 +3034,8 @@
        "resolution": "1k"
       },
       "price": 0.211,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2677,7 +3044,8 @@
        "resolution": "1k"
       },
       "price": 0.165,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2686,7 +3054,8 @@
        "resolution": "1k"
       },
       "price": 0.165,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2695,7 +3064,8 @@
        "resolution": "1k"
       },
       "price": 0.167,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2704,7 +3074,8 @@
        "resolution": "1k"
       },
       "price": 0.167,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2713,7 +3084,8 @@
        "resolution": "1k"
       },
       "price": 0.114,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2722,7 +3094,8 @@
        "resolution": "1k"
       },
       "price": 0.114,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2731,7 +3104,8 @@
        "resolution": "2k"
       },
       "price": 0.012,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2740,7 +3114,8 @@
        "resolution": "2k"
       },
       "price": 0.008,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2749,7 +3124,8 @@
        "resolution": "2k"
       },
       "price": 0.008,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2758,7 +3134,8 @@
        "resolution": "2k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2767,7 +3144,8 @@
        "resolution": "2k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2776,7 +3154,8 @@
        "resolution": "2k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2785,7 +3164,8 @@
        "resolution": "2k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2794,7 +3174,8 @@
        "resolution": "2k"
       },
       "price": 0.027,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2803,7 +3184,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2812,7 +3194,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2821,7 +3204,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2830,7 +3214,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2839,7 +3224,8 @@
        "resolution": "2k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2848,7 +3234,8 @@
        "resolution": "2k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2857,7 +3244,8 @@
        "resolution": "2k"
       },
       "price": 0.107,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2866,7 +3254,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2875,7 +3264,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2884,7 +3274,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2893,7 +3284,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2902,7 +3294,8 @@
        "resolution": "2k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2911,7 +3304,8 @@
        "resolution": "2k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2920,7 +3314,8 @@
        "resolution": "2k"
       },
       "price": 0.19,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2929,7 +3324,8 @@
        "resolution": "2k"
       },
       "price": 0.121,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2938,7 +3334,8 @@
        "resolution": "2k"
       },
       "price": 0.121,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2947,7 +3344,8 @@
        "resolution": "2k"
       },
       "price": 0.119,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2956,7 +3354,8 @@
        "resolution": "2k"
       },
       "price": 0.119,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2965,7 +3364,8 @@
        "resolution": "2k"
       },
       "price": 0.075,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2974,7 +3374,8 @@
        "resolution": "2k"
       },
       "price": 0.075,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2983,7 +3384,8 @@
        "resolution": "2k"
       },
       "price": 0.428,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -2992,7 +3394,8 @@
        "resolution": "2k"
       },
       "price": 0.269,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3001,7 +3404,8 @@
        "resolution": "2k"
       },
       "price": 0.269,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3010,7 +3414,8 @@
        "resolution": "2k"
       },
       "price": 0.267,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3019,7 +3424,8 @@
        "resolution": "2k"
       },
       "price": 0.267,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3028,7 +3434,8 @@
        "resolution": "2k"
       },
       "price": 0.17,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3037,7 +3444,8 @@
        "resolution": "2k"
       },
       "price": 0.17,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3046,7 +3454,8 @@
        "resolution": "4k"
       },
       "price": 0.02,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3055,7 +3464,8 @@
        "resolution": "4k"
       },
       "price": 0.013,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3064,7 +3474,8 @@
        "resolution": "4k"
       },
       "price": 0.013,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3073,7 +3484,8 @@
        "resolution": "4k"
       },
       "price": 0.014,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3082,7 +3494,8 @@
        "resolution": "4k"
       },
       "price": 0.014,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3091,7 +3504,8 @@
        "resolution": "4k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3100,7 +3514,8 @@
        "resolution": "4k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3109,7 +3524,8 @@
        "resolution": "4k"
       },
       "price": 0.044,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3118,7 +3534,8 @@
        "resolution": "4k"
       },
       "price": 0.029,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3127,7 +3544,8 @@
        "resolution": "4k"
       },
       "price": 0.029,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3136,7 +3554,8 @@
        "resolution": "4k"
       },
       "price": 0.031,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3145,7 +3564,8 @@
        "resolution": "4k"
       },
       "price": 0.031,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3154,7 +3574,8 @@
        "resolution": "4k"
       },
       "price": 0.026,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3163,7 +3584,8 @@
        "resolution": "4k"
       },
       "price": 0.026,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3172,7 +3594,8 @@
        "resolution": "4k"
       },
       "price": 0.178,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3181,7 +3604,8 @@
        "resolution": "4k"
       },
       "price": 0.115,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3190,7 +3614,8 @@
        "resolution": "4k"
       },
       "price": 0.115,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3199,7 +3624,8 @@
        "resolution": "4k"
       },
       "price": 0.125,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3208,7 +3634,8 @@
        "resolution": "4k"
       },
       "price": 0.125,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3217,7 +3644,8 @@
        "resolution": "4k"
       },
       "price": 0.1,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3226,7 +3654,8 @@
        "resolution": "4k"
       },
       "price": 0.1,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3235,7 +3664,8 @@
        "resolution": "4k"
       },
       "price": 0.316,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3244,7 +3674,8 @@
        "resolution": "4k"
       },
       "price": 0.206,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3253,7 +3684,8 @@
        "resolution": "4k"
       },
       "price": 0.206,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3262,7 +3694,8 @@
        "resolution": "4k"
       },
       "price": 0.223,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3271,7 +3704,8 @@
        "resolution": "4k"
       },
       "price": 0.223,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3280,7 +3714,8 @@
        "resolution": "4k"
       },
       "price": 0.178,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3289,7 +3724,8 @@
        "resolution": "4k"
       },
       "price": 0.178,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3298,7 +3734,8 @@
        "resolution": "4k"
       },
       "price": 0.712,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3307,7 +3744,8 @@
        "resolution": "4k"
       },
       "price": 0.459,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3316,7 +3754,8 @@
        "resolution": "4k"
       },
       "price": 0.459,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3325,7 +3764,8 @@
        "resolution": "4k"
       },
       "price": 0.502,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3334,7 +3774,8 @@
        "resolution": "4k"
       },
       "price": 0.502,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3343,7 +3784,8 @@
        "resolution": "4k"
       },
       "price": 0.4,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -3352,10 +3794,11 @@
        "resolution": "4k"
       },
       "price": 0.4,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      }
     ],
-    "runs": 40394,
+    "runs": 43012,
     "slug": "openai/gpt-image-2-5-flare",
     "title": "GPT Image 2.5 Flare Image Generator"
    },
@@ -3372,6 +3815,7 @@
      "image-compare"
     ],
     "description": "Z.ai's GLM-Image creates and edits pictures by pairing a 9B autoregressive generator with a 7B diffusion decoder. It is built for images that carry a lot of text, such as posters and labeled diagrams.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -3380,7 +3824,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 624,
+    "runs": 631,
     "slug": "zai-org/glm-image",
     "title": "GLM-Image"
    },
@@ -3399,6 +3843,7 @@
      "RTX-PRO-6000"
     ],
     "description": "The undistilled 9B base model of FLUX.2 [klein], for text-to-image and editing with up to 4 reference images, aimed at research and fine-tuning under a non-commercial license.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -3420,7 +3865,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 3424,
+    "runs": 3438,
     "slug": "black-forest-labs/flux-2-klein-base-9b",
     "title": "FLUX.2 Klein Base 9B"
    },
@@ -3435,6 +3880,7 @@
      "image-compare"
     ],
     "description": "Meituan's instruction-based image editor. You describe a change in English or Chinese, and it applies that change while aiming to keep everything you did not mention as it was.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -3443,7 +3889,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 257,
+    "runs": 369,
     "slug": "meituan-longcat/longcat-image-edit",
     "title": "LongCat-Image-Edit"
    },
@@ -3458,6 +3904,7 @@
      "RTX-PRO-6000"
     ],
     "description": "DreamOmni2 edits or composes images from a text instruction plus up to four input pictures. A reference can supply a subject, like a jacket or a pet, or an abstract trait such as a print or a painting style.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -3466,7 +3913,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 373,
+    "runs": 386,
     "slug": "xiabs/dreamomni2",
     "title": "DreamOmni2"
    },
@@ -3480,6 +3927,7 @@
      "panorama-360"
     ],
     "description": "Builds a full 360-degree equirectangular panorama around a single photo, generating the parts of the scene the camera never captured. You set the field of view the photo covers on the sphere.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -3490,7 +3938,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 218,
+    "runs": 213,
     "slug": "tencent/hunyuanworld-image-to-panorama",
     "title": "HunyuanWorld-1.0 Image to Panorama"
    },
@@ -3506,6 +3954,7 @@
      "image-compare"
     ],
     "description": "Edits a photo from a plain-language instruction and can take up to two more images as references, for example a logo to print on a shirt. With no image attached, it creates one from the prompt.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -3514,7 +3963,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 1200,
+    "runs": 1213,
     "slug": "wiro/image-edit-general",
     "title": "Image Edit General"
    },
@@ -3530,6 +3979,7 @@
      "image-compare"
     ],
     "description": "Repairs cracked or faded old photos and returns them in color. There is no prompt: you upload one image and the app redraws it.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -3538,7 +3988,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 452,
+    "runs": 508,
     "slug": "wiro/restore-image",
     "title": "Restore Image"
    },
@@ -3554,6 +4004,7 @@
      "input-compare"
     ],
     "description": "Turns an everyday photo of a person into a business headshot: same face, professional clothing, and a white, black, gray, neutral or office background.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -3562,7 +4013,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 436,
+    "runs": 451,
     "slug": "wiro/professional-headshot",
     "title": "Professional Headshot"
    }
@@ -3584,6 +4035,7 @@
      "image-compare"
     ],
     "description": "Google's Gemini 3 Pro Image (Nano Banana Pro) creates and edits images at 1K, 2K or 4K from a prompt and up to 14 references, aimed at legible text, charts and dense layouts.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -3608,7 +4060,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 203744,
+    "runs": 208226,
     "slug": "google/nano-banana-pro",
     "title": "Nano Banana Pro API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -3628,6 +4080,7 @@
      "image-compare"
     ],
     "description": "Gemini 3.1 Flash Image from Google: generation and editing with up to 14 references, output from 512px to 4K, and aspect ratios as extreme as 8:1 and 1:8.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -3659,7 +4112,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 154243,
+    "runs": 156943,
     "slug": "google/nano-banana-2",
     "title": "Nano-Banana-2 Image Editing Tool"
    },
@@ -3679,6 +4132,7 @@
      "image-compare"
     ],
     "description": "Text-to-image and photo editing from Google's Gemini 2.5 Flash Image. It edits or merges up to 3 photos from a plain-language instruction and keeps a character's look consistent across edits.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -3687,7 +4141,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 543852,
+    "runs": 546136,
     "slug": "google/nano-banana",
     "title": "Nano Banana API: Create Mobile & Web Apps with Nano Banana"
    },
@@ -3705,6 +4159,7 @@
      "image-compare"
     ],
     "description": "ByteDance image model that generates and edits pictures from a prompt. It takes up to 14 reference images and can return a set of up to 15 related images in one run.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -3713,7 +4168,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 4585,
+    "runs": 4593,
     "slug": "bytedance/seedream-v4",
     "title": "Seedream 4.0"
    },
@@ -3733,6 +4188,7 @@
      "image-compare"
     ],
     "description": "Nano Banana 2.1 Advanced by Google generates and edits images with up to 14 references, optional Web or Image Search grounding, and 1K to 4K output.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -3808,98 +4264,9 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 9888,
+    "runs": 11023,
     "slug": "google/nano-banana-2-1-advanced",
     "title": "Nano Banana 2.1 Advanced (Google)"
-   },
-   {
-    "categories": [
-     "tool",
-     "flux",
-     "text-to-image",
-     "bf16",
-     "persistent",
-     "fast-inference"
-    ],
-    "description": "Hunyuan Flux SRPO is FLUX.1 dev (12B) fine-tuned by Tencent Hunyuan with SRPO, a human-preference training method aimed at realism and aesthetic quality without oversaturated color.",
-    "estimated_cost": null,
-    "price_rows": [
-     {
-      "inputs": {
-       "samples": "1"
-      },
-      "price": 0.02,
-      "priceExtra": 0.02,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "2"
-      },
-      "price": 0.04,
-      "priceExtra": 0.04,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "3"
-      },
-      "price": 0.06,
-      "priceExtra": 0.06,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "4"
-      },
-      "price": 0.08,
-      "priceExtra": 0.08,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "5"
-      },
-      "price": 0.1,
-      "priceExtra": 0.1,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "6"
-      },
-      "price": 0.12,
-      "priceExtra": 0.12,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "7"
-      },
-      "price": 0.14,
-      "priceExtra": 0.14,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "8"
-      },
-      "price": 0.16,
-      "priceExtra": 0.16,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     }
-    ],
-    "runs": 538,
-    "slug": "tencent/hunyuan-flux-srpo",
-    "title": "Hunyuan Flux SRPO"
    },
    {
     "categories": [
@@ -3915,8 +4282,153 @@
      "image-compare"
     ],
     "description": "ByteDance Seedream V5 Pro generates images from text and edits a base image using up to 10 references. It’s tuned for infographics, layouts, and clear typography.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:2",
+       "resolution": "1k"
+      },
+      "price": 0.048,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:2",
+       "resolution": "2k"
+      },
+      "price": 0.093,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:3",
+       "resolution": "1k"
+      },
+      "price": 0.051,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:3",
+       "resolution": "2k"
+      },
+      "price": 0.096,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:4",
+       "resolution": "1k"
+      },
+      "price": 0.054,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:4",
+       "resolution": "2k"
+      },
+      "price": 0.099,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:5",
+       "resolution": "1k"
+      },
+      "price": 0.057,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:5",
+       "resolution": "2k"
+      },
+      "price": 0.102,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:6",
+       "resolution": "1k"
+      },
+      "price": 0.06,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:6",
+       "resolution": "2k"
+      },
+      "price": 0.105,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:7",
+       "resolution": "1k"
+      },
+      "price": 0.063,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:7",
+       "resolution": "2k"
+      },
+      "price": 0.108,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:8",
+       "resolution": "1k"
+      },
+      "price": 0.066,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:8",
+       "resolution": "2k"
+      },
+      "price": 0.111,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:9",
+       "resolution": "1k"
+      },
+      "price": 0.069,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:9",
+       "resolution": "2k"
+      },
+      "price": 0.114,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:10",
+       "resolution": "1k"
+      },
+      "price": 0.072,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "inputImage": "QUANTITY:10",
+       "resolution": "2k"
+      },
+      "price": 0.117,
+      "priceMethod": "per-run"
+     },
      {
       "inputs": {
        "resolution": "1k"
@@ -3932,32 +4444,9 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 18618,
+    "runs": 20106,
     "slug": "bytedance/seedream-v5-pro",
     "title": "Seedream V5 Pro by ByteDance (Image)"
-   },
-   {
-    "categories": [
-     "persistent",
-     "model",
-     "text-to-image",
-     "hunyuanworld",
-     "panorama-360"
-    ],
-    "description": "Generates a 360-degree equirectangular panorama from a text prompt, blending the left and right edges so they join when the image wraps around. Tencent built it on FLUX.1 [dev].",
-    "estimated_cost": null,
-    "price_rows": [
-     {
-      "inputs": {},
-      "price": 0.02,
-      "priceExtra": 0.02,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     }
-    ],
-    "runs": 254,
-    "slug": "tencent/hunyuanworld-text-to-panorama",
-    "title": "HunyuanWorld-1.0 Text to Panorama"
    },
    {
     "categories": [
@@ -3966,9 +4455,10 @@
      "text-to-image",
      "bf16",
      "persistent",
-     "price-list"
+     "fast-inference"
     ],
-    "description": "Renders a text prompt with the FLUX.1 checkpoint you pick, such as FLUX.1 [dev], [schnell] or Krea [dev], or with one of your private FLUX.1 fine-tunes.",
+    "description": "Hunyuan Flux SRPO is FLUX.1 dev (12B) fine-tuned by Tencent Hunyuan with SRPO, a human-preference training method aimed at realism and aesthetic quality without oversaturated color.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4044,7 +4534,121 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 4834,
+    "runs": 512,
+    "slug": "tencent/hunyuan-flux-srpo",
+    "title": "Hunyuan Flux SRPO"
+   },
+   {
+    "categories": [
+     "persistent",
+     "model",
+     "text-to-image",
+     "hunyuanworld",
+     "panorama-360"
+    ],
+    "description": "Generates a 360-degree equirectangular panorama from a text prompt, blending the left and right edges so they join when the image wraps around. Tencent built it on FLUX.1 [dev].",
+    "discount": null,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {},
+      "price": 0.02,
+      "priceExtra": 0.02,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     }
+    ],
+    "runs": 235,
+    "slug": "tencent/hunyuanworld-text-to-panorama",
+    "title": "HunyuanWorld-1.0 Text to Panorama"
+   },
+   {
+    "categories": [
+     "tool",
+     "flux",
+     "text-to-image",
+     "bf16",
+     "persistent",
+     "price-list"
+    ],
+    "description": "Renders a text prompt with the FLUX.1 checkpoint you pick, such as FLUX.1 [dev], [schnell] or Krea [dev], or with one of your private FLUX.1 fine-tunes.",
+    "discount": null,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {
+       "samples": "1"
+      },
+      "price": 0.02,
+      "priceExtra": 0.02,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "2"
+      },
+      "price": 0.04,
+      "priceExtra": 0.04,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "3"
+      },
+      "price": 0.06,
+      "priceExtra": 0.06,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "4"
+      },
+      "price": 0.08,
+      "priceExtra": 0.08,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "5"
+      },
+      "price": 0.1,
+      "priceExtra": 0.1,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "6"
+      },
+      "price": 0.12,
+      "priceExtra": 0.12,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "7"
+      },
+      "price": 0.14,
+      "priceExtra": 0.14,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     },
+     {
+      "inputs": {
+       "samples": "8"
+      },
+      "price": 0.16,
+      "priceExtra": 0.16,
+      "priceInput": 0,
+      "priceMethod": "per-output-megapixel"
+     }
+    ],
+    "runs": 4844,
     "slug": "wiro/text-to-image-flux",
     "title": "Flux Text to Image"
    },
@@ -4064,6 +4668,7 @@
      "image-compare"
     ],
     "description": "Nano Banana 2.1 by Google generates and edits images from text and reference photos. It supports multi-image fusion, sharp text rendering, and up to 4K output.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4088,7 +4693,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 63062,
+    "runs": 70462,
     "slug": "google/nano-banana-2-1",
     "title": "Nano Banana 2.1 Image Generator (Google)"
    },
@@ -4105,24 +4710,25 @@
      "image-compare"
     ],
     "description": "Alibaba’s Qwen Image 3.0 Pro generates and edits PNG images from long prompts and up to 3 reference images, built for dense layouts and small text.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
       "inputs": {
-       "size": "1K"
+       "resolution": "1K"
       },
       "price": 0.05,
       "priceMethod": "per-output-file"
      },
      {
       "inputs": {
-       "size": "2K"
+       "resolution": "2K"
       },
       "price": 0.085,
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 4590,
+    "runs": 4801,
     "slug": "alibaba/qwen-image-3-0-pro",
     "title": "Alibaba Qwen Image 3.0 Pro"
    },
@@ -4138,6 +4744,7 @@
      "image-compare"
     ],
     "description": "xAI’s Grok Imagine Image generates images from prompts and can edit a source image using instructions. Pick an aspect ratio, 1K or 2K, and 1–10 samples.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4146,7 +4753,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 5704,
+    "runs": 6024,
     "slug": "xai/grok-imagine-image",
     "title": "Grok Imagine Image by xAI"
    },
@@ -4164,6 +4771,7 @@
      "image-compare"
     ],
     "description": "Seedream 4.5 is ByteDance's image generation and editing model. It works from a prompt and up to 14 reference images, keeps faces, lighting and color tone from the references, and outputs at 2K or 4K.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4172,7 +4780,7 @@
       "priceMethod": "per-output-file"
      }
     ],
-    "runs": 38193,
+    "runs": 38905,
     "slug": "bytedance/seedream-v4-5",
     "title": "Seedream 4.5"
    },
@@ -4189,6 +4797,7 @@
      "image-compare"
     ],
     "description": "Black Forest Labs' FLUX.2 [flex] generates and edits images from a prompt and up to 8 reference images, and lets you set steps and guidance yourself. It is specialized for legible text and small details.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4210,7 +4819,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 810,
+    "runs": 825,
     "slug": "black-forest-labs/flux-2-flex",
     "title": "FLUX.2 Flex"
    },
@@ -4227,6 +4836,7 @@
      "image-compare"
     ],
     "description": "FLUX.2 [pro], from Black Forest Labs, generates images from a prompt or edits and combines up to 8 reference photos in one request. Width and height are set in pixels, up to 2048 each.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4248,9 +4858,126 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 7952,
+    "runs": 8340,
     "slug": "black-forest-labs/flux-2-pro",
     "title": "FLUX.2 Pro"
+   },
+   {
+    "categories": [
+     "tool",
+     "partner",
+     "google",
+     "image-to-image",
+     "quick-showcase",
+     "text-to-image",
+     "price-list",
+     "fast-inference",
+     "image-editing",
+     "use-agent",
+     "nogpu-pipeline",
+     "image-compare"
+    ],
+    "description": "Nano Banana 3 by Google generates and edits images from a prompt and up to 14 references, with native transparent backgrounds and 1K to 8K output.",
+    "discount": null,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "inputs": {
+       "resolution": "1K"
+      },
+      "price": 0.0336,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "resolution": "2K"
+      },
+      "price": 0.0504,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "resolution": "4K"
+      },
+      "price": 0.1134,
+      "priceMethod": "per-run"
+     },
+     {
+      "inputs": {
+       "resolution": "8K"
+      },
+      "price": 0.3402,
+      "priceMethod": "per-run"
+     }
+    ],
+    "runs": 27915,
+    "slug": "google/nano-banana-3",
+    "title": "Nano Banana 3 (Google)"
+   },
+   {
+    "categories": [
+     "tool",
+     "klingai",
+     "partner",
+     "nogpu-pipeline",
+     "quick-showcase",
+     "hero-showcase",
+     "text-to-image",
+     "image-to-image",
+     "image-compare"
+    ],
+    "description": "Generate 2K–8K images from prompts, with up to 10 reference images for identity or style. Create single variations or a connected series for consistent visuals.",
+    "discount": null,
+    "estimated_cost": null,
+    "price_rows": [
+     {
+      "estimate": {
+       "max": {
+        "seriesAmount": 10
+       },
+       "parts": [
+        {
+         "quantity": "samples",
+         "rate": {
+          "by": "resolution",
+          "table": {
+           "2k": 0.063,
+           "4k": 0.094,
+           "8k": 0.157
+          }
+         },
+         "when": "resultType == \"single\""
+        },
+        {
+         "quantity": "seriesAmount",
+         "rate": {
+          "by": "resolution",
+          "table": {
+           "2k": 0.063,
+           "4k": 0.094,
+           "8k": 0.157
+          }
+         },
+         "when": "resultType == \"series\""
+        },
+        {
+         "quantity": "n.inputImage",
+         "rate": 0.003
+        }
+       ],
+       "typical": {
+        "seriesAmount": 6
+       }
+      },
+      "inputs": {},
+      "note": "Billed per output image: $0.063 at 2K, $0.094 at 4K, $0.157 at 8K, plus $0.003 per input image.",
+      "price": 0,
+      "priceMethod": "reported-price"
+     }
+    ],
+    "runs": 927,
+    "slug": "klingai/kling-image-v4-advanced",
+    "title": "Kling Image V4 Advanced (KlingAI)"
    },
    {
     "categories": [
@@ -4266,6 +4993,7 @@
      "image-compare"
     ],
     "description": "Seedream 5.5 Advanced by ByteDance generates or edits images from a text prompt and up to 10 reference images, with RGBA transparency and stable multi-turn changes.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4293,7 +5021,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 13115,
+    "runs": 19049,
     "slug": "bytedance/seedream-5-5-advanced",
     "title": "Seedream 5.5 Advanced (ByteDance)"
    },
@@ -4311,6 +5039,7 @@
      "image-compare"
     ],
     "description": "FLUX.2 [dev] is a 32 billion parameter rectified flow transformer from Black Forest Labs that generates, edits and combines images from text instructions, with up to 5 reference images per run.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4319,7 +5048,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 10069,
+    "runs": 10081,
     "slug": "wiro/flux-2-dev",
     "title": "FLUX.2 Dev"
    },
@@ -4335,6 +5064,7 @@
      "image-to-image"
     ],
     "description": "Generate long-form webpage or product detail page mockups from a written brief, with optional reference images. Choose 1K or 2K output for crisp layout previews.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4393,73 +5123,9 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 131,
+    "runs": 263,
     "slug": "klingai/kling-image-v4-long",
     "title": "Kling Image V4 Long for Page Mockups"
-   },
-   {
-    "categories": [
-     "tool",
-     "klingai",
-     "partner",
-     "nogpu-pipeline",
-     "quick-showcase",
-     "hero-showcase",
-     "text-to-image",
-     "image-to-image",
-     "image-compare"
-    ],
-    "description": "Generate 2K–8K images from prompts, with up to 10 reference images for identity or style. Create single variations or a connected series for consistent visuals.",
-    "estimated_cost": null,
-    "price_rows": [
-     {
-      "estimate": {
-       "max": {
-        "seriesAmount": 10
-       },
-       "parts": [
-        {
-         "quantity": "samples",
-         "rate": {
-          "by": "resolution",
-          "table": {
-           "2k": 0.063,
-           "4k": 0.094,
-           "8k": 0.157
-          }
-         },
-         "when": "resultType == \"single\""
-        },
-        {
-         "quantity": "seriesAmount",
-         "rate": {
-          "by": "resolution",
-          "table": {
-           "2k": 0.063,
-           "4k": 0.094,
-           "8k": 0.157
-          }
-         },
-         "when": "resultType == \"series\""
-        },
-        {
-         "quantity": "n.inputImage",
-         "rate": 0.003
-        }
-       ],
-       "typical": {
-        "seriesAmount": 6
-       }
-      },
-      "inputs": {},
-      "note": "Billed per output image: $0.063 at 2K, $0.094 at 4K, $0.157 at 8K, plus $0.003 per input image.",
-      "price": 0,
-      "priceMethod": "reported-price"
-     }
-    ],
-    "runs": 1054,
-    "slug": "klingai/kling-image-v4-advanced",
-    "title": "Kling Image V4 Advanced (KlingAI)"
    },
    {
     "categories": [
@@ -4473,6 +5139,7 @@
      "image-compare"
     ],
     "description": "MiniMax H3 Image Advanced generates images or edits and combines up to 16 input images. Set 1K to 4K or an exact width and height, and turn prompt expansion on or off.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4539,7 +5206,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 1028,
+    "runs": 1154,
     "slug": "minimax/h3-image-advanced",
     "title": "H3 Image Advanced by MiniMax"
    },
@@ -4555,6 +5222,7 @@
      "image-compare"
     ],
     "description": "OpenAI’s GPT Image 2.6 Sunburst Custom generates images, performs precise edits with masks or markup, and can create short animated GIF loops.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4637,7 +5305,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 3979,
+    "runs": 5432,
     "slug": "openai/gpt-image-2-6-sunburst-custom",
     "title": "GPT Image 2.6 Sunburst Custom"
    },
@@ -4654,6 +5322,7 @@
      "RTX-PRO-6000"
     ],
     "description": "Qwen-Image-2.1 is Qwen’s open-weight 7B model for text-to-image and image editing. It supports 2K PNG output, including native RGBA transparency.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4793,7 +5462,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 3129,
+    "runs": 3334,
     "slug": "qwen/qwen-image-2-1",
     "title": "Qwen Image 2.1"
    },
@@ -4809,6 +5478,7 @@
      "image-compare"
     ],
     "description": "A custom Sunburst build of OpenAI GPT Image 2.5 for high-fidelity image generation and precise edits with masks, transparency options, and custom sizes up to 4K.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4876,7 +5546,7 @@
       "priceMethod": "reported-price"
      }
     ],
-    "runs": 17952,
+    "runs": 18824,
     "slug": "openai/gpt-image-2-5-sunburst-custom",
     "title": "GPT Image 2.5 Sunburst (Custom)"
    },
@@ -4892,6 +5562,7 @@
      "image-compare"
     ],
     "description": "OpenAI’s GPT Image 2.5 Sunburst generates and edits images with tight control using prompts, reference photos, and optional masks. Supports transparent output and up to 4K.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -4901,7 +5572,8 @@
        "resolution": "1k"
       },
       "price": 0.006,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -4910,7 +5582,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -4919,7 +5592,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -4928,7 +5602,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -4937,7 +5612,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -4946,7 +5622,8 @@
        "resolution": "1k"
       },
       "price": 0.003,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -4955,7 +5632,8 @@
        "resolution": "1k"
       },
       "price": 0.003,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -4964,7 +5642,8 @@
        "resolution": "1k"
       },
       "price": 0.013,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -4973,7 +5652,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -4982,7 +5662,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -4991,7 +5672,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5000,7 +5682,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5009,7 +5692,8 @@
        "resolution": "1k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5018,7 +5702,8 @@
        "resolution": "1k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5027,7 +5712,8 @@
        "resolution": "1k"
       },
       "price": 0.053,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5036,7 +5722,8 @@
        "resolution": "1k"
       },
       "price": 0.041,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5045,7 +5732,8 @@
        "resolution": "1k"
       },
       "price": 0.041,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5054,7 +5742,8 @@
        "resolution": "1k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5063,7 +5752,8 @@
        "resolution": "1k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5072,7 +5762,8 @@
        "resolution": "1k"
       },
       "price": 0.028,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5081,7 +5772,8 @@
        "resolution": "1k"
       },
       "price": 0.028,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5090,7 +5782,8 @@
        "resolution": "1k"
       },
       "price": 0.094,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5099,7 +5792,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5108,7 +5802,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5117,7 +5812,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5126,7 +5822,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5135,7 +5832,8 @@
        "resolution": "1k"
       },
       "price": 0.05,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5144,7 +5842,8 @@
        "resolution": "1k"
       },
       "price": 0.05,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5153,7 +5852,8 @@
        "resolution": "1k"
       },
       "price": 0.211,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5162,7 +5862,8 @@
        "resolution": "1k"
       },
       "price": 0.165,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5171,7 +5872,8 @@
        "resolution": "1k"
       },
       "price": 0.165,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5180,7 +5882,8 @@
        "resolution": "1k"
       },
       "price": 0.167,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5189,7 +5892,8 @@
        "resolution": "1k"
       },
       "price": 0.167,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5198,7 +5902,8 @@
        "resolution": "1k"
       },
       "price": 0.114,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5207,7 +5912,8 @@
        "resolution": "1k"
       },
       "price": 0.114,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5216,7 +5922,8 @@
        "resolution": "2k"
       },
       "price": 0.012,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5225,7 +5932,8 @@
        "resolution": "2k"
       },
       "price": 0.008,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5234,7 +5942,8 @@
        "resolution": "2k"
       },
       "price": 0.008,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5243,7 +5952,8 @@
        "resolution": "2k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5252,7 +5962,8 @@
        "resolution": "2k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5261,7 +5972,8 @@
        "resolution": "2k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5270,7 +5982,8 @@
        "resolution": "2k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5279,7 +5992,8 @@
        "resolution": "2k"
       },
       "price": 0.027,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5288,7 +6002,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5297,7 +6012,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5306,7 +6022,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5315,7 +6032,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5324,7 +6042,8 @@
        "resolution": "2k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5333,7 +6052,8 @@
        "resolution": "2k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5342,7 +6062,8 @@
        "resolution": "2k"
       },
       "price": 0.107,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5351,7 +6072,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5360,7 +6082,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5369,7 +6092,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5378,7 +6102,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5387,7 +6112,8 @@
        "resolution": "2k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5396,7 +6122,8 @@
        "resolution": "2k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5405,7 +6132,8 @@
        "resolution": "2k"
       },
       "price": 0.19,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5414,7 +6142,8 @@
        "resolution": "2k"
       },
       "price": 0.121,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5423,7 +6152,8 @@
        "resolution": "2k"
       },
       "price": 0.121,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5432,7 +6162,8 @@
        "resolution": "2k"
       },
       "price": 0.119,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5441,7 +6172,8 @@
        "resolution": "2k"
       },
       "price": 0.119,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5450,7 +6182,8 @@
        "resolution": "2k"
       },
       "price": 0.075,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5459,7 +6192,8 @@
        "resolution": "2k"
       },
       "price": 0.075,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5468,7 +6202,8 @@
        "resolution": "2k"
       },
       "price": 0.428,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5477,7 +6212,8 @@
        "resolution": "2k"
       },
       "price": 0.269,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5486,7 +6222,8 @@
        "resolution": "2k"
       },
       "price": 0.269,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5495,7 +6232,8 @@
        "resolution": "2k"
       },
       "price": 0.267,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5504,7 +6242,8 @@
        "resolution": "2k"
       },
       "price": 0.267,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5513,7 +6252,8 @@
        "resolution": "2k"
       },
       "price": 0.17,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5522,7 +6262,8 @@
        "resolution": "2k"
       },
       "price": 0.17,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5531,7 +6272,8 @@
        "resolution": "4k"
       },
       "price": 0.02,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5540,7 +6282,8 @@
        "resolution": "4k"
       },
       "price": 0.013,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5549,7 +6292,8 @@
        "resolution": "4k"
       },
       "price": 0.013,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5558,7 +6302,8 @@
        "resolution": "4k"
       },
       "price": 0.014,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5567,7 +6312,8 @@
        "resolution": "4k"
       },
       "price": 0.014,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5576,7 +6322,8 @@
        "resolution": "4k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5585,7 +6332,8 @@
        "resolution": "4k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5594,7 +6342,8 @@
        "resolution": "4k"
       },
       "price": 0.044,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5603,7 +6352,8 @@
        "resolution": "4k"
       },
       "price": 0.029,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5612,7 +6362,8 @@
        "resolution": "4k"
       },
       "price": 0.029,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5621,7 +6372,8 @@
        "resolution": "4k"
       },
       "price": 0.031,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5630,7 +6382,8 @@
        "resolution": "4k"
       },
       "price": 0.031,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5639,7 +6392,8 @@
        "resolution": "4k"
       },
       "price": 0.026,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5648,7 +6402,8 @@
        "resolution": "4k"
       },
       "price": 0.026,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5657,7 +6412,8 @@
        "resolution": "4k"
       },
       "price": 0.178,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5666,7 +6422,8 @@
        "resolution": "4k"
       },
       "price": 0.115,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5675,7 +6432,8 @@
        "resolution": "4k"
       },
       "price": 0.115,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5684,7 +6442,8 @@
        "resolution": "4k"
       },
       "price": 0.125,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5693,7 +6452,8 @@
        "resolution": "4k"
       },
       "price": 0.125,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5702,7 +6462,8 @@
        "resolution": "4k"
       },
       "price": 0.1,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5711,7 +6472,8 @@
        "resolution": "4k"
       },
       "price": 0.1,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5720,7 +6482,8 @@
        "resolution": "4k"
       },
       "price": 0.316,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5729,7 +6492,8 @@
        "resolution": "4k"
       },
       "price": 0.206,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5738,7 +6502,8 @@
        "resolution": "4k"
       },
       "price": 0.206,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5747,7 +6512,8 @@
        "resolution": "4k"
       },
       "price": 0.223,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5756,7 +6522,8 @@
        "resolution": "4k"
       },
       "price": 0.223,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5765,7 +6532,8 @@
        "resolution": "4k"
       },
       "price": 0.178,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5774,7 +6542,8 @@
        "resolution": "4k"
       },
       "price": 0.178,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5783,7 +6552,8 @@
        "resolution": "4k"
       },
       "price": 0.712,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5792,7 +6562,8 @@
        "resolution": "4k"
       },
       "price": 0.459,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5801,7 +6572,8 @@
        "resolution": "4k"
       },
       "price": 0.459,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5810,7 +6582,8 @@
        "resolution": "4k"
       },
       "price": 0.502,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5819,7 +6592,8 @@
        "resolution": "4k"
       },
       "price": 0.502,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5828,7 +6602,8 @@
        "resolution": "4k"
       },
       "price": 0.4,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5837,10 +6612,11 @@
        "resolution": "4k"
       },
       "price": 0.4,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      }
     ],
-    "runs": 51403,
+    "runs": 58913,
     "slug": "openai/gpt-image-2-5-sunburst",
     "title": "GPT Image 2.5 Sunburst (OpenAI)"
    },
@@ -5856,6 +6632,7 @@
      "image-compare"
     ],
     "description": "Generate and edit images with GPT Image 2.5 Flare from OpenAI. Use reference images, optional masks, size controls, and PNG/JPEG/WEBP outputs.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -5865,7 +6642,8 @@
        "resolution": "1k"
       },
       "price": 0.006,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5874,7 +6652,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5883,7 +6662,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5892,7 +6672,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5901,7 +6682,8 @@
        "resolution": "1k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5910,7 +6692,8 @@
        "resolution": "1k"
       },
       "price": 0.003,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5919,7 +6702,8 @@
        "resolution": "1k"
       },
       "price": 0.003,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5928,7 +6712,8 @@
        "resolution": "1k"
       },
       "price": 0.013,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5937,7 +6722,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5946,7 +6732,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5955,7 +6742,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5964,7 +6752,8 @@
        "resolution": "1k"
       },
       "price": 0.01,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5973,7 +6762,8 @@
        "resolution": "1k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5982,7 +6772,8 @@
        "resolution": "1k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -5991,7 +6782,8 @@
        "resolution": "1k"
       },
       "price": 0.053,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6000,7 +6792,8 @@
        "resolution": "1k"
       },
       "price": 0.041,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6009,7 +6802,8 @@
        "resolution": "1k"
       },
       "price": 0.041,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6018,7 +6812,8 @@
        "resolution": "1k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6027,7 +6822,8 @@
        "resolution": "1k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6036,7 +6832,8 @@
        "resolution": "1k"
       },
       "price": 0.028,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6045,7 +6842,8 @@
        "resolution": "1k"
       },
       "price": 0.028,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6054,7 +6852,8 @@
        "resolution": "1k"
       },
       "price": 0.094,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6063,7 +6862,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6072,7 +6872,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6081,7 +6882,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6090,7 +6892,8 @@
        "resolution": "1k"
       },
       "price": 0.074,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6099,7 +6902,8 @@
        "resolution": "1k"
       },
       "price": 0.05,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6108,7 +6912,8 @@
        "resolution": "1k"
       },
       "price": 0.05,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6117,7 +6922,8 @@
        "resolution": "1k"
       },
       "price": 0.211,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6126,7 +6932,8 @@
        "resolution": "1k"
       },
       "price": 0.165,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6135,7 +6942,8 @@
        "resolution": "1k"
       },
       "price": 0.165,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6144,7 +6952,8 @@
        "resolution": "1k"
       },
       "price": 0.167,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6153,7 +6962,8 @@
        "resolution": "1k"
       },
       "price": 0.167,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6162,7 +6972,8 @@
        "resolution": "1k"
       },
       "price": 0.114,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6171,7 +6982,8 @@
        "resolution": "1k"
       },
       "price": 0.114,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6180,7 +6992,8 @@
        "resolution": "2k"
       },
       "price": 0.012,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6189,7 +7002,8 @@
        "resolution": "2k"
       },
       "price": 0.008,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6198,7 +7012,8 @@
        "resolution": "2k"
       },
       "price": 0.008,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6207,7 +7022,8 @@
        "resolution": "2k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6216,7 +7032,8 @@
        "resolution": "2k"
       },
       "price": 0.007,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6225,7 +7042,8 @@
        "resolution": "2k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6234,7 +7052,8 @@
        "resolution": "2k"
       },
       "price": 0.005,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6243,7 +7062,8 @@
        "resolution": "2k"
       },
       "price": 0.027,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6252,7 +7072,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6261,7 +7082,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6270,7 +7092,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6279,7 +7102,8 @@
        "resolution": "2k"
       },
       "price": 0.017,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6288,7 +7112,8 @@
        "resolution": "2k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6297,7 +7122,8 @@
        "resolution": "2k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6306,7 +7132,8 @@
        "resolution": "2k"
       },
       "price": 0.107,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6315,7 +7142,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6324,7 +7152,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6333,7 +7162,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6342,7 +7172,8 @@
        "resolution": "2k"
       },
       "price": 0.067,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6351,7 +7182,8 @@
        "resolution": "2k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6360,7 +7192,8 @@
        "resolution": "2k"
       },
       "price": 0.042,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6369,7 +7202,8 @@
        "resolution": "2k"
       },
       "price": 0.19,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6378,7 +7212,8 @@
        "resolution": "2k"
       },
       "price": 0.121,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6387,7 +7222,8 @@
        "resolution": "2k"
       },
       "price": 0.121,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6396,7 +7232,8 @@
        "resolution": "2k"
       },
       "price": 0.119,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6405,7 +7242,8 @@
        "resolution": "2k"
       },
       "price": 0.119,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6414,7 +7252,8 @@
        "resolution": "2k"
       },
       "price": 0.075,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6423,7 +7262,8 @@
        "resolution": "2k"
       },
       "price": 0.075,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6432,7 +7272,8 @@
        "resolution": "2k"
       },
       "price": 0.428,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6441,7 +7282,8 @@
        "resolution": "2k"
       },
       "price": 0.269,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6450,7 +7292,8 @@
        "resolution": "2k"
       },
       "price": 0.269,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6459,7 +7302,8 @@
        "resolution": "2k"
       },
       "price": 0.267,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6468,7 +7312,8 @@
        "resolution": "2k"
       },
       "price": 0.267,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6477,7 +7322,8 @@
        "resolution": "2k"
       },
       "price": 0.17,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6486,7 +7332,8 @@
        "resolution": "2k"
       },
       "price": 0.17,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6495,7 +7342,8 @@
        "resolution": "4k"
       },
       "price": 0.02,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6504,7 +7352,8 @@
        "resolution": "4k"
       },
       "price": 0.013,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6513,7 +7362,8 @@
        "resolution": "4k"
       },
       "price": 0.013,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6522,7 +7372,8 @@
        "resolution": "4k"
       },
       "price": 0.014,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6531,7 +7382,8 @@
        "resolution": "4k"
       },
       "price": 0.014,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6540,7 +7392,8 @@
        "resolution": "4k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6549,7 +7402,8 @@
        "resolution": "4k"
       },
       "price": 0.011,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6558,7 +7412,8 @@
        "resolution": "4k"
       },
       "price": 0.044,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6567,7 +7422,8 @@
        "resolution": "4k"
       },
       "price": 0.029,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6576,7 +7432,8 @@
        "resolution": "4k"
       },
       "price": 0.029,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6585,7 +7442,8 @@
        "resolution": "4k"
       },
       "price": 0.031,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6594,7 +7452,8 @@
        "resolution": "4k"
       },
       "price": 0.031,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6603,7 +7462,8 @@
        "resolution": "4k"
       },
       "price": 0.026,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6612,7 +7472,8 @@
        "resolution": "4k"
       },
       "price": 0.026,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6621,7 +7482,8 @@
        "resolution": "4k"
       },
       "price": 0.178,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6630,7 +7492,8 @@
        "resolution": "4k"
       },
       "price": 0.115,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6639,7 +7502,8 @@
        "resolution": "4k"
       },
       "price": 0.115,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6648,7 +7512,8 @@
        "resolution": "4k"
       },
       "price": 0.125,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6657,7 +7522,8 @@
        "resolution": "4k"
       },
       "price": 0.125,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6666,7 +7532,8 @@
        "resolution": "4k"
       },
       "price": 0.1,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6675,7 +7542,8 @@
        "resolution": "4k"
       },
       "price": 0.1,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6684,7 +7552,8 @@
        "resolution": "4k"
       },
       "price": 0.316,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6693,7 +7562,8 @@
        "resolution": "4k"
       },
       "price": 0.206,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6702,7 +7572,8 @@
        "resolution": "4k"
       },
       "price": 0.206,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6711,7 +7582,8 @@
        "resolution": "4k"
       },
       "price": 0.223,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6720,7 +7592,8 @@
        "resolution": "4k"
       },
       "price": 0.223,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6729,7 +7602,8 @@
        "resolution": "4k"
       },
       "price": 0.178,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6738,7 +7612,8 @@
        "resolution": "4k"
       },
       "price": 0.178,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6747,7 +7622,8 @@
        "resolution": "4k"
       },
       "price": 0.712,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6756,7 +7632,8 @@
        "resolution": "4k"
       },
       "price": 0.459,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6765,7 +7642,8 @@
        "resolution": "4k"
       },
       "price": 0.459,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6774,7 +7652,8 @@
        "resolution": "4k"
       },
       "price": 0.502,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6783,7 +7662,8 @@
        "resolution": "4k"
       },
       "price": 0.502,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6792,7 +7672,8 @@
        "resolution": "4k"
       },
       "price": 0.4,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      },
      {
       "inputs": {
@@ -6801,10 +7682,11 @@
        "resolution": "4k"
       },
       "price": 0.4,
-      "priceMethod": "per-run"
+      "priceInput": 0.01,
+      "priceMethod": "per-output-file"
      }
     ],
-    "runs": 40394,
+    "runs": 43012,
     "slug": "openai/gpt-image-2-5-flare",
     "title": "GPT Image 2.5 Flare Image Generator"
    },
@@ -6818,6 +7700,7 @@
      "RTX-PRO-6000"
     ],
     "description": "Microsoft's 3.8B-parameter text-to-image model, pre-trained on 800 million image-text pairs with long GPT-4.1 captions. It renders at a 1440 or 1024 base size in nine aspect ratios from 1:2 to 2:1.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -6826,7 +7709,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 553,
+    "runs": 413,
     "slug": "microsoft/lens",
     "title": "Microsoft Lens Text-to-Image"
    },
@@ -6843,6 +7726,7 @@
      "image-compare"
     ],
     "description": "Z.ai's GLM-Image creates and edits pictures by pairing a 9B autoregressive generator with a 7B diffusion decoder. It is built for images that carry a lot of text, such as posters and labeled diagrams.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -6851,7 +7735,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 622,
+    "runs": 649,
     "slug": "zai-org/glm-image",
     "title": "GLM-Image"
    },
@@ -6870,6 +7754,7 @@
      "RTX-PRO-6000"
     ],
     "description": "The undistilled 9B base model of FLUX.2 [klein], for text-to-image and editing with up to 4 reference images, aimed at research and fine-tuning under a non-commercial license.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -6891,7 +7776,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 3424,
+    "runs": 3438,
     "slug": "black-forest-labs/flux-2-klein-base-9b",
     "title": "FLUX.2 Klein Base 9B"
    },
@@ -6907,6 +7792,7 @@
      "image-compare"
     ],
     "description": "Edits a photo from a plain-language instruction and can take up to two more images as references, for example a logo to print on a shirt. With no image attached, it creates one from the prompt.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -6915,7 +7801,7 @@
       "priceMethod": "per-run"
      }
     ],
-    "runs": 1200,
+    "runs": 1213,
     "slug": "wiro/image-edit-general",
     "title": "Image Edit General"
    },
@@ -6930,6 +7816,7 @@
      "price-list"
     ],
     "description": "The lighter variant in the HiDream-I1 family: the 17B Full model distilled to 16 reference sampling steps, run with guidance set to 0.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -7005,7 +7892,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 420,
+    "runs": 459,
     "slug": "hidreamai/hidream-i1-fast",
     "title": "HiDreamAI Fast"
    },
@@ -7018,6 +7905,7 @@
      "checkpoint-folder"
     ],
     "description": "The undistilled 17B-parameter HiDream-I1 text-to-image checkpoint. It is the only one of the three built to run with classifier-free guidance, so the guidance scale and negative prompt both shape the image.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -7093,7 +7981,7 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 365,
+    "runs": 373,
     "slug": "hidreamai/hidream-i1-full",
     "title": "HiDreamAI Full"
    },
@@ -7106,6 +7994,7 @@
      "model"
     ],
     "description": "Qwen's 20B-parameter MMDiT text-to-image model. It draws legible English and Chinese text into the picture, from a single shop sign to a multi-line poster.",
+    "discount": null,
     "estimated_cost": null,
     "price_rows": [
      {
@@ -7181,99 +8070,9 @@
       "priceMethod": "per-output-megapixel"
      }
     ],
-    "runs": 704,
+    "runs": 777,
     "slug": "qwen/qwen-image",
     "title": "Qwen Image"
-   },
-   {
-    "categories": [
-     "model",
-     "text-to-image",
-     "flux",
-     "checkpoint-folder",
-     "bf16",
-     "Flux.1-schnell",
-     "persistent"
-    ],
-    "description": "Turns a text prompt into an image in 1 to 4 sampling steps. Black Forest Labs released it under Apache 2.0, so the model and its images can be used commercially.",
-    "estimated_cost": null,
-    "price_rows": [
-     {
-      "inputs": {
-       "samples": "1"
-      },
-      "price": 0.0025,
-      "priceExtra": 0.0025,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "2"
-      },
-      "price": 0.005,
-      "priceExtra": 0.005,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "3"
-      },
-      "price": 0.0075,
-      "priceExtra": 0.0075,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "4"
-      },
-      "price": 0.01,
-      "priceExtra": 0.01,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "5"
-      },
-      "price": 0.0125,
-      "priceExtra": 0.0125,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "6"
-      },
-      "price": 0.015,
-      "priceExtra": 0.015,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "7"
-      },
-      "price": 0.0175,
-      "priceExtra": 0.0175,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     },
-     {
-      "inputs": {
-       "samples": "8"
-      },
-      "price": 0.02,
-      "priceExtra": 0.02,
-      "priceInput": 0,
-      "priceMethod": "per-output-megapixel"
-     }
-    ],
-    "runs": 951,
-    "slug": "black-forest-labs/flux-1-schnell",
-    "title": "FLUX.1 Schnell"
    }
   ]
  },
@@ -7294,6 +8093,7 @@
    "cleanslugproject": "rmbg-2-0",
    "cps": 0,
    "description": "RMBG-2.0 removes image backgrounds with an 8-bit alpha matte for smooth edges. Built by BRIA AI for production cutouts trained on licensed data.",
+   "discount": null,
    "dynamicprice": [
     {
      "inputs": {},
@@ -7344,6 +8144,7 @@
    "cleanslugproject": "seedream-v5-lite",
    "cps": 0,
    "description": "Generate high-quality images using Seedream V5 Lite, supporting both image-to-image and text-to-image transformations with customizable settings.",
+   "discount": null,
    "dynamicprice": [
     {
      "inputs": {},
@@ -7533,6 +8334,7 @@
    "cleanslugproject": "nano-banana-2-1",
    "cps": 0,
    "description": "Nano Banana 2.1 by Google generates and edits images from text and reference photos. It supports multi-image fusion, sharp text rendering, and up to 4K output.",
+   "discount": null,
    "dynamicprice": [
     {
      "inputs": {
@@ -7793,6 +8595,7 @@
    "cleanslugproject": "nano-banana-2-lite",
    "cps": 0,
    "description": "Google’s Nano Banana 2 Lite generates and edits 1K images from text, with optional multi-image references. It’s built for rapid iteration and draft assets.",
+   "discount": null,
    "dynamicprice": [
     {
      "inputs": {},
@@ -7947,6 +8750,7 @@
    "cleanslugproject": "trellis-2",
    "cps": 0,
    "description": "Convert a single image into a detailed, textured 3D mesh with Microsoft's Trellis-2. It exports a GLB with PBR materials at 512, 1024 or 1536 voxel resolution.",
+   "discount": null,
    "dynamicprice": [
     {
      "inputs": {
@@ -8270,6 +9074,7 @@
    "cleanslugproject": "gpt-image-2-6-flare",
    "cps": 0,
    "description": "OpenAI GPT Image 2.6 Flare generates or edits images from text and references. Tune quality, resolution, and complexity for fast creative iteration.",
+   "discount": null,
    "dynamicprice": [
     {
      "inputs": {
@@ -8278,7 +9083,8 @@
       "resolution": "1k"
      },
      "price": 0.025,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8287,7 +9093,8 @@
       "resolution": "1k"
      },
      "price": 0.02,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8296,7 +9103,8 @@
       "resolution": "1k"
      },
      "price": 0.02,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8305,7 +9113,8 @@
       "resolution": "1k"
      },
      "price": 0.02,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8314,7 +9123,8 @@
       "resolution": "1k"
      },
      "price": 0.02,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8323,7 +9133,8 @@
       "resolution": "1k"
      },
      "price": 0.013,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8332,7 +9143,8 @@
       "resolution": "1k"
      },
      "price": 0.013,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8341,7 +9153,8 @@
       "resolution": "1k"
      },
      "price": 0.043,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8350,7 +9163,8 @@
       "resolution": "1k"
      },
      "price": 0.034,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8359,7 +9173,8 @@
       "resolution": "1k"
      },
      "price": 0.034,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8368,7 +9183,8 @@
       "resolution": "1k"
      },
      "price": 0.035,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8377,7 +9193,8 @@
       "resolution": "1k"
      },
      "price": 0.035,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8386,7 +9203,8 @@
       "resolution": "1k"
      },
      "price": 0.024,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8395,7 +9213,8 @@
       "resolution": "1k"
      },
      "price": 0.024,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8404,7 +9223,8 @@
       "resolution": "1k"
      },
      "price": 0.053,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8413,7 +9233,8 @@
       "resolution": "1k"
      },
      "price": 0.041,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8422,7 +9243,8 @@
       "resolution": "1k"
      },
      "price": 0.041,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8431,7 +9253,8 @@
       "resolution": "1k"
      },
      "price": 0.042,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8440,7 +9263,8 @@
       "resolution": "1k"
      },
      "price": 0.042,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8449,7 +9273,8 @@
       "resolution": "1k"
      },
      "price": 0.028,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8458,7 +9283,8 @@
       "resolution": "1k"
      },
      "price": 0.028,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8467,7 +9293,8 @@
       "resolution": "1k"
      },
      "price": 0.094,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8476,7 +9303,8 @@
       "resolution": "1k"
      },
      "price": 0.074,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8485,7 +9313,8 @@
       "resolution": "1k"
      },
      "price": 0.074,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8494,7 +9323,8 @@
       "resolution": "1k"
      },
      "price": 0.074,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8503,7 +9333,8 @@
       "resolution": "1k"
      },
      "price": 0.074,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8512,7 +9343,8 @@
       "resolution": "1k"
      },
      "price": 0.05,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8521,7 +9353,8 @@
       "resolution": "1k"
      },
      "price": 0.05,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8530,7 +9363,8 @@
       "resolution": "1k"
      },
      "price": 0.211,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8539,7 +9373,8 @@
       "resolution": "1k"
      },
      "price": 0.165,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8548,7 +9383,8 @@
       "resolution": "1k"
      },
      "price": 0.165,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8557,7 +9393,8 @@
       "resolution": "1k"
      },
      "price": 0.167,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8566,7 +9403,8 @@
       "resolution": "1k"
      },
      "price": 0.167,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8575,7 +9413,8 @@
       "resolution": "1k"
      },
      "price": 0.114,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8584,7 +9423,8 @@
       "resolution": "1k"
      },
      "price": 0.114,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8593,7 +9433,8 @@
       "resolution": "2k"
      },
      "price": 0.05,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8602,7 +9443,8 @@
       "resolution": "2k"
      },
      "price": 0.032,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8611,7 +9453,8 @@
       "resolution": "2k"
      },
      "price": 0.032,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8620,7 +9463,8 @@
       "resolution": "2k"
      },
      "price": 0.031,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8629,7 +9473,8 @@
       "resolution": "2k"
      },
      "price": 0.031,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8638,7 +9483,8 @@
       "resolution": "2k"
      },
      "price": 0.02,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8647,7 +9493,8 @@
       "resolution": "2k"
      },
      "price": 0.02,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8656,7 +9503,8 @@
       "resolution": "2k"
      },
      "price": 0.088,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8665,7 +9513,8 @@
       "resolution": "2k"
      },
      "price": 0.056,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8674,7 +9523,8 @@
       "resolution": "2k"
      },
      "price": 0.056,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8683,7 +9533,8 @@
       "resolution": "2k"
      },
      "price": 0.055,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8692,7 +9543,8 @@
       "resolution": "2k"
      },
      "price": 0.055,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8701,7 +9553,8 @@
       "resolution": "2k"
      },
      "price": 0.036,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8710,7 +9563,8 @@
       "resolution": "2k"
      },
      "price": 0.036,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8719,7 +9573,8 @@
       "resolution": "2k"
      },
      "price": 0.107,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8728,7 +9583,8 @@
       "resolution": "2k"
      },
      "price": 0.067,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8737,7 +9593,8 @@
       "resolution": "2k"
      },
      "price": 0.067,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8746,7 +9603,8 @@
       "resolution": "2k"
      },
      "price": 0.067,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8755,7 +9613,8 @@
       "resolution": "2k"
      },
      "price": 0.067,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8764,7 +9623,8 @@
       "resolution": "2k"
      },
      "price": 0.042,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8773,7 +9633,8 @@
       "resolution": "2k"
      },
      "price": 0.042,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8782,7 +9643,8 @@
       "resolution": "2k"
      },
      "price": 0.19,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8791,7 +9653,8 @@
       "resolution": "2k"
      },
      "price": 0.121,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8800,7 +9663,8 @@
       "resolution": "2k"
      },
      "price": 0.121,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8809,7 +9673,8 @@
       "resolution": "2k"
      },
      "price": 0.119,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8818,7 +9683,8 @@
       "resolution": "2k"
      },
      "price": 0.119,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8827,7 +9693,8 @@
       "resolution": "2k"
      },
      "price": 0.075,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8836,7 +9703,8 @@
       "resolution": "2k"
      },
      "price": 0.075,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8845,7 +9713,8 @@
       "resolution": "2k"
      },
      "price": 0.428,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8854,7 +9723,8 @@
       "resolution": "2k"
      },
      "price": 0.269,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8863,7 +9733,8 @@
       "resolution": "2k"
      },
      "price": 0.269,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8872,7 +9743,8 @@
       "resolution": "2k"
      },
      "price": 0.267,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8881,7 +9753,8 @@
       "resolution": "2k"
      },
      "price": 0.267,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8890,7 +9763,8 @@
       "resolution": "2k"
      },
      "price": 0.17,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8899,7 +9773,8 @@
       "resolution": "2k"
      },
      "price": 0.17,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8908,7 +9783,8 @@
       "resolution": "4k"
      },
      "price": 0.083,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8917,7 +9793,8 @@
       "resolution": "4k"
      },
      "price": 0.055,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8926,7 +9803,8 @@
       "resolution": "4k"
      },
      "price": 0.055,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8935,7 +9813,8 @@
       "resolution": "4k"
      },
      "price": 0.059,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8944,7 +9823,8 @@
       "resolution": "4k"
      },
      "price": 0.059,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8953,7 +9833,8 @@
       "resolution": "4k"
      },
      "price": 0.047,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8962,7 +9843,8 @@
       "resolution": "4k"
      },
      "price": 0.047,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8971,7 +9853,8 @@
       "resolution": "4k"
      },
      "price": 0.147,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8980,7 +9863,8 @@
       "resolution": "4k"
      },
      "price": 0.095,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8989,7 +9873,8 @@
       "resolution": "4k"
      },
      "price": 0.095,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -8998,7 +9883,8 @@
       "resolution": "4k"
      },
      "price": 0.104,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9007,7 +9893,8 @@
       "resolution": "4k"
      },
      "price": 0.104,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9016,7 +9903,8 @@
       "resolution": "4k"
      },
      "price": 0.086,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9025,7 +9913,8 @@
       "resolution": "4k"
      },
      "price": 0.086,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9034,7 +9923,8 @@
       "resolution": "4k"
      },
      "price": 0.178,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9043,7 +9933,8 @@
       "resolution": "4k"
      },
      "price": 0.115,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9052,7 +9943,8 @@
       "resolution": "4k"
      },
      "price": 0.115,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9061,7 +9953,8 @@
       "resolution": "4k"
      },
      "price": 0.125,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9070,7 +9963,8 @@
       "resolution": "4k"
      },
      "price": 0.125,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9079,7 +9973,8 @@
       "resolution": "4k"
      },
      "price": 0.1,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9088,7 +9983,8 @@
       "resolution": "4k"
      },
      "price": 0.1,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9097,7 +9993,8 @@
       "resolution": "4k"
      },
      "price": 0.316,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9106,7 +10003,8 @@
       "resolution": "4k"
      },
      "price": 0.206,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9115,7 +10013,8 @@
       "resolution": "4k"
      },
      "price": 0.206,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9124,7 +10023,8 @@
       "resolution": "4k"
      },
      "price": 0.223,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9133,7 +10033,8 @@
       "resolution": "4k"
      },
      "price": 0.223,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9142,7 +10043,8 @@
       "resolution": "4k"
      },
      "price": 0.178,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9151,7 +10053,8 @@
       "resolution": "4k"
      },
      "price": 0.178,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9160,7 +10063,8 @@
       "resolution": "4k"
      },
      "price": 0.712,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9169,7 +10073,8 @@
       "resolution": "4k"
      },
      "price": 0.459,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9178,7 +10083,8 @@
       "resolution": "4k"
      },
      "price": 0.459,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9187,7 +10093,8 @@
       "resolution": "4k"
      },
      "price": 0.502,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9196,7 +10103,8 @@
       "resolution": "4k"
      },
      "price": 0.502,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9205,7 +10113,8 @@
       "resolution": "4k"
      },
      "price": 0.4,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     },
     {
      "inputs": {
@@ -9214,7 +10123,8 @@
       "resolution": "4k"
      },
      "price": 0.4,
-     "priceMethod": "per-run"
+     "priceInput": 0.01,
+     "priceMethod": "per-output-file"
     }
    ],
    "parameters": [
@@ -9529,6 +10439,7 @@
    "cleanslugproject": "hunyuan3d-2-1",
    "cps": 0,
    "description": "Hunyuan3D-2.1 is Tencent's open image-to-3D model: one picture in, a GLB mesh out, with optional PBR materials (base color, metallic, roughness) for game engines and 3D tools.",
+   "discount": null,
    "dynamicprice": [
     {
      "inputs": {
@@ -9743,6 +10654,7 @@
    "cleanslugproject": "hy-world-2-0-world-reconstruction",
    "cps": 0,
    "description": "Reconstruct a 3D scene from multi-view photos or a short video. Produces 3D Gaussian splats with depth maps and cameras, plus a colored point cloud.",
+   "discount": null,
    "dynamicprice": [
     {
      "inputs": {},
@@ -10005,6 +10917,7 @@
    "cleanslugproject": "pixal3d",
    "cps": 0,
    "description": "Pixal3D converts a single image into a textured 3D GLB mesh. It uses pixel-to-3D back-projection so geometry stays aligned to the input view.",
+   "discount": null,
    "dynamicprice": [
     {
      "inputs": {
@@ -10330,6 +11243,7 @@
    "cleanslugproject": "remove-background",
    "cps": 0,
    "description": "Removes the background from photos and returns each subject as a PNG cutout with transparency. One run takes up to 30 images.",
+   "discount": null,
    "dynamicprice": [
     {
      "inputs": {},

@@ -8,8 +8,10 @@
 - The charge: the row's priceMethod says what its price buys. per-run is the
   price of the run, per-output-file the price per output file,
   per-input-character per prompt character, per-output-video-second per
-  second of output video. A run that matches no row is billed for its run
-  time; the model's average cost is shown as an estimate.
+  second of output video. A per-output-file row can also have a priceInput,
+  which each input image adds to the price of every output file. A run that
+  matches no row is billed for its run time; the model's average cost is shown
+  as an estimate.
 - The words: a price is followed by Wiro's own words for its method ("per
   second of input audio"), never by the method's id.
 
@@ -22,11 +24,13 @@ import re
 from dataclasses import dataclass
 from typing import Any
 
-from .schema import ModelSchema
+from .schema import ModelSchema, is_url
 
 _QUANTITY = re.compile(r"^QUANTITY:(\d+)$")
 COUNT_KEYS = ("n", "numberOfImages", "numImages", "numOutputs", "numberOfOutputs", "count", "batchSize", "samples")
 DURATION_KEYS = ("duration", "durationSeconds", "length", "seconds", "videoLength", "videoDuration")
+# The fields that hold a run's input images. A mask or a markup image is not one.
+IMAGE_KEYS = ("inputImage", "inputImageUrl", "inputImageMultiple", "inputImageUrlMultiple")
 
 
 @dataclass
@@ -68,6 +72,19 @@ def _count(value: Any) -> int:
     if isinstance(value, (list, tuple)):
         return len([item for item in value if item not in (None, "")])
     return 1
+
+
+def _input_images(params: dict) -> int:
+    """How many input images a run sends: every entry of a list, and every address in a text."""
+    count = 0
+    for value in (params.get(key) for key in IMAGE_KEYS):
+        if isinstance(value, (list, tuple)):
+            count += sum(1 for item in value if str(item or "").strip())
+            continue
+        parts = [part for part in str(value or "").split(",") if part.strip()]
+        # An address can have commas of its own.
+        count += len(parts) if all(is_url(part) for part in parts) else 1
+    return count
 
 
 def _same(expected: Any, actual: Any) -> bool:
@@ -131,6 +148,11 @@ def _first_number(params: dict, keys: tuple) -> float | None:
     return None
 
 
+def _scale(discount: Any) -> float:
+    """What is left of a price after a discount of this many percent."""
+    return 1.0 - min(_positive(discount) or 0.0, 100.0) / 100.0
+
+
 def _note(row: dict) -> str:
     return " ".join(str(row.get("note") or "").split())
 
@@ -155,6 +177,7 @@ def _row_quote(row: dict, params: dict, prompt_chars: int) -> Quote:
             return Quote(0.0, False, "Free", note)
         return Quote(price, False, format_usd(price), note)
     if method == "per-output-file":
+        price += (_positive(row.get("priceInput")) or 0.0) * _input_images(params)
         if price == 0:
             return Quote(0.0, False, "Free", note)
         count = _first_number(params, COUNT_KEYS) or 1
@@ -191,12 +214,17 @@ def _row_quote(row: dict, params: dict, prompt_chars: int) -> Quote:
     return Quote(None, True, "by run time", note)
 
 
-def quote(schema: ModelSchema, params: dict | None = None, *, prompt_chars: int = 0) -> Quote:
-    """What a run with these settings costs, after the caller's discount."""
-    params = params or {}
-    scale = 1.0
-    if schema.discount_percent:
-        scale = 1.0 - schema.discount_percent / 100.0
+def quote(schema: ModelSchema, params: dict | None = None, *, prompt_chars: int = 0, pictures: int = 0) -> Quote:
+    """What a run with these settings costs, after the caller's discount.
+
+    pictures: how many pictures a panel puts in the model's image input itself.
+        Its form has no field for them, so they are not in params.
+    """
+    params = dict(params or {})
+    image = schema.image_param() if pictures else None
+    if image is not None:
+        params[image.id] = (["picture"] * pictures)[: image.max_files]  # None: no cap
+    scale = _scale(schema.discount_percent)
     rows = [row for row in schema.price_rows if isinstance(row, dict)]
     if not rows:
         return _run_time(schema, scale)
@@ -207,7 +235,8 @@ def quote(schema: ModelSchema, params: dict | None = None, *, prompt_chars: int 
     if row is None:
         return _run_time(schema, scale)
     scaled = dict(row)
-    scaled["price"] = (_positive(row.get("price")) or 0.0) * scale
+    for key in ("price", "priceInput"):
+        scaled[key] = (_positive(row.get(key)) or 0.0) * scale
     return _row_quote(scaled, params, prompt_chars)
 
 
@@ -229,10 +258,11 @@ def total(quotes: list) -> Quote:
 
 
 def summary_label(row: dict) -> str:
-    """A short price for a model list row, from its Tool/List record."""
+    """A short price for a model list row after its discount, from its Tool/List record."""
     rows = [r for r in row.get("price_rows") or [] if isinstance(r, dict)]
     flat = ("per-run", "per-output-file")
-    prices = sorted({float(r.get("price") or 0) for r in rows if r.get("priceMethod") in flat})
+    scale = _scale(row.get("discount"))
+    prices = sorted({float(r.get("price") or 0) * scale for r in rows if r.get("priceMethod") in flat})
     if prices:
         unit = "per run" if all(r.get("priceMethod") == "per-run" for r in rows) else "per output file"
         if len(prices) == 1:
@@ -247,4 +277,4 @@ def summary_label(row: dict) -> str:
         }
         return labels.get(method, "varies")
     estimate = _positive(row.get("estimated_cost"))
-    return f"about {format_usd(estimate)}" if estimate else "by run time"
+    return f"about {format_usd(estimate * scale)}" if estimate else "by run time"

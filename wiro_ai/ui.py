@@ -24,14 +24,15 @@ def _wrapped(layout, text: str, context, icon: str = "NONE") -> None:
         layout.label(text=line, icon=icon if index == 0 else ("BLANK1" if icon != "NONE" else "NONE"))
 
 
-def _quote(form):
+def _quote(form, pictures: int = 0):
+    """The price of one run of a form. pictures: how many the panel sends besides the form's own files."""
     model = runtime.catalog.schema(form.slug) if form.slug else None
     if model is None or not forms.ready(form):
         return None
     params = forms.price_params(form, model)
     prompt = model.prompt_param()
     chars = len(params.get(prompt.id, "")) if prompt and isinstance(params.get(prompt.id), str) else 0
-    return pricing.quote(model, params, prompt_chars=chars)
+    return pricing.quote(model, params, prompt_chars=chars, pictures=pictures)
 
 
 def _price_row(layout, quotes: list) -> None:
@@ -157,11 +158,14 @@ class WIRO_AI_PT_generate_3d(bpy.types.Panel):
         _model_box(layout, settings, "mesh_form", "mesh_model", "3D Model", expanded_default=False)
 
         layout.separator()
-        quotes = [_quote(settings.mesh_form)]
+        # The 3D model and the cutout get a picture, also when none is picked or drawn yet.
+        picked = [entry for entry in settings.images if entry.image or entry.path.strip()]
+        pictures = 1 if settings.mode == pipeline.TEXT else max(1, len(picked))
+        quotes = [_quote(settings.mesh_form, pictures)]
         if settings.mode == pipeline.TEXT:
             quotes.append(_quote(settings.reference_form))
         if settings.use_cutout:
-            quotes.append(_quote(settings.cutout_form))
+            quotes.append(_quote(settings.cutout_form, 1))
         _price_row(layout, quotes)
         button = layout.row()
         button.scale_y = 1.5
@@ -241,7 +245,7 @@ class WIRO_AI_PT_texture(bpy.types.Panel):
                 body.prop(settings, "roughness")
                 body.prop(settings, "replace_materials")
         layout.separator()
-        _price_row(layout, [_quote(settings.texture_edit_form if edit else settings.texture_form)])
+        _price_row(layout, [_quote(settings.texture_edit_form, 1) if edit else _quote(settings.texture_form)])
         button = layout.row()
         button.scale_y = 1.5
         button.enabled = runtime.online()
