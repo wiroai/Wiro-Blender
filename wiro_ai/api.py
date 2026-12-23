@@ -72,6 +72,11 @@ class Credentials:
     def uses_signature(self) -> bool:
         return bool(self._secret)
 
+    @property
+    def account(self) -> str:
+        """A short hash of the key, to tell whose prices and balance are kept."""
+        return hashlib.sha256(f"{self._key}\n{self._secret}".encode()).hexdigest()[:16]
+
     def headers(self) -> dict[str, str]:
         """Auth headers for one request, with a fresh nonce for signature projects."""
         headers = {"x-api-key": self._key}
@@ -198,6 +203,11 @@ class Client:
         self.transport = transport or urllib_transport()
         self.timeout = timeout
 
+    @property
+    def account(self) -> str:
+        """Whose answers this client gets: Credentials.account, or "" without a key."""
+        return self.credentials.account if self.credentials else ""
+
     # -- requests ---------------------------------------------------------
 
     def post(
@@ -209,7 +219,7 @@ class Client:
         timeout: float | None = None,
         auth: bool = True,
     ) -> dict:
-        """POST to the API. auth=False is for the public catalog: the key is not sent."""
+        """POST to the API. auth=False is for the public catalog without a key."""
         url = f"{self.base_url}/{path.lstrip('/')}"
         # Cloudflare in front of the API rejects Python's default User-Agent,
         # so every request names the add-on.
@@ -352,6 +362,10 @@ def wait_for_task(
             if should_stop is not None and should_stop():
                 break
             sleep(min(0.25, max(0.0, deadline - clock())))
+
+
+def succeeded(task: dict) -> bool:
+    return task.get("status") == "task_postprocess_end" and str(task.get("pexit", "")).strip() == "0"
 
 
 def ensure_success(task: dict) -> None:

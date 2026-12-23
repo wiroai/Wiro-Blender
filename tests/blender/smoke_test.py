@@ -169,7 +169,6 @@ def main() -> None:
     preferences = importlib.import_module(f"{MODULE}.preferences")
     runtime = importlib.import_module(f"{MODULE}.runtime")
     ui = importlib.import_module(f"{MODULE}.ui")
-    version = importlib.import_module(f"{MODULE}.version")
     panels = ("main", "generate_3d", "import_options", "texture", "run", "queue", "history")
     for name in panels:
         assert hasattr(bpy.types, f"WIRO_AI_PT_{name}"), f"WIRO_AI_PT_{name} not registered"
@@ -179,6 +178,9 @@ def main() -> None:
         outputs=outputs_for,
         statuses=["task_postprocess_end"],
         costs={"google/nano-banana-2-1": "0.0336", "wiro/remove-background": "0.0012"},
+        # One for each run before the key changes.
+        charges=["0.0336", "0.0012", "0.30", "0.30", "0.0336", "0.0336", "0.30"],
+        accounts={"key-a": {"discount": "20", "balance": "23"}, "key-b": {"balance": "1"}},
         tools={
             "3d-generation": [
                 {"cleanslugowner": "microsoft", "cleanslugproject": "trellis-2", "title": "Trellis-2"},
@@ -188,12 +190,11 @@ def main() -> None:
             "acme/llm-image": ACME,
         },
     )
-    agent = version.user_agent(bpy.app.version_string)
-    preferences.client = lambda context=None: api.Client(api.Credentials("test-key"), user_agent=agent, transport=fake)
-    runtime.public_client = lambda: api.Client(None, user_agent=agent, transport=fake)
+    api.urllib_transport = lambda: fake
     preferences.online = lambda: True
     runtime.online = lambda: True
-    preferences.has_key = lambda context=None: True
+    prefs = bpy.context.preferences.addons[MODULE].preferences
+    prefs.api_key = "test-key"
 
     scene = bpy.context.scene
     settings = scene.wiro_ai
@@ -338,6 +339,30 @@ def main() -> None:
     assert runtime.status()["balance"] == 12.5
     print("refresh OK")
 
+    # Another key: the balance, the last key check and the discounts of the old one go.
+    painter = {"cleanslugowner": "acme", "cleanslugproject": "llm-image", "title": "Acme LLM Image"}
+    fake.tools["image-editing"] = [painter]
+    fake.tools[""] = [{**painter, "dynamicprice": ACME["dynamicprice"]}]
+    prefs.api_key = "key-a"
+    assert runtime.status()["balance"] is None and len(wm.wiro_ai_results) == 0
+    old_client = preferences.client()
+    assert bpy.ops.wiro_ai.refresh() == {"FINISHED"} and bpy.ops.wiro_ai.search_models() == {"FINISHED"}
+    assert runtime.status()["balance"] == 25 and wm.wiro_ai_results[0].price == "$0.008 per output file"
+    assert shown_price(ui.WIRO_AI_PT_run) == "$0.012", "20% off $0.015"
+    preferences._check.update(message="The API key works. Wallet balance: $25.00.", ok=True)
+    prefs.api_secret = "a-secret"
+    assert runtime.status()["balance"] is None and preferences._check["message"] == ""
+    prefs.api_key, prefs.api_secret = "key-b", ""
+    assert shown_price(ui.WIRO_AI_PT_run) == "$0.015" and len(wm.wiro_ai_results) == 0
+    runtime.refresh_balance(old_client)  # what a job started with the old key does when it ends
+    assert runtime.status()["balance"] is None, "the old key's wallet"
+    # Nothing was read with this key, so the run waits for its charge instead of showing the list price.
+    fake.charges = [None, "0.24"]
+    assert bpy.ops.wiro_ai.run_model() == {"FINISHED"}
+    assert runtime.history.entries[0]["cost"] == 0.24
+    runtime.history.remove(runtime.history.entries[0]["id"])
+    print("another key OK")
+
     # History.
     entries = runtime.history.entries
     kinds = [entry["kind"] for entry in entries]
@@ -352,6 +377,9 @@ def main() -> None:
     assert settings.prompt == "a small wooden chair" and settings.mode == "TEXT"
     with open(runtime.history.path) as handle:
         assert "test-key" not in handle.read(), "the history never holds the key"
+    with open(runtime.catalog.cache_path) as handle:
+        kept = handle.read()
+    assert not any(key in kept for key in ("test-key", "key-a", "a-secret")), "nor do the kept prices"
     print("history OK")
 
     # A failed task imports nothing; online access off sends nothing.

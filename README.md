@@ -42,7 +42,7 @@ The add-on adds a **Wiro AI** tab to the sidebar of the 3D Viewport. Describe an
 
 3. Search for **Wiro AI** in **Get Extensions** and click **Install**. New versions appear under **Check for Updates** in the same menu.
 
-**From a file:** download `wiro_ai-1.1.6.zip` from the [latest release](https://github.com/wiroai/Wiro-Blender/releases/latest) and drag it into Blender, or choose **Install from Disk** in the menu at the top right of **Get Extensions**.
+**From a file:** download `wiro_ai-1.1.7.zip` from the [latest release](https://github.com/wiroai/Wiro-Blender/releases/latest) and drag it into Blender, or choose **Install from Disk** in the menu at the top right of **Get Extensions**.
 
 The models run online, so **Allow Online Access** has to be on (**Edit > Preferences > System > Network**). The panel tells you when it is off.
 
@@ -132,7 +132,7 @@ WIRO_API_KEY=your-api-key blender --background --online-mode --python teapot.py
 
 - Each run is a `POST /v1/Run/{owner}/{model}` request with multipart form data ([Run a Model](https://wiro.ai/docs/run-a-model)). A step passes the URL of its result to the next one: the reference picture to the background removal model, the cutout to the 3D model.
 - The add-on polls `Task/Detail` every 3 seconds until the task reaches `task_postprocess_end`, checks the exit code and downloads the outputs ([Tasks](https://wiro.ai/docs/tasks)). When a model returns a textured and an untextured GLB, the textured one is imported.
-- Model lists come from `Tool/List` by category and model settings from `Tool/Detail`. Both are public, so the add-on reads them without your key and caches them; a copy ships with the add-on for the first start and for offline use. The price before a run follows the model's price list the way Wiro AI bills it.
+- Model lists come from `Tool/List` by category and model settings from `Tool/Detail`. With an API key they are read with it, because your account can have discounts of its own; without one the add-on reads the public list. They are cached, and when the key changes the prices are read again. A copy ships with the add-on for the first start and for offline use. The price before a run follows the model's price list the way Wiro AI bills it.
 - The network work runs on background threads. A timer on Blender's main thread redraws the panels and brings results into the scene, so the interface stays responsive.
 - Runs start only when you press a run button. While Allow Online Access is off nothing is sent at all. Output files are downloaded without your key, and the history file never holds it.
 
@@ -176,17 +176,17 @@ blender --command extension build --source-dir wiro_ai --output-dir dist
 The smoke test installs the package and runs every panel through its real operator against a fake Wiro AI API, without network access:
 
 ```bash
-blender --command extension install-file -r user_default dist/wiro_ai-1.1.6.zip
+blender --command extension install-file -r user_default dist/wiro_ai-1.1.7.zip
 blender --background --factory-startup --python-exit-code 1 --python tests/blender/smoke_test.py -- tests/fixtures/cube.glb
 ```
 
 `tests/blender/live_test.py` makes real runs and is billed to the key's wallet, so it stays out of CI. CI runs lint and the unit tests on Python 3.11 and 3.13, and the manifest check, build and smoke test on Blender 4.2.23 and 5.3.0. `python scripts/update_catalog.py` refreshes `wiro_ai/data/catalog.json` from the public catalog.
 
-Pushing a tag such as `v1.1.6` runs the Release workflow: it builds the package with Blender, attaches it to the GitHub release and publishes the extension repository (`index.json` and an `index.html` page) on GitHub Pages.
+Pushing a tag such as `v1.1.7` runs the Release workflow: it builds the package with Blender, attaches it to the GitHub release and publishes the extension repository (`index.json` and an `index.html` page) on GitHub Pages.
 
 ## Pricing
 
-Each run is billed to the Wiro AI wallet of the API key's project at the model's price. Every panel shows the price for its current settings above its button. With some models, each input image adds to the price of every output file, and that price includes it. The History panel shows what each finished run cost. Some examples:
+Each run is billed to the Wiro AI wallet of the API key's project at the model's price. Every panel shows the price for its current settings above its button, with the discount your account has on the model taken off. With some models, each input image adds to the price of every output file, and that price includes it. The History panel shows what each finished run cost. A failed run costs nothing. Some examples:
 
 | Model | Price per run |
 | --- | --- |

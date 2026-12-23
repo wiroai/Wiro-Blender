@@ -39,6 +39,8 @@ class _Runner:
     """Shared checks for the operators that start a run."""
 
     def start(self, context, kind: str, title: str, steps: list, meta: dict, client) -> set:
+        for step in steps:
+            step.discounted = runtime.catalog.may_discount(step.model)
         job = pipeline.Job(client, steps, preferences.output_dir(context))
         meta["client"] = client
         item = runtime.submit(kind, title, job, meta)
@@ -192,7 +194,7 @@ class WIRO_AI_OT_run_model(bpy.types.Operator, _Runner):
 class WIRO_AI_OT_search_models(bpy.types.Operator):
     bl_idname = "wiro_ai.search_models"
     bl_label = "Search Models"
-    bl_description = "Search the Wiro AI catalog. Free, and sends no key"
+    bl_description = "Search the Wiro AI catalog. This is free"
 
     def execute(self, context):
         settings = _settings(context)
@@ -201,7 +203,7 @@ class WIRO_AI_OT_search_models(bpy.types.Operator):
             return {"CANCELLED"}
         category = "" if settings.run_category in ("", "ALL") else settings.run_category
         try:
-            rows = runtime.catalog.search(runtime.public_client(), settings.run_search, category)
+            rows = runtime.catalog.search(runtime.catalog_client(), settings.run_search, category)
         except api.WiroError as exc:
             self.report({"ERROR"}, str(exc))
             return {"CANCELLED"}

@@ -135,6 +135,14 @@ def test_the_cost_of_a_model_with_a_discount_is_the_charge(tmp_path):
     assert cost(None, None, "0.15") == (0.15, 3)
 
 
+def test_a_failed_run_does_not_wait_for_a_charge(tmp_path):
+    transport = FakeTransport(pexit="1")
+    offer = dataclasses.replace(NANO, discount_percent=60)
+    job = make_job(tmp_path, transport, pipeline.run_steps(model=offer, values={"prompt": "q"}, files={}))
+    job.run()
+    assert job.snapshot().cost == 0 and transport.tasks["tok100"]["polls"] == 3
+
+
 def test_errors_before_any_run():
     with pytest.raises(api.WiroError, match="Write a prompt"):
         pipeline.three_d_steps(mode=pipeline.TEXT, mesh=TRELLIS, mesh_values={}, reference=NANO, prompt=" ")
@@ -151,6 +159,7 @@ def test_failed_step_stops_the_job(tmp_path):
     job.run()
     state = job.snapshot()
     assert state.phase == "failed" and "no object found" in state.error and state.outputs == []
+    assert state.cost == 0, "the list price of a failed run is not a cost"
 
 
 def test_cancel_while_running(tmp_path):

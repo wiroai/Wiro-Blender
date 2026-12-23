@@ -7,6 +7,9 @@ the catalog shows up without an add-on update. A copy shipped with the add-on
 (data/catalog.json, made by scripts/update_catalog.py) covers the first start
 and offline use. Live lists and schemas are cached on disk.
 
+With an API key the lists and prices are read with it, because an account can
+have discounts of its own. What is kept says whose prices it has.
+
 This module does not import bpy.
 """
 
@@ -281,7 +284,8 @@ class Catalog:
     """Model lists and schemas: shipped copy, disk cache and live refreshes."""
 
     def __init__(self, bundled_path: str = "", cache_path: str = "") -> None:
-        self._lock = threading.Lock()
+        self._lock = threading.RLock()
+        self.account = ""  # whose prices the live lists and models have: Client.account
         self.cache_path = cache_path
         self.version = 0
         self._lists: dict = {}
@@ -302,6 +306,8 @@ class Catalog:
             return
         if live and data.get("format") != CACHE_FORMAT:
             return
+        if live:
+            self.account = str(data.get("account") or "")
         for category, rows in (data.get("categories") or {}).items():
             self._lists[category] = [row for row in rows if isinstance(row, dict) and row.get("slug")]
             if live:
@@ -319,6 +325,7 @@ class Catalog:
         with self._lock:
             payload = {
                 "format": CACHE_FORMAT,
+                "account": self.account,
                 "categories": {k: v for k, v in self._lists.items() if k in self._listed_at},
                 "listed_at": dict(self._listed_at),
                 "schemas": dict(self._tools),
@@ -373,6 +380,13 @@ class Catalog:
         """Whether the prices of a kept model are old. Those of a model in the lists follow the lists."""
         return self.row(slug) is None and time.time() - self._priced_at.get(slug, 0) > CACHE_SECONDS
 
+    def may_discount(self, slug: str) -> bool:
+        """Whether a run can cost less than its list price: the account has a discount, or it was not read lately."""
+        parsed = self.schema(slug)
+        if parsed is not None and parsed.discount_percent:
+            return True
+        return time.time() - self._priced_at.get(slug, 0) > CACHE_SECONDS
+
     def price_label(self, slug: str) -> str:
         parsed = self.schema(slug)
         if parsed is not None and parsed.price_rows:
@@ -382,6 +396,23 @@ class Catalog:
         return pricing.summary_label(row) if row else ""
 
     # -- writing (any thread) -----------------------------------------------
+
+    def use_account(self, account: str) -> None:
+        """Show the prices of this account. What was read for another one is old now, and its discounts go."""
+        with self._lock:
+            if account == self.account:
+                return
+            if self.account:  # the discounts read without a key are everyone's
+                for category in self._listed_at:
+                    self._lists[category] = [{**row, "discount": None} for row in self._lists.get(category) or []]
+                for slug in self._priced_at:
+                    if slug in self._tools:
+                        self._tools[slug] = {**self._tools[slug], "discount": None}
+                self._parsed.clear()
+            self._listed_at = dict.fromkeys(self._listed_at, 0.0)
+            self._priced_at = dict.fromkeys(self._priced_at, 0.0)
+            self.account = account
+            self.version += 1
 
     def store_list(self, category: str, tools: list) -> None:
         rows = [summary_row(tool) for tool in tools]
@@ -417,6 +448,8 @@ class Catalog:
         return parsed
 
     # -- network (call from a worker thread) ----------------------------------
+    # The key goes with a request when there is one, for the account's own discounts. An answer that comes
+    # after the key changed is not kept.
 
     def refresh(self, client, categories, *, limit: int = 100) -> None:
         for category in categories:
@@ -430,24 +463,30 @@ class Catalog:
                     "hideworkflows": True,
                     "summary": True,
                 },
-                auth=False,
+                auth=bool(client.account),
             )
-            self.store_list(category, data.get("tool") or [])
+            with self._lock:
+                if client.account != self.account:
+                    return
+                self.store_list(category, data.get("tool") or [])
         self.save()
 
-    def fetch_schema(self, client, slug: str) -> schema.ModelSchema:
+    def fetch_schema(self, client, slug: str) -> schema.ModelSchema | None:
         """Read a model. One that is kept already gets its new prices and keeps its settings, which its form has."""
         owner, _, project = slug.partition("/")
-        data = client.post("Tool/Detail", json_body={"slugowner": owner, "slugproject": project}, auth=False)
+        body = {"slugowner": owner, "slugproject": project}
+        data = client.post("Tool/Detail", json_body=body, auth=bool(client.account))
         tools = data.get("tool") or []
         if not tools or not isinstance(tools[0], dict):
             raise ValueError(f'Wiro AI has no model "{slug}".')
-        if self.has_schema(slug):
-            with self._lock:
+        with self._lock:
+            if client.account != self.account:
+                return self.schema(slug)
+            if self.has_schema(slug):
                 self._reprice([row for row in [summary_row(tools[0])] if row])
                 self.version += 1
-        else:
-            self.store_tool(tools[0])
+            else:
+                self.store_tool(tools[0])
         self.save()
         return self.schema(slug)
 
@@ -458,11 +497,12 @@ class Catalog:
         if category:
             body["categories"] = [category]
             body["sort"] = "ratedusercount"
-        data = client.post("Tool/List", json_body=body, auth=False)
+        data = client.post("Tool/List", json_body=body, auth=bool(client.account))
         rows = [summary_row(tool) for tool in data.get("tool") or []]
         with self._lock:
-            self._reprice([row for row in rows if row])
-            self.version += 1
+            if client.account == self.account:
+                self._reprice([row for row in rows if row])
+                self.version += 1
         live = re.compile(r"realtime|live", re.I)
         return [
             row

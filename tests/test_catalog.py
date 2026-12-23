@@ -11,8 +11,8 @@ from wiro_ai import api, catalog, pricing
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
 
-def client(transport):
-    return api.Client(None, user_agent="Wiro-Blender/test", transport=transport)
+def client(transport, key=""):
+    return api.Client(api.Credentials(key) if key else None, user_agent="Wiro-Blender/test", transport=transport)
 
 
 def tool(owner, project, **extra):
@@ -116,6 +116,88 @@ def test_a_discount_follows_the_lists(tmp_path):
     for each in listed("0"):
         assert pricing.quote(each.schema("openai/gpt-image-2-6-flare"), {}).label == "$0.40", "the discount ended"
         assert each.price_label("openai/gpt-image-2-6-flare") == each.price_label("acme/painter") == "$0.40 per run"
+
+
+TRELLIS_ROWS = [{"inputs": {"pipeline_type": "1024"}, "price": 0.3, "priceMethod": "per-run"}]
+TRELLIS_TOOL = tool("microsoft", "trellis-2", dynamicprice=TRELLIS_ROWS)
+VOICE_ROWS = [{"inputs": {}, "price": 0.4, "priceMethod": "per-run"}]
+VOICE_TOOL = tool("acme", "voice", dynamicprice=VOICE_ROWS, parameters=[{"items": [{"id": "prompt", "type": "text"}]}])
+SHELF = {"3d-generation": [TRELLIS_TOOL], "acme/voice": VOICE_TOOL, "": [VOICE_TOOL]}
+
+
+def trellis_price(each):
+    return pricing.quote(each.schema("microsoft/trellis-2"), {"pipeline_type": "1024"}).label
+
+
+def voice_price(each):
+    return pricing.quote(each.schema("acme/voice"), {}).label
+
+
+def test_prices_have_the_discount_of_the_key():
+    transport = FakeTransport(tools=SHELF, accounts={"key-a": {"discount": "20"}})
+    own = client(transport, "key-a")
+    live = bundled_catalog()
+    live.use_account(own.account)
+    live.refresh(own, ["3d-generation"])
+    live.fetch_schema(own, "acme/voice")
+    assert (trellis_price(live), voice_price(live)) == ("$0.24", "$0.32")
+    found = live.search(own, "voice")
+    assert pricing.summary_label(found[0]) == "$0.32 per run"
+    assert [r["headers"].get("x-api-key") for r in transport.requests] == ["key-a"] * 3
+
+
+def test_a_discount_does_not_reach_the_next_key(tmp_path):
+    cache = tmp_path / "catalog.json"
+    transport = FakeTransport(tools=SHELF, accounts={"key-a": {"discount": "20"}})
+    first, second = client(transport, "key-a"), client(transport, "key-b")
+    live = catalog.Catalog(str(BUNDLED), str(cache))
+    live.use_account(first.account)
+    live.refresh(first, ["3d-generation"])
+    live.fetch_schema(first, "acme/voice")
+    assert "key-a" not in cache.read_text()
+
+    again = catalog.Catalog(str(BUNDLED), str(cache))
+    again.use_account(first.account)
+    assert (trellis_price(again), voice_price(again)) == ("$0.24", "$0.32"), "the same key keeps its prices"
+    assert not again.stale("3d-generation") and not again.outdated("acme/voice")
+
+    # The key changes in a session, and between two sessions.
+    for each in (live, catalog.Catalog(str(BUNDLED), str(cache))):
+        version = each.version
+        each.use_account(second.account)
+        assert each.version > version, "the model menus are drawn again"
+        assert (trellis_price(each), voice_price(each)) == ("$0.30", "$0.40")
+        assert each.price_label("microsoft/trellis-2") == "$0.30 per run"
+        assert each.stale("3d-generation") and each.outdated("acme/voice"), "both are read again"
+        # Answers to the old key that come late are not kept.
+        each.refresh(first, ["3d-generation"])
+        each.fetch_schema(first, "acme/voice")
+        each.search(first, "voice")
+        assert (trellis_price(each), voice_price(each)) == ("$0.30", "$0.40")
+        assert each.stale("3d-generation") and each.outdated("acme/voice")
+
+
+def test_public_discounts_stay_when_a_key_is_added(tmp_path):
+    public = client(FakeTransport(tools={"3d-generation": [{**TRELLIS_TOOL, "discount": "50"}]}))
+    live = catalog.Catalog(str(BUNDLED), str(tmp_path / "catalog.json"))
+    live.refresh(public, ["3d-generation"])
+    live.use_account("abc")
+    assert trellis_price(live) == "$0.15" and live.stale("3d-generation")
+
+
+def test_a_run_may_have_a_discount_until_the_price_was_read(monkeypatch):
+    transport = FakeTransport(tools=SHELF, accounts={"key-a": {"discount": "20"}, "key-b": {"discount": "0"}})
+    live = bundled_catalog()
+    slug = "microsoft/trellis-2"
+    assert live.may_discount(slug), "the shipped copy does not know the account"
+    for key, expected in (("key-a", True), ("key-b", False)):
+        reader = client(transport, key)
+        live.use_account(reader.account)
+        assert live.may_discount(slug), "not read with this key yet"
+        live.refresh(reader, ["3d-generation"])
+        assert live.may_discount(slug) is expected
+    monkeypatch.setattr(catalog.time, "time", lambda: 4e9)
+    assert live.may_discount(slug), "read long ago"
 
 
 def test_prices_of_a_model_outside_the_lists_are_renewed(tmp_path, monkeypatch):

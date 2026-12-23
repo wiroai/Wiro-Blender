@@ -226,6 +226,8 @@ def test_summary_label():
     assert pricing.summary_label({"price_rows": tokens}) == "per input and output token"
     reported = [{"price": 0, "priceMethod": "reported-price"}]
     assert pricing.summary_label({"price_rows": reported}) == "set when the run ends"
+    for rows in (tokens, reported, []):
+        assert pricing.summary_label({"price_rows": rows, "discount": "100"}) == "Free"
     voice = [{"price": 0, "priceMethod": "per-realtime-turn"}]
     assert pricing.summary_label({"price_rows": voice}) == "per conversation turn"
     audio = [{"price": 0.0006, "priceMethod": "per-input-audio-second"}]
